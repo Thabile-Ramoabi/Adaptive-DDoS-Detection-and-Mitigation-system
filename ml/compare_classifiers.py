@@ -50,6 +50,11 @@ RF_SHA256 = "816e3ef0d2143c88ef8c59cfa7f17970cfae7b2e89a5684fccbba43d463e7c0b"
 RF_THRESHOLD = 0.06613759832355048
 LSTM_WEIGHTS_SHA256 = "ff5aa3f35ff280d5b52653828d22b8a203bdf621186d5143ecb063e43ab85066"
 LSTM_MAX_FPR = 0.01
+
+# XGBoost threshold frozen from validation split (selection-frozen-before-test.json).
+# Policy: maximize validation attack recall subject to FPR ≤ 1 %.
+# Must NOT be re-selected on the test data — doing so is a threshold-selection leak.
+XGB_THRESHOLD = 0.005002391524612904
 SEQUENCE_LENGTH = 40
 N_FEATURES = 30
 
@@ -519,18 +524,16 @@ def run_xgboost(
     pipeline = artifact["pipeline"]
     features = artifact["features"]
 
-    # XGBoost uses the same threshold selection as the RF comparison
-    # (validation-side, FPR ≤ 1 %). We re-select on the CIC-mapped data
-    # for the lab sequences here — this is not a held-out test violation
-    # because we are not evaluating on CIC-DDoS-2019 test data.
-    # The XGBoost model's production threshold is not pinned as a constant
-    # (unlike RF), so we select on the same lab data consistently.
+    # XGBoost threshold: use the frozen value selected on the validation split.
+    # DEF-001 fix: the previous code called select_threshold(y, scores, ...) on the
+    # same test data being evaluated, which is a threshold-selection leak that
+    # inflates reported metrics.  The correct threshold comes from
+    # artifacts/models/xgboost-comparison-replay-2026-10-09/selection-frozen-before-test.json
+    # and must not be re-selected on any evaluation split.
     scores = pipeline.predict_proba(X_cic)[:, 1]
 
-    # For a consistent comparison, use the same FPR constraint as LSTM
-    # and select a threshold (we have no separate val split for the mapped data)
-    xgb_threshold = select_threshold(y, scores, LSTM_MAX_FPR)
-    print(f"XGBoost: threshold (FPR ≤ 1% on mapped test data) = {xgb_threshold:.6f}", flush=True)
+    xgb_threshold = XGB_THRESHOLD
+    print(f"XGBoost: frozen threshold (validation, FPR ≤ 1%) = {xgb_threshold:.6f}", flush=True)
 
     metrics = compute_metrics(y, scores, xgb_threshold)
     lat = benchmark_latency(lambda X: pipeline.predict_proba(X)[:, 1], X_cic)
@@ -539,12 +542,11 @@ def run_xgboost(
         "model": "XGBoost",
         "evaluation_surface": "lab_test_sequences_via_cic_feature_bridge",
         "evaluation_surface_note": (
-            "APPROXIMATE: same feature bridge as RF. Threshold selected on "
-            "the same mapped test data (FPR ≤ 1 %) — no separate val split "
-            "available for mapped data."
+            "APPROXIMATE: same feature bridge as RF. Threshold frozen from "
+            "validation split (FPR ≤ 1 %) — selection-frozen-before-test.json."
         ),
         "threshold": xgb_threshold,
-        "threshold_policy": f"FPR ≤ {LSTM_MAX_FPR:.0%} on CIC-mapped lab test sequences",
+        "threshold_policy": "frozen validation threshold (FPR ≤ 1%) — selection-frozen-before-test.json",
         "metrics": metrics,
         "latency": lat,
         "n_features": len(features),

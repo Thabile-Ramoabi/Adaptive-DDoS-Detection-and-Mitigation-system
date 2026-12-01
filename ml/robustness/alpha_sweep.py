@@ -51,6 +51,11 @@ RF_SHA256 = "816e3ef0d2143c88ef8c59cfa7f17970cfae7b2e89a5684fccbba43d463e7c0b"
 RF_THRESHOLD = 0.06613759832355048
 LSTM_WEIGHTS_SHA256 = "ff5aa3f35ff280d5b52653828d22b8a203bdf621186d5143ecb063e43ab85066"
 LSTM_MAX_FPR = 0.01
+
+# XGBoost threshold frozen from validation split (selection-frozen-before-test.json).
+# Policy: maximize validation attack recall subject to FPR ≤ 1 %.
+# Must NOT be re-selected on the test data — doing so is a threshold-selection leak.
+XGB_THRESHOLD = 0.005002391524612904
 SEQUENCE_LENGTH = 40
 N_FEATURES = 30
 
@@ -593,10 +598,11 @@ def main() -> None:
         try:
             xgb_art = joblib.load(args.xgb_model_dir / "xgboost-all.joblib")
             xgb_pipeline = xgb_art["pipeline"]
-            # Threshold: FPR≤1% on clean CIC test data
-            scores_clean = xgb_pipeline.predict_proba(X_cic)[:, 1]
-            xgb_threshold = select_threshold(y_test, scores_clean, LSTM_MAX_FPR)
-            print(f"  XGBoost threshold (FPR≤1% on CIC-mapped test): {xgb_threshold:.6f}", flush=True)
+            # DEF-001 fix: use frozen validation threshold, not test-set selection.
+            # Previous code called select_threshold(y_test, scores_clean, ...) which
+            # selects the threshold on the same data being evaluated — a leak.
+            xgb_threshold = XGB_THRESHOLD
+            print(f"  XGBoost frozen threshold (validation, FPR≤1%): {xgb_threshold:.6f}", flush=True)
             xgb_sweep = sweep_xgboost(xgb_pipeline, X_cic, y_test, xgb_threshold)
             sweep_results["XGBoost"] = xgb_sweep
         except Exception as exc:

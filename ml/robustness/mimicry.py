@@ -60,6 +60,11 @@ RF_SHA256 = "816e3ef0d2143c88ef8c59cfa7f17970cfae7b2e89a5684fccbba43d463e7c0b"
 RF_THRESHOLD = 0.06613759832355048
 LSTM_WEIGHTS_SHA256 = "ff5aa3f35ff280d5b52653828d22b8a203bdf621186d5143ecb063e43ab85066"
 LSTM_MAX_FPR = 0.01
+
+# XGBoost threshold frozen from validation split (selection-frozen-before-test.json).
+# Policy: maximize validation attack recall subject to FPR ≤ 1 %.
+# Must NOT be re-selected on the test data — doing so is a threshold-selection leak.
+XGB_THRESHOLD = 0.005002391524612904
 SEQUENCE_LENGTH = 40
 N_FEATURES = 30
 
@@ -343,9 +348,10 @@ def run_throttle_strategy(
 
             scores = predict_fn(X_manip)
             if threshold is None:
-                # XGBoost: use FPR-constrained threshold on clean data
-                # (not manipulated — attacker doesn't control the threshold)
-                th = select_threshold(y_test, predict_fn(X_cic_test), LSTM_MAX_FPR)
+                # DEF-001 fix: use frozen validation threshold, not test-set selection.
+                # Previous code called select_threshold(y_test, ...) — a threshold-
+                # selection leak that inflates reported metrics.
+                th = XGB_THRESHOLD
             else:
                 th = threshold
 
@@ -417,7 +423,8 @@ def run_padding_strategy(
 
             scores = predict_fn(X_manip)
             if threshold is None:
-                th = select_threshold(y_test, predict_fn(X_cic_test), LSTM_MAX_FPR)
+                # DEF-001 fix: use frozen validation threshold, not test-set selection.
+                th = XGB_THRESHOLD
             else:
                 th = threshold
 
@@ -478,7 +485,8 @@ def run_blend_strategy(
 
             scores = predict_fn(X_manip)
             if threshold is None:
-                th = select_threshold(y_test, predict_fn(X_cic_test), LSTM_MAX_FPR)
+                # DEF-001 fix: use frozen validation threshold, not test-set selection.
+                th = XGB_THRESHOLD
             else:
                 th = threshold
 
