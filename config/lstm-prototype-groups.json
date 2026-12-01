@@ -1,0 +1,19 @@
+{
+  "status": "feature-pipeline prototype, not approved live detection groups",
+  "groups": [
+    {
+      "id": "protected-50-1-tcp-any",
+      "protected_ip": "192.168.50.1",
+      "protocol": 6,
+      "service_port": null,
+      "rationale": "Audit observed TCP in both directions involving the official server address .1. Aggregate all services explicitly; outbound means protected source, not a verified response to a matched request."
+    },
+    {
+      "id": "protected-50-1-udp-any",
+      "protected_ip": "192.168.50.1",
+      "protocol": 17,
+      "service_port": null,
+      "rationale": "Audit observed high-volume UDP to .1 with varying destination ports. Wildcard service avoids inventing a single service or maintaining unlimited source/port state."
+    }
+  ]
+}

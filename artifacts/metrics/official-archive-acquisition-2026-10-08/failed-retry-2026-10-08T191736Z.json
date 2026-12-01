@@ -1,0 +1,21 @@
+{
+  "state": "stopped",
+  "bytes": 187367428,
+  "url": "https://cicresearch.ca//CICDataset/CICDDoS2019/download.php?file=CSVs%2FCSV-01-12.zip",
+  "pid": 2328,
+  "started": "2026-10-08T18:10:45.497295+00:00",
+  "limits": {
+    "max_bytes": 10737418240,
+    "min_free_bytes": 21474836480
+  },
+  "updated": "2026-10-08T19:17:36.491204+00:00",
+  "initial_free_bytes": 62257483776,
+  "http_status": 200,
+  "final_url": "https://cicresearch.ca//CICDataset/CICDDoS2019/download.php?file=CSVs%2FCSV-01-12.zip",
+  "headers": {
+    "Content-Type": "application/octet-stream",
+    "Content-Disposition": "attachment; filename=\"CSV-01-12.zip\""
+  },
+  "free_bytes": 60279832576,
+  "reason": "[WinError 10054] An existing connection was forcibly closed by the remote host"
+}

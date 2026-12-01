@@ -1,0 +1,29 @@
+{
+  "configuration": {
+    "n_estimators": 300,
+    "max_depth": 6,
+    "learning_rate": 0.1,
+    "min_child_weight": 5,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 1,
+    "tree_method": "hist",
+    "max_bin": 128,
+    "n_jobs": 2,
+    "random_state": 42,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "early_stopping_rounds": 20,
+    "scale_pos_weight": 1
+  },
+  "early_stopping_api": "(self, X: Any, y: Any, *, sample_weight: Any | None = None, base_margin: Any | None = None, eval_set: Sequence[Tuple[Any, Any]] | None = None, verbose: bool | int | None = True, xgb_model: xgboost.core.Booster | str | xgboost.sklearn.XGBModel | None = None, sample_weight_eval_set: Sequence[Any] | None = None, base_margin_eval_set: Sequence[Any] | None = None, feature_weights: Any | None = None) -> 'XGBClassifier'",
+  "configuration_rationale": "One CPU histogram baseline, depth 6, 128 bins, two workers; no search. Unweighted sampled binary training; threshold adjusts operating point. Validation logloss selects iteration.",
+  "memory_before": {
+    "total_physical": 16868499456,
+    "available_physical": 1570045952,
+    "process_working_set": 161017856,
+    "process_peak_working_set": 161017856
+  },
+  "rf_threshold": 0.06613759832355048,
+  "test_use": "diagnostic same-dataset; already extensively inspected"
+}

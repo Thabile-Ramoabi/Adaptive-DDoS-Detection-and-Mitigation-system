@@ -1,0 +1,124 @@
+{
+  "date": "2026-10-08",
+  "acquisition": {
+    "url": "https://www.kaggle.com/datasets/anikaitjamwal/cic-ddos-2019-dataset-combined",
+    "basis": "User-confirmed acquisition URL; not proof of original capture coverage",
+    "download_repeated": false
+  },
+  "metadata": {
+    "dataset_id": 7823689,
+    "version": 1,
+    "version_timestamp": "2025-07-08T06:06:14.277Z",
+    "version_notes": "Initial release",
+    "description": "",
+    "kernelCount": 0,
+    "files": [
+      {
+        "nameNullable": "cicddos201950lac rows.csv",
+        "ref": "",
+        "datasetRef": "",
+        "hasDatasetRef": false,
+        "ownerRef": "",
+        "hasOwnerRef": false,
+        "name": "cicddos201950lac rows.csv",
+        "hasName": true,
+        "creationDate": "2025-07-08T06:07:05.735Z",
+        "description": "",
+        "hasDescription": false,
+        "fileType": "",
+        "hasFileType": false,
+        "url": "",
+        "hasUrl": false,
+        "totalBytes": 2343209369,
+        "columns": []
+      }
+    ]
+  },
+  "access_attempts": [
+    {
+      "url": "https://www.kaggle.com/api/v1/datasets/view/anikaitjamwal/cic-ddos-2019-dataset-combined",
+      "status": 200,
+      "observation": "Public dataset metadata received"
+    },
+    {
+      "url": "https://www.kaggle.com/api/v1/datasets/list/anikaitjamwal/cic-ddos-2019-dataset-combined",
+      "status": 200,
+      "observation": "Single-file listing received; no checksum supplied"
+    },
+    {
+      "url": "https://www.kaggle.com/datasets/anikaitjamwal/cic-ddos-2019-dataset-combined",
+      "status": 200,
+      "observation": "HTML title/JSON-LD received, dynamic code listing not available"
+    },
+    {
+      "url": "https://www.kaggle.com/api/v1/kernels/list?dataset=anikaitjamwal%2Fcic-ddos-2019-dataset-combined&pageSize=20",
+      "status": 401,
+      "observation": "401 Unauthenticated; notebook listing not inspected"
+    },
+    {
+      "url": "https://cicresearch.ca/CICDataset/CICDDoS2019/",
+      "status": 200,
+      "observation": "Public registration form, no file inventory inspected or form submitted"
+    }
+  ],
+  "local_acquisition_evidence": {
+    "raw_filename": "cic-ddos-2019.csv",
+    "kaggle_filename": "cicddos201950lac rows.csv",
+    "bytes": 2343209369,
+    "size_matches": true,
+    "kaggle_file_checksum_available": false,
+    "zone_identifier": "Not present (ENOENT)",
+    "local_birthtime_utc": "2026-10-06T19:07:39.783Z",
+    "local_mtime_utc": "2025-07-08T04:09:16.000Z",
+    "timestamp_limitation": "Filesystem times are not verified download time or capture time",
+    "acquisition_records_found": [
+      "data/interim/cic-ddos-2019/raw-integrity-before.json",
+      "data/interim/cic-ddos-2019/profile.json",
+      "data/interim/cic-ddos-2019/profile-audit.json",
+      "data/processed/cic-ddos-2019/cleaned-audit.json"
+    ],
+    "missing": [
+      "original filename rename record",
+      "original source file list and hashes",
+      "preparation/merge/sampling/dedup script and seed",
+      "pinned exporter config",
+      "Acquisition timestamp and signed version-pinned receipt; public remote checksum still unavailable"
+    ],
+    "local_archive": {
+      "archive_name": "archive.zip",
+      "archive_bytes": 264203618,
+      "archive_sha256": "989ad65b5c7e0ced5f151698dc826efa33d2ea7cd05b10602730821afd98551e",
+      "entries": [
+        {
+          "name": "cicddos201950lac rows.csv",
+          "file_size": 2343209369,
+          "compress_size": 264203430,
+          "crc32": "acd46df7",
+          "zip_date_time": [
+            2025,
+            7,
+            8,
+            6,
+            9,
+            16
+          ]
+        }
+      ],
+      "entry_sha256": "5e05241bb125adff00f056b765e74564aa235356a42939d2506e471b09684694",
+      "entry_matches_existing_raw": true
+    },
+    "archive_origin": {
+      "ZoneId": "3",
+      "ReferrerUrl": "https://www.kaggle.com/",
+      "HostUrl": "https://storage.googleapis.com/kaggle-data-sets/7823689/12406091/bundle/archive.zip",
+      "query_strings": "Discarded to avoid storing signed download tokens"
+    },
+    "identity": "Local archived entry SHA256 equals existing raw SHA256; archive filename/size and origin dataset ID match accessible Kaggle listing. Original capture coverage remains unknown."
+  },
+  "raw_scan_file": "raw-scan.json",
+  "inferences": {
+    "sampling": "Exact first eleven 300000-row blocks strongly support an upstream block/file cap. Random sampling versus prefix truncation, ordering of filtering and deduplication, and original source boundaries unverified.",
+    "timestamp": "Month/day-swapped upstream parsing is plausible but unproven. Literal ISO years are 2018; swapping cannot resolve the year. No timestamp or split changed.",
+    "coverage": "Two raw-date/attack-family groups resemble both original capture-day families. Neither original day can be presumed unused."
+  }
+}

@@ -1,0 +1,7 @@
+schema_version: "1.0"
+status: draft
+observation_window_ms: null
+features: []
+notes:
+  - "Agree on names, units, direction, source, and missing-value policy."
+  - "XDP may collect lightweight counters; userspace can aggregate window statistics."

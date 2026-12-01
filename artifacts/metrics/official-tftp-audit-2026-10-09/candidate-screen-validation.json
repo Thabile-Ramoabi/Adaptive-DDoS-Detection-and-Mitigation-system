@@ -1,0 +1,23 @@
+{
+  "reference": "official-ntp-audit-2026-10-09",
+  "compared_fields": [
+    "rows",
+    "malformed",
+    "original_label_counts",
+    "binary_counts",
+    "raw_date_counts",
+    "per_label_timestamp_ranges",
+    "iso_parse_failures",
+    "timestamp_regressions",
+    "combined_rows",
+    "combined_sha256",
+    "combined_full_row_match_count",
+    "combined_without_index_match_count",
+    "matched_unique_official_full_rows",
+    "matched_unique_official_without_index",
+    "official_full_rows_with_match_including_duplicates",
+    "official_rows_with_match_without_index_including_duplicates",
+    "matched_combined_row_ranges"
+  ],
+  "passed": true
+}

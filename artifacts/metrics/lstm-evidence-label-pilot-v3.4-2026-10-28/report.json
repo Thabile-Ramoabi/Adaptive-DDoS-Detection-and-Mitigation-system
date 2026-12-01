@@ -1,0 +1,115 @@
+{
+  "all_members_crc_and_hash_verified": true,
+  "attack_bins_with_direct_concordant_flow_witness": 475,
+  "bins_by_label": {
+    "ATTACK": 475,
+    "BENIGN": 10,
+    "UNKNOWN": 5515
+  },
+  "candidate_decision_counts": {
+    "MODE7_CANDIDATE_FORMAT_INVALID_NOT_PROTOCOL_IDENTIFICATION": 1,
+    "PUBLISHER_ATTACK_DIRECT_PACKET_FLOW_WITNESS_SUPPORTED": 475
+  },
+  "candidate_flow_set_quality_counts": {
+    "CONCORDANT": 70224,
+    "DISAGREE": 4,
+    "NO_OBSERVED_PACKETS": 28
+  },
+  "candidate_publisher_attack_bins": 476,
+  "capture_health": "UNKNOWN",
+  "eligible_known_target_sequences": 485,
+  "feature_order_unchanged": true,
+  "flow_archive_sha256_matches_saved_v3_2_source": true,
+  "flow_member_crc_verified": true,
+  "flow_member_rows_scanned": 1217007,
+  "group_record_census_matches_prior": true,
+  "independent_ground_truth": "NOT_ESTABLISHED",
+  "member_count": 14,
+  "member_records_scanned": 5508153,
+  "runtime_seconds": 298.14693780010566,
+  "sequences_by_target_and_eligibility": {
+    "ATTACK|eligible=True": 475,
+    "BENIGN|eligible=True": 10,
+    "UNKNOWN|eligible=False": 5359
+  },
+  "sequences_total": 5844,
+  "source_v3_2_inputs_unchanged": true,
+  "split_assignments": null,
+  "strata": [
+    {
+      "bins_by_evidence_level": {
+        "INSUFFICIENT_OR_CONFLICTING_REFERENCE_EVIDENCE": 1800
+      },
+      "bins_by_label": {
+        "ATTACK": 0,
+        "BENIGN": 0,
+        "UNKNOWN": 1800
+      },
+      "group_id": "protected-50-1-tcp-any",
+      "interval_id": "early-source-benign-candidate",
+      "protocol": 6,
+      "sequence_targets": {
+        "UNKNOWN|eligible=False": 1761
+      }
+    },
+    {
+      "bins_by_evidence_level": {
+        "ATTACK_ANNOTATION_PACKET_OR_FLOW_ASSOCIATION_UNRESOLVED": 1,
+        "INSUFFICIENT_OR_CONFLICTING_REFERENCE_EVIDENCE": 1794,
+        "REFERENCE_BENIGN_GROUP_ACCOUNTED": 5
+      },
+      "bins_by_label": {
+        "ATTACK": 0,
+        "BENIGN": 5,
+        "UNKNOWN": 1795
+      },
+      "group_id": "protected-50-1-udp-any",
+      "interval_id": "early-source-benign-candidate",
+      "protocol": 17,
+      "sequence_targets": {
+        "BENIGN|eligible=True": 5,
+        "UNKNOWN|eligible=False": 1756
+      }
+    },
+    {
+      "bins_by_evidence_level": {
+        "INSUFFICIENT_OR_CONFLICTING_REFERENCE_EVIDENCE": 1195,
+        "REFERENCE_BENIGN_GROUP_ACCOUNTED": 5
+      },
+      "bins_by_label": {
+        "ATTACK": 0,
+        "BENIGN": 5,
+        "UNKNOWN": 1195
+      },
+      "group_id": "protected-50-1-tcp-any",
+      "interval_id": "inspected-prototype-minute",
+      "protocol": 6,
+      "sequence_targets": {
+        "BENIGN|eligible=True": 5,
+        "UNKNOWN|eligible=False": 1156
+      }
+    },
+    {
+      "bins_by_evidence_level": {
+        "INSUFFICIENT_OR_CONFLICTING_REFERENCE_EVIDENCE": 725,
+        "PUBLISHER_ATTACK_PACKET_AND_DIRECT_CONCORDANT_FLOW_WITNESS": 475
+      },
+      "bins_by_label": {
+        "ATTACK": 475,
+        "BENIGN": 0,
+        "UNKNOWN": 725
+      },
+      "group_id": "protected-50-1-udp-any",
+      "interval_id": "inspected-prototype-minute",
+      "protocol": 17,
+      "sequence_targets": {
+        "ATTACK|eligible=True": 475,
+        "UNKNOWN|eligible=False": 686
+      }
+    }
+  ],
+  "timestamp_reversals": 0,
+  "train_run": false,
+  "type": "complete bounded mode-7 packet-shape census over the previously selected intervals; publisher-reference labels only",
+  "version": "lstm-reference-label-pilot-v3.4"
+}

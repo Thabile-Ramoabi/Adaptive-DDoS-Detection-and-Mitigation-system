@@ -1,0 +1,13 @@
+{
+  "pcap_archive_sha256_after": "e7a59b0e24a366d87982345e9a4197bf45061c89b83a8300dd7ddfbe7e63471e",
+  "archive_hash_unchanged": true,
+  "rf_sha256": "816e3ef0d2143c88ef8c59cfa7f17970cfae7b2e89a5684fccbba43d463e7c0b",
+  "xgboost_sha256": "9d5e4a04e1089fb0d25aa4babe7190caa9e568445c787271a3a8e615a6cf274f",
+  "models_match_frozen_hashes": true,
+  "tests": "27 passed in 22.04s",
+  "disk_final": {
+    "total": 510923894784,
+    "used": 491619819520,
+    "free": 19304075264
+  }
+}

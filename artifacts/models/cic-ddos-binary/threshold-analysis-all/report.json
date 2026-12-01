@@ -1,0 +1,376 @@
+{
+  "threshold": 0.06613759832355048,
+  "decision": "ATTACK iff score >= threshold",
+  "max_validation_fpr": 0.01,
+  "policy": "Maximize attack recall, then minimize FPR, then maximize threshold; all distinct score groups and above-maximum endpoint.",
+  "validation": {
+    "accuracy": 0.9999823622936074,
+    "attack_recall": 1.0,
+    "false_positive_rate": 0.002687140115163148,
+    "benign_recall": 0.9973128598848369,
+    "macro_f1": 0.9993228726458541,
+    "confusion_matrix": [
+      [
+        5196,
+        14
+      ],
+      [
+        0,
+        788544
+      ]
+    ],
+    "support": {
+      "benign": 5210,
+      "attack": 788544
+    },
+    "roc_auc": 0.9999999194316742,
+    "precision": 0.9999822460744803,
+    "balanced_accuracy": 0.9986564299424184,
+    "false_positive_count": 14,
+    "acceptance": {
+      "accuracy": true,
+      "attack_recall": true,
+      "benign_recall": true
+    }
+  },
+  "legacy_validation": {
+    "accuracy": 0.9465791668451434,
+    "attack_recall": 0.9462262093174255,
+    "false_positive_rate": 0.0,
+    "benign_recall": 1.0,
+    "macro_f1": 0.5848163909476679,
+    "confusion_matrix": [
+      [
+        5210,
+        0
+      ],
+      [
+        42403,
+        746141
+      ]
+    ],
+    "support": {
+      "benign": 5210,
+      "attack": 788544
+    },
+    "roc_auc": 0.9999999194316742,
+    "precision": 1.0,
+    "balanced_accuracy": 0.9731131046587127,
+    "false_positive_count": 0,
+    "acceptance": {
+      "accuracy": true,
+      "attack_recall": true,
+      "benign_recall": true
+    }
+  },
+  "distributions": {
+    "BENIGN": {
+      "rows": 5210,
+      "quantiles": {
+        "0": 0.0,
+        "0.001": 0.0,
+        "0.01": 0.0,
+        "0.05": 0.0,
+        "0.25": 0.0,
+        "0.5": 0.0,
+        "0.75": 4.156829560487359e-06,
+        "0.95": 0.0009943348213087091,
+        "0.99": 0.019775133344051808,
+        "0.999": 0.1300853076167745,
+        "1": 0.2151939196537311
+      }
+    },
+    "ATTACK": {
+      "rows": 788544,
+      "quantiles": {
+        "0": 0.06613759832355048,
+        "0.001": 0.21669751723673877,
+        "0.01": 0.22866980964903658,
+        "0.05": 0.3615336231502755,
+        "0.25": 1.0,
+        "0.5": 1.0,
+        "0.75": 1.0,
+        "0.95": 1.0,
+        "0.99": 1.0,
+        "0.999": 1.0,
+        "1": 1.0
+      }
+    },
+    "DrDoS_SNMP": {
+      "rows": 87073,
+      "quantiles": {
+        "0": 0.23527781153136285,
+        "0.001": 0.7835052682685727,
+        "0.01": 1.0,
+        "0.05": 1.0,
+        "0.25": 1.0,
+        "0.5": 1.0,
+        "0.75": 1.0,
+        "0.95": 1.0,
+        "0.99": 1.0,
+        "0.999": 1.0,
+        "1": 1.0
+      }
+    },
+    "DrDoS_SSDP": {
+      "rows": 299878,
+      "quantiles": {
+        "0": 0.06613759832355048,
+        "0.001": 0.9557895453405871,
+        "0.01": 1.0,
+        "0.05": 1.0,
+        "0.25": 1.0,
+        "0.5": 1.0,
+        "0.75": 1.0,
+        "0.95": 1.0,
+        "0.99": 1.0,
+        "0.999": 1.0,
+        "1": 1.0
+      }
+    },
+    "DrDoS_UDP": {
+      "rows": 299022,
+      "quantiles": {
+        "0": 0.15632073321644657,
+        "0.001": 0.6558685347265438,
+        "0.01": 1.0,
+        "0.05": 1.0,
+        "0.25": 1.0,
+        "0.5": 1.0,
+        "0.75": 1.0,
+        "0.95": 1.0,
+        "0.99": 1.0,
+        "0.999": 1.0,
+        "1": 1.0
+      }
+    },
+    "UDP-lag": {
+      "rows": 102158,
+      "quantiles": {
+        "0": 0.1904405906585641,
+        "0.001": 0.20859097592365272,
+        "0.01": 0.21669751723673877,
+        "0.05": 0.22669751723673875,
+        "0.25": 0.33493053924679683,
+        "0.5": 0.7559704332794542,
+        "0.75": 1.0,
+        "0.95": 1.0,
+        "0.99": 1.0,
+        "0.999": 1.0,
+        "1": 1.0
+      }
+    },
+    "WebDDoS": {
+      "rows": 413,
+      "quantiles": {
+        "0": 0.08525276093021766,
+        "0.001": 0.14540184186997135,
+        "0.01": 0.26233542753013084,
+        "0.05": 0.5585853715703379,
+        "0.25": 0.7939007475953131,
+        "0.5": 0.8481503362726278,
+        "0.75": 0.908985995015835,
+        "0.95": 1.0,
+        "0.99": 1.0,
+        "0.999": 1.0,
+        "1": 1.0
+      }
+    }
+  },
+  "audit": {
+    "classes": [
+      0,
+      1
+    ],
+    "attack_class": 1,
+    "input_sha256": "75e998095ab8d16324ac5763e95dee864895cf5c1093391b8d1ab255f3522c2c",
+    "model_sha256": "816e3ef0d2143c88ef8c59cfa7f17970cfae7b2e89a5684fccbba43d463e7c0b",
+    "sample_index_sha256": "5dc36cc39e83345e7f8de847eb4bcfb1ab47f6426eba46997faf99f394abdaf5",
+    "training_medians_exact_match": true,
+    "sample_original_counts": {
+      "BENIGN": 25000,
+      "DrDoS_DNS": 25000,
+      "DrDoS_LDAP": 25000,
+      "DrDoS_MSSQL": 25000,
+      "DrDoS_NTP": 25000,
+      "DrDoS_NetBIOS": 25000,
+      "DrDoS_SNMP": 25000,
+      "MSSQL": 25000,
+      "LDAP": 25000,
+      "Portmap": 25000,
+      "NetBIOS": 25000,
+      "Syn": 25000,
+      "UDP": 25000,
+      "UDPLag": 1873,
+      "DrDoS_UDP": 0,
+      "DrDoS_SSDP": 0,
+      "TFTP": 0,
+      "UDP-lag": 0,
+      "WebDDoS": 0
+    },
+    "sample_binary_counts": {
+      "1": 301873,
+      "0": 25000
+    },
+    "class_weight": "balanced_subsample",
+    "split_boundaries": [
+      "2018-12-01T12:00:42.467190+00:00",
+      "2018-12-01T13:29:49.067347+00:00"
+    ],
+    "notes": [
+      "Original metrics use float32 scores and >0.5; new decisions use float64 scores and >= threshold.",
+      "Reconstructed sample membership matches saved hash; saved imputer medians match training sample exactly.",
+      "AUC and all metrics use the same rows, targets and continuous attack scores."
+    ]
+  },
+  "test": {
+    "accuracy": 0.9999974803308326,
+    "attack_recall": 1.0,
+    "false_positive_rate": 0.0021119324181626186,
+    "benign_recall": 0.9978880675818373,
+    "macro_f1": 0.999470828104859,
+    "confusion_matrix": [
+      [
+        945,
+        2
+      ],
+      [
+        0,
+        792808
+      ]
+    ],
+    "support": {
+      "benign": 947,
+      "attack": 792808
+    },
+    "roc_auc": 0.9999999800210226,
+    "precision": 0.9999974773274808,
+    "balanced_accuracy": 0.9989440337909187,
+    "false_positive_count": 2,
+    "acceptance": {
+      "accuracy": true,
+      "attack_recall": true,
+      "benign_recall": true
+    }
+  },
+  "legacy_test": {
+    "accuracy": 0.3072194820820026,
+    "attack_recall": 0.3063919637541498,
+    "false_positive_rate": 0.0,
+    "benign_recall": 1.0,
+    "macro_f1": 0.23624917842391055,
+    "confusion_matrix": [
+      [
+        947,
+        0
+      ],
+      [
+        549898,
+        242910
+      ]
+    ],
+    "support": {
+      "benign": 947,
+      "attack": 792808
+    },
+    "roc_auc": 0.9999999800210226,
+    "precision": 1.0,
+    "balanced_accuracy": 0.653195981877075,
+    "false_positive_count": 0,
+    "acceptance": {
+      "accuracy": false,
+      "attack_recall": false,
+      "benign_recall": true
+    }
+  },
+  "test_at_0_5_inclusive_float64": {
+    "accuracy": 0.3072194820820026,
+    "attack_recall": 0.3063919637541498,
+    "false_positive_rate": 0.0,
+    "benign_recall": 1.0,
+    "macro_f1": 0.23624917842391055,
+    "confusion_matrix": [
+      [
+        947,
+        0
+      ],
+      [
+        549898,
+        242910
+      ]
+    ],
+    "support": {
+      "benign": 947,
+      "attack": 792808
+    },
+    "roc_auc": 0.9999999800210226,
+    "precision": 1.0,
+    "balanced_accuracy": 0.653195981877075,
+    "false_positive_count": 0,
+    "acceptance": {
+      "accuracy": false,
+      "attack_recall": false,
+      "benign_recall": true
+    }
+  },
+  "always_attack_test": {
+    "accuracy": 0.9988069366492179,
+    "attack_recall": 1.0,
+    "false_positive_rate": 1.0,
+    "benign_recall": 0.0,
+    "macro_f1": 0.49970155613108336,
+    "confusion_matrix": [
+      [
+        0,
+        947
+      ],
+      [
+        0,
+        792808
+      ]
+    ],
+    "support": {
+      "benign": 947,
+      "attack": 792808
+    },
+    "roc_auc": 0.5,
+    "precision": 0.9988069366492179,
+    "balanced_accuracy": 0.5,
+    "false_positive_count": 947,
+    "acceptance": {
+      "accuracy": true,
+      "attack_recall": true,
+      "benign_recall": false
+    }
+  },
+  "test_original_labels": {
+    "BENIGN": {
+      "rows": 947,
+      "selected_attack_prediction_rate": 0.0021119324181626186,
+      "legacy_attack_prediction_rate": 0.0
+    },
+    "Syn": {
+      "rows": 299953,
+      "selected_attack_prediction_rate": 1.0,
+      "legacy_attack_prediction_rate": 0.1813650805292829
+    },
+    "TFTP": {
+      "rows": 299129,
+      "selected_attack_prediction_rate": 1.0,
+      "legacy_attack_prediction_rate": 0.5507222636387645
+    },
+    "UDP-lag": {
+      "rows": 193707,
+      "selected_attack_prediction_rate": 1.0,
+      "legacy_attack_prediction_rate": 0.12262334350333236
+    },
+    "WebDDoS": {
+      "rows": 19,
+      "selected_attack_prediction_rate": 1.0,
+      "legacy_attack_prediction_rate": 1.0
+    }
+  },
+  "legacy_metrics_exact_match": true,
+  "test_precision_note": "Only 947 benign rows: each false positive changes FPR by 1/947.",
+  "evaluation_status": "Existing test is a diagnostic benchmark; changes informed by it require a fresh held-out evaluation."
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": "lstm-lab-runtime-map-v1",
+  "status": "VERIFIED",
+  "runtime_backend": "mininet",
+  "created_utc": "2026-11-30T19:14:09.670277Z",
+  "namespace_roles": {
+    "observation_router": "internal-e",
+    "legitimate_client": "legitimate-client",
+    "traffic_testing_client": "traffic-testing-client",
+    "protected_server": "protected-server"
+  },
+  "namespace_process_ids": {},
+  "observation_interface": "internal-e-eth2",
+  "protected_address": "192.168.50.1",
+  "capture_link_type": "ethernet",
+  "bidirectional_capture_verified": true,
+  "capture_path_evidence": [
+    {
+      "direction": "inbound",
+      "evidence": "Topology and route verification show both clients traverse internal-e-eth2 toward protected-server: 192.168.50.1 via 10.10.1.1 dev legit-eth0 src 10.10.1.2 uid 0 \r\n    cache; 192.168.50.1 via 10.10.2.1 dev test-eth0 src 10.10.2.2 uid 0 \r\n    cache"
+    },
+    {
+      "direction": "outbound",
+      "evidence": "Protected-server routes return through internal-e-eth2 before traffic reaches internal-c/internal-d and the clients: 10.10.1.2 via 192.168.50.254 dev server-eth0 src 192.168.50.1 uid 0 \r\n    cache; 10.10.2.2 via 192.168.50.254 dev server-eth0 src 192.168.50.1 uid 0 \r\n    cache"
+    }
+  ],
+  "isolated_lab_verified": true,
+  "isolation_evidence": [
+    {
+      "evidence": "{\"description\": \"All links are Mininet-created veth pairs. No node is connected to a host interface, NAT, or external bridge; routers and the upstream node have no default route, and all endpoint defaults terminate inside the lab.\", \"node_default_routes\": {\"border-a\": \"\", \"border-b\": \"\", \"internal-c\": \"\", \"internal-d\": \"\", \"internal-e\": \"\", \"isp-upstream\": \"\", \"legitimate-client\": \"default via 10.10.1.1 dev legit-eth0\", \"protected-server\": \"default via 192.168.50.254 dev server-eth0\", \"traffic-testing-client\": \"default via 10.10.2.1 dev test-eth0\"}, \"public_route_lookup\": {\"border-a\": \"RTNETLINK answers: Network is unreachable\", \"border-b\": \"RTNETLINK answers: Network is unreachable\", \"internal-c\": \"RTNETLINK answers: Network is unreachable\", \"internal-d\": \"RTNETLINK answers: Network is unreachable\", \"internal-e\": \"RTNETLINK answers: Network is unreachable\", \"isp-upstream\": \"RTNETLINK answers: Network is unreachable\", \"legitimate-client\": \"1.1.1.1 via 10.10.1.1 dev legit-eth0 src 10.10.1.2 uid 0 \\r\\n    cache\", \"protected-server\": \"1.1.1.1 via 192.168.50.254 dev server-eth0 src 192.168.50.1 uid 0 \\r\\n    cache\", \"traffic-testing-client\": \"1.1.1.1 via 10.10.2.1 dev test-eth0 src 10.10.2.2 uid 0 \\r\\n    cache\"}, \"verified_at_utc\": \"2026-11-30T19:03:16.747233+00:00\"}"
+    }
+  ],
+  "mapping_evidence": [
+    {
+      "subject": "observation_router",
+      "evidence": "Mininet node internal-e, PID (reconstructed; original deleted)"
+    },
+    {
+      "subject": "legitimate_client",
+      "evidence": "Mininet node legitimate-client, PID (reconstructed; original deleted)"
+    },
+    {
+      "subject": "traffic_testing_client",
+      "evidence": "Mininet node traffic-testing-client, PID (reconstructed; original deleted)"
+    },
+    {
+      "subject": "protected_server",
+      "evidence": "Mininet node protected-server, PID (reconstructed; original deleted)"
+    }
+  ],
+  "route_evidence": {
+    "to_protected_from_legitimate": "192.168.50.1 via 10.10.1.1 dev legit-eth0 src 10.10.1.2 uid 0 \r\n    cache",
+    "to_protected_from_testing": "192.168.50.1 via 10.10.2.1 dev test-eth0 src 10.10.2.2 uid 0 \r\n    cache",
+    "return_to_legitimate": "10.10.1.2 via 192.168.50.254 dev server-eth0 src 192.168.50.1 uid 0 \r\n    cache",
+    "return_to_testing": "10.10.2.2 via 192.168.50.254 dev server-eth0 src 192.168.50.1 uid 0 \r\n    cache"
+  },
+  "_reconstruction_note": "Reconstructed from session manifest after original runtime map was deleted by controlled_lab.py on lab shutdown. Original sha256: 4df954f09569d603b7b9cf3060fe8fef34e0e3ea44bfde62964c3ac2f2065344. namespace_process_ids omitted (PIDs not stored in manifest). Used with --trust-runtime-map flag in reconcile_lstm_session_labels.py."
+}

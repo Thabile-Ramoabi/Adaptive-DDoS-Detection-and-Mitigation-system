@@ -1,0 +1,16 @@
+version: 1
+nodes:
+  tier2_border: [border-a, border-b]
+  tier3_internal: [internal-c, internal-d, internal-e]
+  tier1_upstream: [isp-upstream]
+  endpoints: [legitimate-client, traffic-testing-client, protected-server]
+links:
+  - [legitimate-client, border-a]
+  - [traffic-testing-client, border-b]
+  - [border-a, internal-c]
+  - [border-b, internal-d]
+  - [internal-c, internal-e]
+  - [internal-d, internal-e]
+  - [internal-e, protected-server]
+  - [isp-upstream, border-a]
+  - [isp-upstream, border-b]

@@ -1,0 +1,230 @@
+{
+  "date": "2026-10-08",
+  "status": "No demonstrably independent labelled capture/window available; no new performance evaluation performed",
+  "inventory": [
+    {
+      "path": "data/interim/.gitkeep",
+      "bytes": 0
+    },
+    {
+      "path": "data/interim/cic-ddos-2019/profile-audit.json",
+      "bytes": 52057
+    },
+    {
+      "path": "data/interim/cic-ddos-2019/profile.json",
+      "bytes": 22056
+    },
+    {
+      "path": "data/interim/cic-ddos-2019/raw-integrity-before.json",
+      "bytes": 219
+    },
+    {
+      "path": "data/processed/.gitkeep",
+      "bytes": 0
+    },
+    {
+      "path": "data/processed/cic-ddos-2019/cleaned-audit.json",
+      "bytes": 15338
+    },
+    {
+      "path": "data/processed/cic-ddos-2019/cleaned.csv.gz",
+      "bytes": 227888547
+    },
+    {
+      "path": "data/raw/.gitkeep",
+      "bytes": 0
+    },
+    {
+      "path": "data/raw/cic-ddos-2019.csv",
+      "bytes": 2343209369
+    },
+    {
+      "path": "data/README.md",
+      "bytes": 98
+    }
+  ],
+  "raw_sha256": "5e05241bb125adff00f056b765e74564aa235356a42939d2506e471b09684694",
+  "cleaned_sha256": "75e998095ab8d16324ac5763e95dee864895cf5c1093391b8d1ab255f3522c2c",
+  "model_sha256": "816e3ef0d2143c88ef8c59cfa7f17970cfae7b2e89a5684fccbba43d463e7c0b",
+  "threshold": 0.06613759832355048,
+  "raw_rows": 5291694,
+  "cleaned_rows": 5291694,
+  "binary_counts": {
+    "BENIGN": 36029,
+    "ATTACK": 5255665
+  },
+  "original_label_counts": {
+    "Syn": 781676,
+    "NetBIOS": 502883,
+    "UDP": 386346,
+    "MSSQL": 313837,
+    "DrDoS_LDAP": 299947,
+    "DrDoS_SSDP": 299878,
+    "DrDoS_SNMP": 299506,
+    "DrDoS_NetBIOS": 299401,
+    "DrDoS_MSSQL": 299342,
+    "TFTP": 299129,
+    "DrDoS_UDP": 299022,
+    "DrDoS_DNS": 298203,
+    "UDP-lag": 295865,
+    "DrDoS_NTP": 287212,
+    "Portmap": 186960,
+    "LDAP": 104153,
+    "BENIGN": 36029,
+    "UDPLag": 1873,
+    "WebDDoS": 432
+  },
+  "prior_partitions": {
+    "train_fraction": 0.7,
+    "validation_fraction": 0.15,
+    "test_fraction": 0.15,
+    "boundary_timestamps_utc": [
+      "2018-12-01T12:00:42.467190+00:00",
+      "2018-12-01T13:29:49.067347+00:00"
+    ],
+    "partitions": {
+      "train": {
+        "rows": 3704185,
+        "time_range_utc": {
+          "start": "2018-11-03T09:18:16.964447+00:00",
+          "end": "2018-12-01T12:00:42.466936+00:00"
+        },
+        "target_counts": {
+          "benign": 29872,
+          "attack": 3674313
+        },
+        "original_label_counts": {
+          "NetBIOS": 502883,
+          "Syn": 481723,
+          "UDP": 386346,
+          "MSSQL": 313837,
+          "DrDoS_LDAP": 299947,
+          "DrDoS_NetBIOS": 299401,
+          "DrDoS_MSSQL": 299342,
+          "DrDoS_DNS": 298203,
+          "DrDoS_NTP": 287212,
+          "DrDoS_SNMP": 212433,
+          "Portmap": 186960,
+          "LDAP": 104153,
+          "BENIGN": 29872,
+          "UDPLag": 1873,
+          "DrDoS_UDP": 0,
+          "DrDoS_SSDP": 0,
+          "TFTP": 0,
+          "UDP-lag": 0,
+          "WebDDoS": 0
+        }
+      },
+      "validation": {
+        "rows": 793754,
+        "time_range_utc": {
+          "start": "2018-12-01T12:00:42.467190+00:00",
+          "end": "2018-12-01T13:29:49.067292+00:00"
+        },
+        "target_counts": {
+          "benign": 5210,
+          "attack": 788544
+        },
+        "original_label_counts": {
+          "DrDoS_SSDP": 299878,
+          "DrDoS_UDP": 299022,
+          "UDP-lag": 102158,
+          "DrDoS_SNMP": 87073,
+          "BENIGN": 5210,
+          "WebDDoS": 413,
+          "DrDoS_DNS": 0,
+          "DrDoS_LDAP": 0,
+          "DrDoS_NTP": 0,
+          "DrDoS_NetBIOS": 0,
+          "DrDoS_MSSQL": 0,
+          "MSSQL": 0,
+          "LDAP": 0,
+          "NetBIOS": 0,
+          "Portmap": 0,
+          "TFTP": 0,
+          "Syn": 0,
+          "UDP": 0,
+          "UDPLag": 0
+        }
+      },
+      "test": {
+        "rows": 793755,
+        "time_range_utc": {
+          "start": "2018-12-01T13:29:49.067347+00:00",
+          "end": "2018-12-01T13:39:56.463599+00:00"
+        },
+        "target_counts": {
+          "benign": 947,
+          "attack": 792808
+        },
+        "original_label_counts": {
+          "Syn": 299953,
+          "TFTP": 299129,
+          "UDP-lag": 193707,
+          "BENIGN": 947,
+          "WebDDoS": 19,
+          "DrDoS_LDAP": 0,
+          "DrDoS_DNS": 0,
+          "DrDoS_MSSQL": 0,
+          "DrDoS_NTP": 0,
+          "DrDoS_NetBIOS": 0,
+          "DrDoS_SNMP": 0,
+          "MSSQL": 0,
+          "LDAP": 0,
+          "DrDoS_UDP": 0,
+          "DrDoS_SSDP": 0,
+          "NetBIOS": 0,
+          "Portmap": 0,
+          "UDP": 0,
+          "UDPLag": 0
+        }
+      }
+    }
+  },
+  "actual_training_sample": {
+    "max_rows_per_original_label": 25000,
+    "rows_used": 326873,
+    "rows_by_original_label": {
+      "BENIGN": 25000,
+      "DrDoS_DNS": 25000,
+      "DrDoS_LDAP": 25000,
+      "DrDoS_MSSQL": 25000,
+      "DrDoS_NTP": 25000,
+      "DrDoS_NetBIOS": 25000,
+      "DrDoS_SNMP": 25000,
+      "MSSQL": 25000,
+      "LDAP": 25000,
+      "Portmap": 25000,
+      "NetBIOS": 25000,
+      "Syn": 25000,
+      "UDP": 25000,
+      "UDPLag": 1873,
+      "DrDoS_UDP": 0,
+      "DrDoS_SSDP": 0,
+      "TFTP": 0,
+      "UDP-lag": 0,
+      "WebDDoS": 0
+    }
+  },
+  "unsampled_training_rows": 3377312,
+  "source_lineage": "cleaned-audit.json identifies raw combined CSV and states all well-formed rows retained; current raw hash matches recorded raw-integrity-before hash; current cleaned/model hashes match prior reports",
+  "exact_overlap_status": "No separate candidate file exists. Raw and cleaned share row lineage under documented cleaning; full raw-to-cleaned normalized row equality was not recomputed. No new candidate row screen was run.",
+  "limitations": [
+    "Original capture filenames/PCAP hashes/site IDs and day/window membership absent",
+    "Source timestamps span 2018-11-03 to 2018-12-01; date conversion/timezone provenance unresolved",
+    "Unsampled training rows are not independent captures; sampled rows spread across original labels and no complete unused capture/window is established",
+    "Training medians and model fitted to 326873 sampled rows; all validation and test rows previously evaluated and threshold selected on validation",
+    "Campaign/window overlap and near duplicates cannot be resolved from combined CSV lineage alone"
+  ],
+  "measured_independent_metrics": null,
+  "verification": {
+    "ml_contract_tests_passed": 20,
+    "ruff": "passed",
+    "feature_order_matches_saved_pipeline": true,
+    "model_classes": [
+      0,
+      1
+    ],
+    "raw_profile_label_counts_match_saved_report": true
+  }
+}

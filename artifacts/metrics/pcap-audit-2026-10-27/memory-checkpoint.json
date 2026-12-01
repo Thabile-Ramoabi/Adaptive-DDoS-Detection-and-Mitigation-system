@@ -1,0 +1,7 @@
+{
+  "worker_pid": 15060,
+  "checkpoint_completed_members": 184,
+  "observed_peak_working_set_bytes": 50384896,
+  "observed_working_set_bytes": 43540480,
+  "measurement": "PowerShell Get-Process checkpoint; not continuous or terminal peak"
+}

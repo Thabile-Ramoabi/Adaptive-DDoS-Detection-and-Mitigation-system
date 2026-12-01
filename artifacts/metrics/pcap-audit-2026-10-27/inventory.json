@@ -1,0 +1,2017 @@
+{
+  "disk_before": {
+    "total": 510923894784,
+    "used": 491627212800,
+    "free": 19296681984
+  },
+  "files": [
+    {
+      "path": "data\\raw\\cic-ddos-2019-official\\pcaps\\PCAP-01-12_0-0249.zip",
+      "bytes": 7882529451,
+      "members": [
+        {
+          "name": "SAT-01-12-2018_0",
+          "compressed_bytes": 99239408,
+          "uncompressed_bytes": 200000255,
+          "compression": 8,
+          "crc32": "f570fd95",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_01",
+          "compressed_bytes": 23957263,
+          "uncompressed_bytes": 200000146,
+          "compression": 8,
+          "crc32": "6e355c1a",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_02",
+          "compressed_bytes": 24581197,
+          "uncompressed_bytes": 200000302,
+          "compression": 8,
+          "crc32": "433abce5",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_03",
+          "compressed_bytes": 25084072,
+          "uncompressed_bytes": 200000164,
+          "compression": 8,
+          "crc32": "09319f6c",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_04",
+          "compressed_bytes": 25983692,
+          "uncompressed_bytes": 200000238,
+          "compression": 8,
+          "crc32": "c42807bf",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_05",
+          "compressed_bytes": 24520850,
+          "uncompressed_bytes": 200000378,
+          "compression": 8,
+          "crc32": "376e90ef",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_06",
+          "compressed_bytes": 24504014,
+          "uncompressed_bytes": 200000470,
+          "compression": 8,
+          "crc32": "7851fb95",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_07",
+          "compressed_bytes": 25110862,
+          "uncompressed_bytes": 200000050,
+          "compression": 8,
+          "crc32": "c7e31f81",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_08",
+          "compressed_bytes": 25300485,
+          "uncompressed_bytes": 200000038,
+          "compression": 8,
+          "crc32": "a4be07e8",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_09",
+          "compressed_bytes": 25839882,
+          "uncompressed_bytes": 200000094,
+          "compression": 8,
+          "crc32": "0c7ee276",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_010",
+          "compressed_bytes": 25300553,
+          "uncompressed_bytes": 200000036,
+          "compression": 8,
+          "crc32": "30ebfb41",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_011",
+          "compressed_bytes": 25385814,
+          "uncompressed_bytes": 200000284,
+          "compression": 8,
+          "crc32": "f63bf126",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_012",
+          "compressed_bytes": 26100354,
+          "uncompressed_bytes": 200000411,
+          "compression": 8,
+          "crc32": "f65189ae",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_013",
+          "compressed_bytes": 25566622,
+          "uncompressed_bytes": 200000376,
+          "compression": 8,
+          "crc32": "c8c69ddb",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_014",
+          "compressed_bytes": 25467132,
+          "uncompressed_bytes": 200000482,
+          "compression": 8,
+          "crc32": "5380fa79",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_015",
+          "compressed_bytes": 24865757,
+          "uncompressed_bytes": 200000440,
+          "compression": 8,
+          "crc32": "830a1519",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_016",
+          "compressed_bytes": 24248260,
+          "uncompressed_bytes": 200000272,
+          "compression": 8,
+          "crc32": "eac3cd71",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_017",
+          "compressed_bytes": 25018405,
+          "uncompressed_bytes": 200000322,
+          "compression": 8,
+          "crc32": "badeab3c",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_018",
+          "compressed_bytes": 25284670,
+          "uncompressed_bytes": 200000108,
+          "compression": 8,
+          "crc32": "31a84fc6",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_019",
+          "compressed_bytes": 25627973,
+          "uncompressed_bytes": 200000094,
+          "compression": 8,
+          "crc32": "f20dee71",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_020",
+          "compressed_bytes": 25303251,
+          "uncompressed_bytes": 200000214,
+          "compression": 8,
+          "crc32": "bc5825d2",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_021",
+          "compressed_bytes": 24697641,
+          "uncompressed_bytes": 200000396,
+          "compression": 8,
+          "crc32": "10c30335",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_022",
+          "compressed_bytes": 22947309,
+          "uncompressed_bytes": 200000476,
+          "compression": 8,
+          "crc32": "85316a80",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_023",
+          "compressed_bytes": 23207739,
+          "uncompressed_bytes": 200000234,
+          "compression": 8,
+          "crc32": "295796f0",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_024",
+          "compressed_bytes": 22523715,
+          "uncompressed_bytes": 200000228,
+          "compression": 8,
+          "crc32": "fb5b21c9",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_025",
+          "compressed_bytes": 22540134,
+          "uncompressed_bytes": 200000162,
+          "compression": 8,
+          "crc32": "310a720e",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_026",
+          "compressed_bytes": 22701620,
+          "uncompressed_bytes": 200000022,
+          "compression": 8,
+          "crc32": "de7189e2",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_027",
+          "compressed_bytes": 21784070,
+          "uncompressed_bytes": 200000128,
+          "compression": 8,
+          "crc32": "a74350c2",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_028",
+          "compressed_bytes": 23452599,
+          "uncompressed_bytes": 200000270,
+          "compression": 8,
+          "crc32": "4f5fe035",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_029",
+          "compressed_bytes": 23137771,
+          "uncompressed_bytes": 200000200,
+          "compression": 8,
+          "crc32": "43452acd",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_030",
+          "compressed_bytes": 22931429,
+          "uncompressed_bytes": 200000374,
+          "compression": 8,
+          "crc32": "01010350",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_031",
+          "compressed_bytes": 22108874,
+          "uncompressed_bytes": 200000056,
+          "compression": 8,
+          "crc32": "37fa29b8",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_032",
+          "compressed_bytes": 22809176,
+          "uncompressed_bytes": 200000432,
+          "compression": 8,
+          "crc32": "e507c353",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_033",
+          "compressed_bytes": 22252888,
+          "uncompressed_bytes": 200000400,
+          "compression": 8,
+          "crc32": "a00619c1",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_034",
+          "compressed_bytes": 22410643,
+          "uncompressed_bytes": 200000012,
+          "compression": 8,
+          "crc32": "fe5ac269",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_035",
+          "compressed_bytes": 22273768,
+          "uncompressed_bytes": 200000280,
+          "compression": 8,
+          "crc32": "3a71e544",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_036",
+          "compressed_bytes": 21554286,
+          "uncompressed_bytes": 200000094,
+          "compression": 8,
+          "crc32": "c8e45a13",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_037",
+          "compressed_bytes": 22329549,
+          "uncompressed_bytes": 200000028,
+          "compression": 8,
+          "crc32": "afc890ae",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_038",
+          "compressed_bytes": 22448171,
+          "uncompressed_bytes": 200000170,
+          "compression": 8,
+          "crc32": "f1681865",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_039",
+          "compressed_bytes": 22608299,
+          "uncompressed_bytes": 200000154,
+          "compression": 8,
+          "crc32": "902589ac",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_040",
+          "compressed_bytes": 23194368,
+          "uncompressed_bytes": 200000340,
+          "compression": 8,
+          "crc32": "c18fec2e",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_041",
+          "compressed_bytes": 22357816,
+          "uncompressed_bytes": 200000056,
+          "compression": 8,
+          "crc32": "e661c973",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_042",
+          "compressed_bytes": 22417518,
+          "uncompressed_bytes": 200000422,
+          "compression": 8,
+          "crc32": "5c7ec2af",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_043",
+          "compressed_bytes": 22316034,
+          "uncompressed_bytes": 200000224,
+          "compression": 8,
+          "crc32": "6e5f0491",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_044",
+          "compressed_bytes": 22239837,
+          "uncompressed_bytes": 200000440,
+          "compression": 8,
+          "crc32": "e5a70859",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_045",
+          "compressed_bytes": 22372436,
+          "uncompressed_bytes": 200000456,
+          "compression": 8,
+          "crc32": "e809bfd2",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_046",
+          "compressed_bytes": 22119049,
+          "uncompressed_bytes": 200000238,
+          "compression": 8,
+          "crc32": "d7a34db5",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_047",
+          "compressed_bytes": 23096648,
+          "uncompressed_bytes": 200000496,
+          "compression": 8,
+          "crc32": "62a6826d",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_048",
+          "compressed_bytes": 22873491,
+          "uncompressed_bytes": 200000162,
+          "compression": 8,
+          "crc32": "6a0c799f",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_049",
+          "compressed_bytes": 22083358,
+          "uncompressed_bytes": 200000100,
+          "compression": 8,
+          "crc32": "9fb5ef5e",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_050",
+          "compressed_bytes": 23233128,
+          "uncompressed_bytes": 200000018,
+          "compression": 8,
+          "crc32": "43c1850b",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_051",
+          "compressed_bytes": 23035759,
+          "uncompressed_bytes": 200000430,
+          "compression": 8,
+          "crc32": "110107ff",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_052",
+          "compressed_bytes": 22702030,
+          "uncompressed_bytes": 200000418,
+          "compression": 8,
+          "crc32": "cad5ab13",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_053",
+          "compressed_bytes": 22625028,
+          "uncompressed_bytes": 200000154,
+          "compression": 8,
+          "crc32": "bc52dde7",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_054",
+          "compressed_bytes": 23067761,
+          "uncompressed_bytes": 200000218,
+          "compression": 8,
+          "crc32": "0f87c585",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_055",
+          "compressed_bytes": 22844608,
+          "uncompressed_bytes": 200000376,
+          "compression": 8,
+          "crc32": "d08ce7d9",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_056",
+          "compressed_bytes": 22379004,
+          "uncompressed_bytes": 200000426,
+          "compression": 8,
+          "crc32": "1469dd3c",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_057",
+          "compressed_bytes": 22650270,
+          "uncompressed_bytes": 200000106,
+          "compression": 8,
+          "crc32": "e99c49a5",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_058",
+          "compressed_bytes": 23373362,
+          "uncompressed_bytes": 200000456,
+          "compression": 8,
+          "crc32": "d68a0709",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_059",
+          "compressed_bytes": 22617860,
+          "uncompressed_bytes": 200000259,
+          "compression": 8,
+          "crc32": "81db3b5b",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_060",
+          "compressed_bytes": 22663097,
+          "uncompressed_bytes": 200000108,
+          "compression": 8,
+          "crc32": "6095fbbd",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_061",
+          "compressed_bytes": 22397957,
+          "uncompressed_bytes": 200000267,
+          "compression": 8,
+          "crc32": "2c7fa615",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_062",
+          "compressed_bytes": 22589571,
+          "uncompressed_bytes": 200000108,
+          "compression": 8,
+          "crc32": "59760363",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_063",
+          "compressed_bytes": 22357950,
+          "uncompressed_bytes": 200000136,
+          "compression": 8,
+          "crc32": "f52f4879",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_064",
+          "compressed_bytes": 23082292,
+          "uncompressed_bytes": 200000151,
+          "compression": 8,
+          "crc32": "53ae86a4",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_065",
+          "compressed_bytes": 23249024,
+          "uncompressed_bytes": 200000204,
+          "compression": 8,
+          "crc32": "cb80b22d",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_066",
+          "compressed_bytes": 22839452,
+          "uncompressed_bytes": 200000400,
+          "compression": 8,
+          "crc32": "7aeed244",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_067",
+          "compressed_bytes": 22664743,
+          "uncompressed_bytes": 200000368,
+          "compression": 8,
+          "crc32": "1fa9d937",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_068",
+          "compressed_bytes": 22645205,
+          "uncompressed_bytes": 200000046,
+          "compression": 8,
+          "crc32": "b2fe1edf",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_069",
+          "compressed_bytes": 22857481,
+          "uncompressed_bytes": 200000160,
+          "compression": 8,
+          "crc32": "27d78b30",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_070",
+          "compressed_bytes": 22707430,
+          "uncompressed_bytes": 200000399,
+          "compression": 8,
+          "crc32": "6fd61bb3",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_071",
+          "compressed_bytes": 22838995,
+          "uncompressed_bytes": 200000326,
+          "compression": 8,
+          "crc32": "9d45f50f",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_072",
+          "compressed_bytes": 22968985,
+          "uncompressed_bytes": 200000078,
+          "compression": 8,
+          "crc32": "00808188",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_073",
+          "compressed_bytes": 22825548,
+          "uncompressed_bytes": 200000394,
+          "compression": 8,
+          "crc32": "772486ca",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_074",
+          "compressed_bytes": 22357925,
+          "uncompressed_bytes": 200000052,
+          "compression": 8,
+          "crc32": "e1fb6d6a",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_075",
+          "compressed_bytes": 23559536,
+          "uncompressed_bytes": 200000122,
+          "compression": 8,
+          "crc32": "42a01818",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_076",
+          "compressed_bytes": 23171770,
+          "uncompressed_bytes": 200000491,
+          "compression": 8,
+          "crc32": "43a36e4f",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_077",
+          "compressed_bytes": 22929947,
+          "uncompressed_bytes": 200000138,
+          "compression": 8,
+          "crc32": "30d1b0dd",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_078",
+          "compressed_bytes": 22839227,
+          "uncompressed_bytes": 200000077,
+          "compression": 8,
+          "crc32": "a118a4d9",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_079",
+          "compressed_bytes": 22628907,
+          "uncompressed_bytes": 200000394,
+          "compression": 8,
+          "crc32": "53782316",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_080",
+          "compressed_bytes": 22678457,
+          "uncompressed_bytes": 200000462,
+          "compression": 8,
+          "crc32": "77c05458",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_081",
+          "compressed_bytes": 22872165,
+          "uncompressed_bytes": 200000315,
+          "compression": 8,
+          "crc32": "62c76cf2",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_082",
+          "compressed_bytes": 23328639,
+          "uncompressed_bytes": 200000330,
+          "compression": 8,
+          "crc32": "34dac3aa",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_083",
+          "compressed_bytes": 22927517,
+          "uncompressed_bytes": 200000140,
+          "compression": 8,
+          "crc32": "ce7557fc",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_084",
+          "compressed_bytes": 22622544,
+          "uncompressed_bytes": 200000470,
+          "compression": 8,
+          "crc32": "f663f0b9",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_085",
+          "compressed_bytes": 23123949,
+          "uncompressed_bytes": 200000424,
+          "compression": 8,
+          "crc32": "6d98e4a8",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_086",
+          "compressed_bytes": 23081105,
+          "uncompressed_bytes": 200000249,
+          "compression": 8,
+          "crc32": "d1bd1440",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_087",
+          "compressed_bytes": 23140197,
+          "uncompressed_bytes": 200000030,
+          "compression": 8,
+          "crc32": "76bf94a5",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_088",
+          "compressed_bytes": 23182036,
+          "uncompressed_bytes": 200000490,
+          "compression": 8,
+          "crc32": "0beca266",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_089",
+          "compressed_bytes": 22843548,
+          "uncompressed_bytes": 200000137,
+          "compression": 8,
+          "crc32": "c535dbc4",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_090",
+          "compressed_bytes": 23372846,
+          "uncompressed_bytes": 200000278,
+          "compression": 8,
+          "crc32": "b3d9ddf9",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_091",
+          "compressed_bytes": 22943828,
+          "uncompressed_bytes": 200000208,
+          "compression": 8,
+          "crc32": "95724f55",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_092",
+          "compressed_bytes": 22857566,
+          "uncompressed_bytes": 200000451,
+          "compression": 8,
+          "crc32": "e5289ce9",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_093",
+          "compressed_bytes": 23545461,
+          "uncompressed_bytes": 200000049,
+          "compression": 8,
+          "crc32": "c717cdc9",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_094",
+          "compressed_bytes": 22316385,
+          "uncompressed_bytes": 200000316,
+          "compression": 8,
+          "crc32": "c566c0ae",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_095",
+          "compressed_bytes": 22039993,
+          "uncompressed_bytes": 200000112,
+          "compression": 8,
+          "crc32": "9550c28e",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_096",
+          "compressed_bytes": 22712942,
+          "uncompressed_bytes": 200000221,
+          "compression": 8,
+          "crc32": "89daadef",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_097",
+          "compressed_bytes": 22687236,
+          "uncompressed_bytes": 200000116,
+          "compression": 8,
+          "crc32": "9a6032b0",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_098",
+          "compressed_bytes": 23370552,
+          "uncompressed_bytes": 200000148,
+          "compression": 8,
+          "crc32": "ee57ef87",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_099",
+          "compressed_bytes": 22773328,
+          "uncompressed_bytes": 200000332,
+          "compression": 8,
+          "crc32": "5e566be2",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0100",
+          "compressed_bytes": 22160170,
+          "uncompressed_bytes": 200000448,
+          "compression": 8,
+          "crc32": "8ed3f9b4",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0101",
+          "compressed_bytes": 22729426,
+          "uncompressed_bytes": 200000434,
+          "compression": 8,
+          "crc32": "5ac2b86b",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0102",
+          "compressed_bytes": 22549029,
+          "uncompressed_bytes": 200000135,
+          "compression": 8,
+          "crc32": "3e2fb350",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0103",
+          "compressed_bytes": 22831595,
+          "uncompressed_bytes": 200000064,
+          "compression": 8,
+          "crc32": "6a3e190d",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0104",
+          "compressed_bytes": 23181195,
+          "uncompressed_bytes": 200000158,
+          "compression": 8,
+          "crc32": "255edc65",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0105",
+          "compressed_bytes": 22621426,
+          "uncompressed_bytes": 200000354,
+          "compression": 8,
+          "crc32": "09e1dbeb",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0106",
+          "compressed_bytes": 21986381,
+          "uncompressed_bytes": 200000498,
+          "compression": 8,
+          "crc32": "c2222f65",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0107",
+          "compressed_bytes": 22957222,
+          "uncompressed_bytes": 200000024,
+          "compression": 8,
+          "crc32": "971c419f",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0108",
+          "compressed_bytes": 23260797,
+          "uncompressed_bytes": 200000234,
+          "compression": 8,
+          "crc32": "fc4b0b82",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0109",
+          "compressed_bytes": 22489746,
+          "uncompressed_bytes": 200000469,
+          "compression": 8,
+          "crc32": "67995059",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0110",
+          "compressed_bytes": 23085594,
+          "uncompressed_bytes": 200000311,
+          "compression": 8,
+          "crc32": "6bab1665",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0111",
+          "compressed_bytes": 23376673,
+          "uncompressed_bytes": 200000032,
+          "compression": 8,
+          "crc32": "01f8de2e",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0112",
+          "compressed_bytes": 23159165,
+          "uncompressed_bytes": 200000034,
+          "compression": 8,
+          "crc32": "23d3c376",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0113",
+          "compressed_bytes": 23039979,
+          "uncompressed_bytes": 200000409,
+          "compression": 8,
+          "crc32": "0ee1f2b8",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0114",
+          "compressed_bytes": 23015371,
+          "uncompressed_bytes": 200000284,
+          "compression": 8,
+          "crc32": "1e40075d",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0115",
+          "compressed_bytes": 22725500,
+          "uncompressed_bytes": 200000416,
+          "compression": 8,
+          "crc32": "f2db7ad2",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0116",
+          "compressed_bytes": 22931602,
+          "uncompressed_bytes": 200000158,
+          "compression": 8,
+          "crc32": "b8d3fa0f",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0117",
+          "compressed_bytes": 22570366,
+          "uncompressed_bytes": 200000132,
+          "compression": 8,
+          "crc32": "02f9c672",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0118",
+          "compressed_bytes": 22635499,
+          "uncompressed_bytes": 200000304,
+          "compression": 8,
+          "crc32": "7d4760c9",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0119",
+          "compressed_bytes": 22832141,
+          "uncompressed_bytes": 200000001,
+          "compression": 8,
+          "crc32": "82f9f4cb",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0120",
+          "compressed_bytes": 22551408,
+          "uncompressed_bytes": 200000340,
+          "compression": 8,
+          "crc32": "2662435f",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0121",
+          "compressed_bytes": 23168174,
+          "uncompressed_bytes": 200000426,
+          "compression": 8,
+          "crc32": "5363d681",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0122",
+          "compressed_bytes": 22542314,
+          "uncompressed_bytes": 200000018,
+          "compression": 8,
+          "crc32": "76686fbb",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0123",
+          "compressed_bytes": 22286238,
+          "uncompressed_bytes": 200000230,
+          "compression": 8,
+          "crc32": "1de7f2b1",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0124",
+          "compressed_bytes": 22952389,
+          "uncompressed_bytes": 200000442,
+          "compression": 8,
+          "crc32": "a92b2ca6",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0125",
+          "compressed_bytes": 22517026,
+          "uncompressed_bytes": 200000138,
+          "compression": 8,
+          "crc32": "c4190ecf",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0126",
+          "compressed_bytes": 23277603,
+          "uncompressed_bytes": 200000222,
+          "compression": 8,
+          "crc32": "5cede8c8",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0127",
+          "compressed_bytes": 22799969,
+          "uncompressed_bytes": 200000148,
+          "compression": 8,
+          "crc32": "0a1cb8c6",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0128",
+          "compressed_bytes": 23216245,
+          "uncompressed_bytes": 200000120,
+          "compression": 8,
+          "crc32": "a51cd96b",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0129",
+          "compressed_bytes": 23610708,
+          "uncompressed_bytes": 200000198,
+          "compression": 8,
+          "crc32": "4ba67909",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0130",
+          "compressed_bytes": 22855462,
+          "uncompressed_bytes": 200000436,
+          "compression": 8,
+          "crc32": "855ead29",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0131",
+          "compressed_bytes": 23139220,
+          "uncompressed_bytes": 200000082,
+          "compression": 8,
+          "crc32": "48e4c057",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0132",
+          "compressed_bytes": 23737860,
+          "uncompressed_bytes": 200000474,
+          "compression": 8,
+          "crc32": "bd1a6221",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0133",
+          "compressed_bytes": 23226455,
+          "uncompressed_bytes": 200000478,
+          "compression": 8,
+          "crc32": "db8df822",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0134",
+          "compressed_bytes": 22604199,
+          "uncompressed_bytes": 200000454,
+          "compression": 8,
+          "crc32": "15e43928",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0135",
+          "compressed_bytes": 23407860,
+          "uncompressed_bytes": 200000332,
+          "compression": 8,
+          "crc32": "7cd40e72",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0136",
+          "compressed_bytes": 22872311,
+          "uncompressed_bytes": 200000168,
+          "compression": 8,
+          "crc32": "b7b88a57",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0137",
+          "compressed_bytes": 22817298,
+          "uncompressed_bytes": 200000156,
+          "compression": 8,
+          "crc32": "d3367688",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0138",
+          "compressed_bytes": 22619546,
+          "uncompressed_bytes": 200000264,
+          "compression": 8,
+          "crc32": "1a69b413",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0139",
+          "compressed_bytes": 23274744,
+          "uncompressed_bytes": 200000210,
+          "compression": 8,
+          "crc32": "f7ad3fd1",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0140",
+          "compressed_bytes": 23175042,
+          "uncompressed_bytes": 200000326,
+          "compression": 8,
+          "crc32": "db240cad",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0141",
+          "compressed_bytes": 23418216,
+          "uncompressed_bytes": 200000182,
+          "compression": 8,
+          "crc32": "57fbff7f",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0142",
+          "compressed_bytes": 23093962,
+          "uncompressed_bytes": 200000306,
+          "compression": 8,
+          "crc32": "8088cdaa",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0143",
+          "compressed_bytes": 23028987,
+          "uncompressed_bytes": 200000278,
+          "compression": 8,
+          "crc32": "14e6d243",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0144",
+          "compressed_bytes": 23474300,
+          "uncompressed_bytes": 200000384,
+          "compression": 8,
+          "crc32": "92becaa7",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0145",
+          "compressed_bytes": 22892084,
+          "uncompressed_bytes": 200000284,
+          "compression": 8,
+          "crc32": "2bcb8060",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0146",
+          "compressed_bytes": 23394680,
+          "uncompressed_bytes": 200000350,
+          "compression": 8,
+          "crc32": "496b59c1",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0147",
+          "compressed_bytes": 22719327,
+          "uncompressed_bytes": 200000160,
+          "compression": 8,
+          "crc32": "dc062b50",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0148",
+          "compressed_bytes": 22941907,
+          "uncompressed_bytes": 200000412,
+          "compression": 8,
+          "crc32": "bee04fb8",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0149",
+          "compressed_bytes": 22893276,
+          "uncompressed_bytes": 200000096,
+          "compression": 8,
+          "crc32": "e12ddf1d",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0150",
+          "compressed_bytes": 23471657,
+          "uncompressed_bytes": 200000440,
+          "compression": 8,
+          "crc32": "1779b737",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0151",
+          "compressed_bytes": 23463314,
+          "uncompressed_bytes": 200000032,
+          "compression": 8,
+          "crc32": "45612f81",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0152",
+          "compressed_bytes": 22989507,
+          "uncompressed_bytes": 200000474,
+          "compression": 8,
+          "crc32": "75dedcf0",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0153",
+          "compressed_bytes": 22902862,
+          "uncompressed_bytes": 200000420,
+          "compression": 8,
+          "crc32": "de371257",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0154",
+          "compressed_bytes": 23156054,
+          "uncompressed_bytes": 200000060,
+          "compression": 8,
+          "crc32": "53e1b73d",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0155",
+          "compressed_bytes": 23649932,
+          "uncompressed_bytes": 200000132,
+          "compression": 8,
+          "crc32": "5a92e444",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0156",
+          "compressed_bytes": 22987678,
+          "uncompressed_bytes": 200000466,
+          "compression": 8,
+          "crc32": "10c07390",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0157",
+          "compressed_bytes": 23253380,
+          "uncompressed_bytes": 200000240,
+          "compression": 8,
+          "crc32": "f0abc25a",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0158",
+          "compressed_bytes": 23161193,
+          "uncompressed_bytes": 200000386,
+          "compression": 8,
+          "crc32": "dd1412b6",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0159",
+          "compressed_bytes": 23174018,
+          "uncompressed_bytes": 200000376,
+          "compression": 8,
+          "crc32": "03ee1e7c",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0160",
+          "compressed_bytes": 22800811,
+          "uncompressed_bytes": 200000496,
+          "compression": 8,
+          "crc32": "96649630",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0161",
+          "compressed_bytes": 22546937,
+          "uncompressed_bytes": 200000008,
+          "compression": 8,
+          "crc32": "3a9fdc69",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0162",
+          "compressed_bytes": 22956114,
+          "uncompressed_bytes": 200000360,
+          "compression": 8,
+          "crc32": "dea3e0c8",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0163",
+          "compressed_bytes": 22958172,
+          "uncompressed_bytes": 200000400,
+          "compression": 8,
+          "crc32": "41627967",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0164",
+          "compressed_bytes": 22732476,
+          "uncompressed_bytes": 200000136,
+          "compression": 8,
+          "crc32": "eacd48a8",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0165",
+          "compressed_bytes": 22963539,
+          "uncompressed_bytes": 200000018,
+          "compression": 8,
+          "crc32": "b52dd79b",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0166",
+          "compressed_bytes": 23287793,
+          "uncompressed_bytes": 200000146,
+          "compression": 8,
+          "crc32": "e514bc84",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0167",
+          "compressed_bytes": 21914927,
+          "uncompressed_bytes": 200000246,
+          "compression": 8,
+          "crc32": "cb11cb6d",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0168",
+          "compressed_bytes": 22435448,
+          "uncompressed_bytes": 200000446,
+          "compression": 8,
+          "crc32": "1d782810",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0169",
+          "compressed_bytes": 23466081,
+          "uncompressed_bytes": 200000016,
+          "compression": 8,
+          "crc32": "f4e35d8f",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0170",
+          "compressed_bytes": 22359486,
+          "uncompressed_bytes": 200000220,
+          "compression": 8,
+          "crc32": "32655a7d",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0171",
+          "compressed_bytes": 22809104,
+          "uncompressed_bytes": 200000064,
+          "compression": 8,
+          "crc32": "189bb5b6",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0172",
+          "compressed_bytes": 22867749,
+          "uncompressed_bytes": 200000226,
+          "compression": 8,
+          "crc32": "96dccff7",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0173",
+          "compressed_bytes": 23835128,
+          "uncompressed_bytes": 200000384,
+          "compression": 8,
+          "crc32": "1abc81ca",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0174",
+          "compressed_bytes": 22981185,
+          "uncompressed_bytes": 200000380,
+          "compression": 8,
+          "crc32": "d53513f6",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0175",
+          "compressed_bytes": 23166396,
+          "uncompressed_bytes": 200000072,
+          "compression": 8,
+          "crc32": "7461215d",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0176",
+          "compressed_bytes": 22930270,
+          "uncompressed_bytes": 200000350,
+          "compression": 8,
+          "crc32": "61c429dd",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0177",
+          "compressed_bytes": 24182607,
+          "uncompressed_bytes": 200000446,
+          "compression": 8,
+          "crc32": "3ea83be0",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0178",
+          "compressed_bytes": 25312186,
+          "uncompressed_bytes": 200000290,
+          "compression": 8,
+          "crc32": "b440c835",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0179",
+          "compressed_bytes": 25285948,
+          "uncompressed_bytes": 200000340,
+          "compression": 8,
+          "crc32": "8f57feae",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0180",
+          "compressed_bytes": 25122066,
+          "uncompressed_bytes": 200000312,
+          "compression": 8,
+          "crc32": "b340eaf8",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0181",
+          "compressed_bytes": 25739098,
+          "uncompressed_bytes": 200000368,
+          "compression": 8,
+          "crc32": "9eaa3344",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0182",
+          "compressed_bytes": 26002841,
+          "uncompressed_bytes": 200000170,
+          "compression": 8,
+          "crc32": "ab1e2459",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0183",
+          "compressed_bytes": 26059311,
+          "uncompressed_bytes": 200000214,
+          "compression": 8,
+          "crc32": "ad4411f8",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0184",
+          "compressed_bytes": 25761052,
+          "uncompressed_bytes": 200000070,
+          "compression": 8,
+          "crc32": "497a9189",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0185",
+          "compressed_bytes": 25542826,
+          "uncompressed_bytes": 200000124,
+          "compression": 8,
+          "crc32": "9a53d2ff",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0186",
+          "compressed_bytes": 25079302,
+          "uncompressed_bytes": 200000384,
+          "compression": 8,
+          "crc32": "5a820562",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0187",
+          "compressed_bytes": 22123872,
+          "uncompressed_bytes": 200000336,
+          "compression": 8,
+          "crc32": "fe8faa1a",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0188",
+          "compressed_bytes": 22982399,
+          "uncompressed_bytes": 200000230,
+          "compression": 8,
+          "crc32": "23de3ed7",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0189",
+          "compressed_bytes": 22941115,
+          "uncompressed_bytes": 200000361,
+          "compression": 8,
+          "crc32": "9d565467",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0190",
+          "compressed_bytes": 23850838,
+          "uncompressed_bytes": 200000179,
+          "compression": 8,
+          "crc32": "890210a7",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0191",
+          "compressed_bytes": 23714204,
+          "uncompressed_bytes": 200000021,
+          "compression": 8,
+          "crc32": "10a765f7",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0192",
+          "compressed_bytes": 26339733,
+          "uncompressed_bytes": 200000252,
+          "compression": 8,
+          "crc32": "940cfd68",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0193",
+          "compressed_bytes": 24846647,
+          "uncompressed_bytes": 200000023,
+          "compression": 8,
+          "crc32": "518b6bcb",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0194",
+          "compressed_bytes": 24912248,
+          "uncompressed_bytes": 200000218,
+          "compression": 8,
+          "crc32": "607a6f43",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0195",
+          "compressed_bytes": 25146142,
+          "uncompressed_bytes": 200000478,
+          "compression": 8,
+          "crc32": "fe66db94",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0196",
+          "compressed_bytes": 42141289,
+          "uncompressed_bytes": 200001470,
+          "compression": 8,
+          "crc32": "025c52e5",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0197",
+          "compressed_bytes": 60057880,
+          "uncompressed_bytes": 200001376,
+          "compression": 8,
+          "crc32": "f7d28897",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0198",
+          "compressed_bytes": 60013788,
+          "uncompressed_bytes": 200000316,
+          "compression": 8,
+          "crc32": "2dd70746",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0199",
+          "compressed_bytes": 60012512,
+          "uncompressed_bytes": 200000980,
+          "compression": 8,
+          "crc32": "c62e09de",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0200",
+          "compressed_bytes": 60505828,
+          "uncompressed_bytes": 200000208,
+          "compression": 8,
+          "crc32": "260c567a",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0201",
+          "compressed_bytes": 60527053,
+          "uncompressed_bytes": 200000280,
+          "compression": 8,
+          "crc32": "98a92644",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0202",
+          "compressed_bytes": 60673224,
+          "uncompressed_bytes": 200000174,
+          "compression": 8,
+          "crc32": "05a7d22b",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0203",
+          "compressed_bytes": 60028225,
+          "uncompressed_bytes": 200000326,
+          "compression": 8,
+          "crc32": "48347271",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0204",
+          "compressed_bytes": 60610040,
+          "uncompressed_bytes": 200000932,
+          "compression": 8,
+          "crc32": "39a7a41f",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0205",
+          "compressed_bytes": 60496696,
+          "uncompressed_bytes": 200000588,
+          "compression": 8,
+          "crc32": "35516b74",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0206",
+          "compressed_bytes": 60648141,
+          "uncompressed_bytes": 200000602,
+          "compression": 8,
+          "crc32": "c87bc6a7",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0207",
+          "compressed_bytes": 60616754,
+          "uncompressed_bytes": 200000326,
+          "compression": 8,
+          "crc32": "b1f58edb",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0208",
+          "compressed_bytes": 60470188,
+          "uncompressed_bytes": 200001332,
+          "compression": 8,
+          "crc32": "ac8e4ba4",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0209",
+          "compressed_bytes": 60937062,
+          "uncompressed_bytes": 200000035,
+          "compression": 8,
+          "crc32": "a08d8b0d",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0210",
+          "compressed_bytes": 60312651,
+          "uncompressed_bytes": 200001023,
+          "compression": 8,
+          "crc32": "41bdbdeb",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0211",
+          "compressed_bytes": 60058084,
+          "uncompressed_bytes": 200000864,
+          "compression": 8,
+          "crc32": "d2c7be90",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0212",
+          "compressed_bytes": 60091519,
+          "uncompressed_bytes": 200000448,
+          "compression": 8,
+          "crc32": "d9071e60",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0213",
+          "compressed_bytes": 60290449,
+          "uncompressed_bytes": 200000060,
+          "compression": 8,
+          "crc32": "7d73165e",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0214",
+          "compressed_bytes": 59921417,
+          "uncompressed_bytes": 200000546,
+          "compression": 8,
+          "crc32": "bad22634",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0215",
+          "compressed_bytes": 59893485,
+          "uncompressed_bytes": 200000060,
+          "compression": 8,
+          "crc32": "1e52abe9",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0216",
+          "compressed_bytes": 60015680,
+          "uncompressed_bytes": 200000224,
+          "compression": 8,
+          "crc32": "7d2cc073",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0217",
+          "compressed_bytes": 60219176,
+          "uncompressed_bytes": 200000216,
+          "compression": 8,
+          "crc32": "63ca9f22",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0218",
+          "compressed_bytes": 60071145,
+          "uncompressed_bytes": 200001436,
+          "compression": 8,
+          "crc32": "79610f74",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0219",
+          "compressed_bytes": 60684301,
+          "uncompressed_bytes": 200001016,
+          "compression": 8,
+          "crc32": "2eb1bc78",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0220",
+          "compressed_bytes": 59896853,
+          "uncompressed_bytes": 200001370,
+          "compression": 8,
+          "crc32": "3e54227f",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0221",
+          "compressed_bytes": 60429468,
+          "uncompressed_bytes": 200000234,
+          "compression": 8,
+          "crc32": "fc454830",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0222",
+          "compressed_bytes": 60197585,
+          "uncompressed_bytes": 200001154,
+          "compression": 8,
+          "crc32": "770868d8",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0223",
+          "compressed_bytes": 59941307,
+          "uncompressed_bytes": 200000152,
+          "compression": 8,
+          "crc32": "3018ebd8",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0224",
+          "compressed_bytes": 60535014,
+          "uncompressed_bytes": 200000078,
+          "compression": 8,
+          "crc32": "0c0ec7a2",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0225",
+          "compressed_bytes": 60774250,
+          "uncompressed_bytes": 200000826,
+          "compression": 8,
+          "crc32": "b20787ff",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0226",
+          "compressed_bytes": 60279760,
+          "uncompressed_bytes": 200000696,
+          "compression": 8,
+          "crc32": "ac9152be",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0227",
+          "compressed_bytes": 60416749,
+          "uncompressed_bytes": 200001120,
+          "compression": 8,
+          "crc32": "ddb202d3",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0228",
+          "compressed_bytes": 60671929,
+          "uncompressed_bytes": 200000768,
+          "compression": 8,
+          "crc32": "43e1d38f",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0229",
+          "compressed_bytes": 60667605,
+          "uncompressed_bytes": 200001278,
+          "compression": 8,
+          "crc32": "1ff03e17",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0230",
+          "compressed_bytes": 60327922,
+          "uncompressed_bytes": 200000112,
+          "compression": 8,
+          "crc32": "0968c7f6",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0231",
+          "compressed_bytes": 60269351,
+          "uncompressed_bytes": 200000396,
+          "compression": 8,
+          "crc32": "2e5520f2",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0232",
+          "compressed_bytes": 60252952,
+          "uncompressed_bytes": 200000915,
+          "compression": 8,
+          "crc32": "415d9b9a",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0233",
+          "compressed_bytes": 60531398,
+          "uncompressed_bytes": 200000195,
+          "compression": 8,
+          "crc32": "e583860f",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0234",
+          "compressed_bytes": 60404988,
+          "uncompressed_bytes": 200001057,
+          "compression": 8,
+          "crc32": "eb39aaea",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0235",
+          "compressed_bytes": 59995067,
+          "uncompressed_bytes": 200000173,
+          "compression": 8,
+          "crc32": "8b745e64",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0236",
+          "compressed_bytes": 60467523,
+          "uncompressed_bytes": 200001032,
+          "compression": 8,
+          "crc32": "a00fbbe5",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0237",
+          "compressed_bytes": 59855198,
+          "uncompressed_bytes": 200000700,
+          "compression": 8,
+          "crc32": "a4ba3993",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0238",
+          "compressed_bytes": 59976249,
+          "uncompressed_bytes": 200000806,
+          "compression": 8,
+          "crc32": "8cef1a9e",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0239",
+          "compressed_bytes": 60615177,
+          "uncompressed_bytes": 200000448,
+          "compression": 8,
+          "crc32": "2a29c041",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0240",
+          "compressed_bytes": 60695199,
+          "uncompressed_bytes": 200001283,
+          "compression": 8,
+          "crc32": "2437b8d5",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0241",
+          "compressed_bytes": 60706143,
+          "uncompressed_bytes": 200000811,
+          "compression": 8,
+          "crc32": "b2ce291e",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0242",
+          "compressed_bytes": 60476026,
+          "uncompressed_bytes": 200000120,
+          "compression": 8,
+          "crc32": "8a595079",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0243",
+          "compressed_bytes": 61094067,
+          "uncompressed_bytes": 200001282,
+          "compression": 8,
+          "crc32": "e05b8515",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0244",
+          "compressed_bytes": 60489487,
+          "uncompressed_bytes": 200001158,
+          "compression": 8,
+          "crc32": "206e918a",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0245",
+          "compressed_bytes": 60688774,
+          "uncompressed_bytes": 200000064,
+          "compression": 8,
+          "crc32": "b5e48a25",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0246",
+          "compressed_bytes": 60816654,
+          "uncompressed_bytes": 200000324,
+          "compression": 8,
+          "crc32": "f6393bed",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0247",
+          "compressed_bytes": 60446052,
+          "uncompressed_bytes": 200001452,
+          "compression": 8,
+          "crc32": "bd7d97eb",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0248",
+          "compressed_bytes": 60772413,
+          "uncompressed_bytes": 200000356,
+          "compression": 8,
+          "crc32": "3cd2653a",
+          "encrypted": false
+        },
+        {
+          "name": "SAT-01-12-2018_0249",
+          "compressed_bytes": 60481293,
+          "uncompressed_bytes": 200001328,
+          "compression": 8,
+          "crc32": "c62e3512",
+          "encrypted": false
+        }
+      ],
+      "uncompressed_total_bytes": 50000086131,
+      "sha256": "e7a59b0e24a366d87982345e9a4197bf45061c89b83a8300dd7ddfbe7e63471e"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "source": "artifacts\\models\\xgboost-comparison-2026-10-09\\xgboost-all.joblib",
+  "sha256": "9d5e4a04e1089fb0d25aa4babe7190caa9e568445c787271a3a8e615a6cf274f",
+  "fitted_booster_bytes_identical": true,
+  "prior_threshold": 0.005002391524612904
+}

@@ -1,0 +1,114 @@
+{
+  "status": "development preparation only; no training or sequence construction",
+  "session_groups": {
+    "development_training_preparation": [
+      "cic-pcap-encoded-20181201-part-000-249"
+    ],
+    "validation": [],
+    "test": []
+  },
+  "archive_sha256": "e7a59b0e24a366d87982345e9a4197bf45061c89b83a8300dd7ddfbe7e63471e",
+  "bin_width_ns": 50000000,
+  "sequence_bins": 40,
+  "sequence_stride": "unapproved",
+  "proposed_intervals": [
+    {
+      "purpose": "early_context_not_verified_benign",
+      "start_utc": "2018-12-01T13:20:00Z",
+      "end_utc_exclusive": "2018-12-01T13:22:00Z",
+      "members": [
+        "SAT-01-12-2018_0"
+      ],
+      "whole_member_extraction_bytes": 200000255,
+      "record_count_complete_in_interval": 8120,
+      "record_bearing_seconds": 112,
+      "minimum_records_in_record_bearing_second": 1,
+      "maximum_records_in_second": 1460,
+      "labels": "unresolved; context/activity review only, not packet or benign ground truth"
+    },
+    {
+      "purpose": "first_burst_lead_in_and_onset",
+      "start_utc": "2018-12-01T14:35:30Z",
+      "end_utc_exclusive": "2018-12-01T14:36:30Z",
+      "members": [
+        "SAT-01-12-2018_0",
+        "SAT-01-12-2018_01",
+        "SAT-01-12-2018_02",
+        "SAT-01-12-2018_03",
+        "SAT-01-12-2018_04",
+        "SAT-01-12-2018_05",
+        "SAT-01-12-2018_06",
+        "SAT-01-12-2018_07",
+        "SAT-01-12-2018_08",
+        "SAT-01-12-2018_09",
+        "SAT-01-12-2018_010",
+        "SAT-01-12-2018_011",
+        "SAT-01-12-2018_012",
+        "SAT-01-12-2018_013"
+      ],
+      "whole_member_extraction_bytes": 2800003242,
+      "record_count_complete_in_interval": 5056039,
+      "record_bearing_seconds": 59,
+      "minimum_records_in_record_bearing_second": 2,
+      "maximum_records_in_second": 241841,
+      "labels": "unresolved; context/activity review only, not packet or benign ground truth"
+    },
+    {
+      "purpose": "first_burst_activity_tail_and_candidate_recovery",
+      "start_utc": "2018-12-01T14:43:30Z",
+      "end_utc_exclusive": "2018-12-01T14:47:00Z",
+      "members": [
+        "SAT-01-12-2018_0169",
+        "SAT-01-12-2018_0170",
+        "SAT-01-12-2018_0171",
+        "SAT-01-12-2018_0172",
+        "SAT-01-12-2018_0173",
+        "SAT-01-12-2018_0174",
+        "SAT-01-12-2018_0175",
+        "SAT-01-12-2018_0176",
+        "SAT-01-12-2018_0177",
+        "SAT-01-12-2018_0178",
+        "SAT-01-12-2018_0179",
+        "SAT-01-12-2018_0180",
+        "SAT-01-12-2018_0181",
+        "SAT-01-12-2018_0182",
+        "SAT-01-12-2018_0183",
+        "SAT-01-12-2018_0184",
+        "SAT-01-12-2018_0185",
+        "SAT-01-12-2018_0186",
+        "SAT-01-12-2018_0187",
+        "SAT-01-12-2018_0188",
+        "SAT-01-12-2018_0189"
+      ],
+      "whole_member_extraction_bytes": 4200005357,
+      "record_count_complete_in_interval": 7898853,
+      "record_bearing_seconds": 210,
+      "minimum_records_in_record_bearing_second": 5,
+      "maximum_records_in_second": 241970,
+      "labels": "unresolved; context/activity review only, not packet or benign ground truth"
+    },
+    {
+      "purpose": "second_burst_lead_in_and_onset",
+      "start_utc": "2018-12-01T15:05:30Z",
+      "end_utc_exclusive": "2018-12-01T15:06:30Z",
+      "members": [
+        "SAT-01-12-2018_0196",
+        "SAT-01-12-2018_0197",
+        "SAT-01-12-2018_0198",
+        "SAT-01-12-2018_0199",
+        "SAT-01-12-2018_0200",
+        "SAT-01-12-2018_0201",
+        "SAT-01-12-2018_0202",
+        "SAT-01-12-2018_0203",
+        "SAT-01-12-2018_0204"
+      ],
+      "whole_member_extraction_bytes": 1800006062,
+      "record_count_complete_in_interval": 1227280,
+      "record_bearing_seconds": 59,
+      "minimum_records_in_record_bearing_second": 1,
+      "maximum_records_in_second": 50003,
+      "labels": "unresolved; context/activity review only, not packet or benign ground truth"
+    }
+  ],
+  "next_implementation": "ml/data/build_lstm_bins.py: stream selected ZIP members, export complete window statistics with explicit group configuration and separate unknown label/coverage masks; no per-packet labels inferred"
+}

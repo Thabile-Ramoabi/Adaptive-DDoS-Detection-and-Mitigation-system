@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://adaptive-ddos.local/contracts/v1/gossip-message.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "message_id", "message_type", "timestamp", "verdict"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "message_id": {"type": "string", "minLength": 1},
+    "message_type": {"const": "threat_verdict"},
+    "timestamp": {"type": "string", "format": "date-time"},
+    "verdict": {"$ref": "verdict.schema.json"}
+  }
+}

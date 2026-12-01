@@ -1,0 +1,358 @@
+{
+  "clock_policy": {
+    "numeric_offsets_compared_seconds": [
+      0,
+      14400
+    ],
+    "offset_scope": "These selected Syn.csv rows and PCAP member only; no universal timezone/date correction.",
+    "raw_timestamps_changed": false
+  },
+  "context": {
+    "context_note": "The official page lists first-day SYN activity 11:28-17:35 and identifies 192.168.50.1 as the first-day server. This supports scenario compatibility if the local date/day mapping is correct; it is not packet-level ground truth.",
+    "official_dataset_description": "https://www.unb.ca/cic/datasets/ddos-2019.html"
+  },
+  "cross_family_label_conflict_search_complete": false,
+  "decision": "Report exact associations and packet flags. Do not publish final current-bin ATTACK labels until plausible cross-family flow conflicts and broader group-bin evidence are checked.",
+  "event_logs": {
+    "limitation": "The local CIC raw directory contains only the official flow ZIP and PCAP ZIP; no supplied Windows/Ubuntu event log was found.",
+    "local_event_log_found": false
+  },
+  "packet_associations": [
+    {
+      "association_strength": "NO_EXACT_START_PACKET",
+      "exact_start_records": 0,
+      "examples": [],
+      "flow_row_1based": 1,
+      "flow_window_inside_scanned_member": true,
+      "forward_records": 0,
+      "full_flow_set_concordant": false,
+      "maximum_ns": null,
+      "minimum_ns": null,
+      "offset_seconds": 0,
+      "records": 0,
+      "reverse_records": 0,
+      "source_flow_count_match": false,
+      "source_flow_start_end_match": false,
+      "syn_flag_records": 0
+    },
+    {
+      "association_strength": "NO_EXACT_START_PACKET",
+      "exact_start_records": 0,
+      "examples": [],
+      "flow_row_1based": 1,
+      "flow_window_inside_scanned_member": false,
+      "forward_records": 0,
+      "full_flow_set_concordant": false,
+      "maximum_ns": null,
+      "minimum_ns": null,
+      "offset_seconds": 14400,
+      "records": 0,
+      "reverse_records": 0,
+      "source_flow_count_match": false,
+      "source_flow_start_end_match": false,
+      "syn_flag_records": 0
+    },
+    {
+      "association_strength": "NO_EXACT_START_PACKET",
+      "exact_start_records": 0,
+      "examples": [],
+      "flow_row_1based": 232441,
+      "flow_window_inside_scanned_member": true,
+      "forward_records": 0,
+      "full_flow_set_concordant": false,
+      "maximum_ns": null,
+      "minimum_ns": null,
+      "offset_seconds": 0,
+      "records": 0,
+      "reverse_records": 0,
+      "source_flow_count_match": false,
+      "source_flow_start_end_match": false,
+      "syn_flag_records": 0
+    },
+    {
+      "association_strength": "NO_EXACT_START_PACKET",
+      "exact_start_records": 0,
+      "examples": [],
+      "flow_row_1based": 232441,
+      "flow_window_inside_scanned_member": false,
+      "forward_records": 0,
+      "full_flow_set_concordant": false,
+      "maximum_ns": null,
+      "minimum_ns": null,
+      "offset_seconds": 14400,
+      "records": 0,
+      "reverse_records": 0,
+      "source_flow_count_match": false,
+      "source_flow_start_end_match": false,
+      "syn_flag_records": 0
+    },
+    {
+      "association_strength": "NO_EXACT_START_PACKET",
+      "exact_start_records": 0,
+      "examples": [],
+      "flow_row_1based": 585666,
+      "flow_window_inside_scanned_member": true,
+      "forward_records": 0,
+      "full_flow_set_concordant": false,
+      "maximum_ns": null,
+      "minimum_ns": null,
+      "offset_seconds": 0,
+      "records": 0,
+      "reverse_records": 0,
+      "source_flow_count_match": false,
+      "source_flow_start_end_match": false,
+      "syn_flag_records": 0
+    },
+    {
+      "association_strength": "NO_EXACT_START_PACKET",
+      "exact_start_records": 0,
+      "examples": [],
+      "flow_row_1based": 585666,
+      "flow_window_inside_scanned_member": false,
+      "forward_records": 0,
+      "full_flow_set_concordant": false,
+      "maximum_ns": null,
+      "minimum_ns": null,
+      "offset_seconds": 14400,
+      "records": 0,
+      "reverse_records": 0,
+      "source_flow_count_match": false,
+      "source_flow_start_end_match": false,
+      "syn_flag_records": 0
+    },
+    {
+      "association_strength": "NO_EXACT_START_PACKET",
+      "exact_start_records": 0,
+      "examples": [],
+      "flow_row_1based": 1011553,
+      "flow_window_inside_scanned_member": true,
+      "forward_records": 0,
+      "full_flow_set_concordant": false,
+      "maximum_ns": null,
+      "minimum_ns": null,
+      "offset_seconds": 0,
+      "records": 0,
+      "reverse_records": 0,
+      "source_flow_count_match": false,
+      "source_flow_start_end_match": false,
+      "syn_flag_records": 0
+    },
+    {
+      "association_strength": "NO_EXACT_START_PACKET",
+      "exact_start_records": 0,
+      "examples": [],
+      "flow_row_1based": 1011553,
+      "flow_window_inside_scanned_member": false,
+      "forward_records": 0,
+      "full_flow_set_concordant": false,
+      "maximum_ns": null,
+      "minimum_ns": null,
+      "offset_seconds": 14400,
+      "records": 0,
+      "reverse_records": 0,
+      "source_flow_count_match": false,
+      "source_flow_start_end_match": false,
+      "syn_flag_records": 0
+    },
+    {
+      "association_strength": "NO_EXACT_START_PACKET",
+      "exact_start_records": 0,
+      "examples": [],
+      "flow_row_1based": 1403294,
+      "flow_window_inside_scanned_member": true,
+      "forward_records": 0,
+      "full_flow_set_concordant": false,
+      "maximum_ns": null,
+      "minimum_ns": null,
+      "offset_seconds": 0,
+      "records": 0,
+      "reverse_records": 0,
+      "source_flow_count_match": false,
+      "source_flow_start_end_match": false,
+      "syn_flag_records": 0
+    },
+    {
+      "association_strength": "NO_EXACT_START_PACKET",
+      "exact_start_records": 0,
+      "examples": [],
+      "flow_row_1based": 1403294,
+      "flow_window_inside_scanned_member": false,
+      "forward_records": 0,
+      "full_flow_set_concordant": false,
+      "maximum_ns": null,
+      "minimum_ns": null,
+      "offset_seconds": 14400,
+      "records": 0,
+      "reverse_records": 0,
+      "source_flow_count_match": false,
+      "source_flow_start_end_match": false,
+      "syn_flag_records": 0
+    }
+  ],
+  "pcap_member_scan": {
+    "maximum_timestamp_ns": 1543674966133219000,
+    "member": "SAT-01-12-2018_0",
+    "minimum_timestamp_ns": 1543670230711517000,
+    "records_complete": 267138,
+    "sha256": "f80ca56329edf45129cd924ad0bd09edcac027cb4568177f0b1c113ce31adaf0",
+    "zip_crc_verified": true
+  },
+  "scope": "Bounded source-row and packet samples; not a full current-bin SYN census or independent ground truth.",
+  "source_archives": {
+    "flow_archive_sha256_from_prior_inventory": "d5224f73b59f2be783b620bc7046f4bf467c1fe226cfdbc036359ab40f32930d",
+    "flow_member": "01-12/Syn.csv",
+    "flow_member_sha256": "05a272a7005be14262d3929ad16877db42fc74a03032a3a5b58d0230ab08896a",
+    "packet_archive_sha256_from_prior_inventory": "e7a59b0e24a366d87982345e9a4197bf45061c89b83a8300dd7ddfbe7e63471e"
+  },
+  "source_flow_member_scan": {
+    "checkpoint_rows_found": {
+      "2018-12-01 13:31:00.000000": 232441,
+      "2018-12-01 13:32:00.000000": 585666,
+      "2018-12-01 13:33:00.000000": 1011553,
+      "2018-12-01 13:34:00.000000": 1403294,
+      "source-row-1": 1
+    },
+    "checkpoint_tolerance_ms": 1000.0,
+    "member": "01-12/Syn.csv",
+    "member_sha256": "05a272a7005be14262d3929ad16877db42fc74a03032a3a5b58d0230ab08896a",
+    "rows_scanned": 1582681,
+    "scoped_source_timestamp_max_ns": 1543671267403143000,
+    "scoped_source_timestamp_min_ns": 1543671030741451000,
+    "scoped_syn_source_rows": 1581698,
+    "source_timestamp_reversals": 0,
+    "zip_crc_verified": true
+  },
+  "source_rows": [
+    {
+      "backward_records": 2,
+      "canonical_tuple": [
+        [
+          "172.16.0.5",
+          53058
+        ],
+        [
+          "192.168.50.1",
+          53058
+        ],
+        6
+      ],
+      "destination": "192.168.50.1",
+      "destination_port": 53058,
+      "duration_us_hypothesis": 115799309,
+      "end_ns_numeric_coordinate": 1543671146540760000,
+      "flow_row_1based": 1,
+      "forward_records": 19,
+      "protocol": 6,
+      "raw_timestamp": "2018-12-01 13:30:30.741451",
+      "source": "172.16.0.5",
+      "source_label": "Syn",
+      "source_port": 53058,
+      "start_ns_numeric_coordinate": 1543671030741451000
+    },
+    {
+      "backward_records": 2,
+      "canonical_tuple": [
+        [
+          "172.16.0.5",
+          35193
+        ],
+        [
+          "192.168.50.1",
+          48276
+        ],
+        6
+      ],
+      "destination": "192.168.50.1",
+      "destination_port": 48276,
+      "duration_us_hypothesis": 91,
+      "end_ns_numeric_coordinate": 1543671060000100000,
+      "flow_row_1based": 232441,
+      "forward_records": 2,
+      "protocol": 6,
+      "raw_timestamp": "2018-12-01 13:31:00.000009",
+      "source": "172.16.0.5",
+      "source_label": "Syn",
+      "source_port": 35193,
+      "start_ns_numeric_coordinate": 1543671060000009000
+    },
+    {
+      "backward_records": 0,
+      "canonical_tuple": [
+        [
+          "172.16.0.5",
+          50234
+        ],
+        [
+          "192.168.50.1",
+          55817
+        ],
+        6
+      ],
+      "destination": "192.168.50.1",
+      "destination_port": 55817,
+      "duration_us_hypothesis": 1,
+      "end_ns_numeric_coordinate": 1543671120000247000,
+      "flow_row_1based": 585666,
+      "forward_records": 2,
+      "protocol": 6,
+      "raw_timestamp": "2018-12-01 13:32:00.000246",
+      "source": "172.16.0.5",
+      "source_label": "Syn",
+      "source_port": 50234,
+      "start_ns_numeric_coordinate": 1543671120000246000
+    },
+    {
+      "backward_records": 0,
+      "canonical_tuple": [
+        [
+          "172.16.0.5",
+          11258
+        ],
+        [
+          "192.168.50.1",
+          6751
+        ],
+        6
+      ],
+      "destination": "192.168.50.1",
+      "destination_port": 6751,
+      "duration_us_hypothesis": 2,
+      "end_ns_numeric_coordinate": 1543671180000430000,
+      "flow_row_1based": 1011553,
+      "forward_records": 2,
+      "protocol": 6,
+      "raw_timestamp": "2018-12-01 13:33:00.000428",
+      "source": "172.16.0.5",
+      "source_label": "Syn",
+      "source_port": 11258,
+      "start_ns_numeric_coordinate": 1543671180000428000
+    },
+    {
+      "backward_records": 2,
+      "canonical_tuple": [
+        [
+          "172.16.0.5",
+          64424
+        ],
+        [
+          "192.168.50.1",
+          38880
+        ],
+        6
+      ],
+      "destination": "192.168.50.1",
+      "destination_port": 38880,
+      "duration_us_hypothesis": 98,
+      "end_ns_numeric_coordinate": 1543671240000289000,
+      "flow_row_1based": 1403294,
+      "forward_records": 2,
+      "protocol": 6,
+      "raw_timestamp": "2018-12-01 13:34:00.000191",
+      "source": "172.16.0.5",
+      "source_label": "Syn",
+      "source_port": 64424,
+      "start_ns_numeric_coordinate": 1543671240000191000
+    }
+  ],
+  "version": "lstm-syn-reference-reconciliation-v1"
+}

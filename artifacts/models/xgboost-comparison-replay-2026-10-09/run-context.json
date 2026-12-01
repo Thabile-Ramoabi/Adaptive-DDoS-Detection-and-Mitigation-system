@@ -1,0 +1,18 @@
+﻿{
+    "date":  "2026-10-09",
+    "initial_command":  "\u0026 \u0027C:/Users/CypherTeQ/AppData/Local/Programs/Python/Python314/python.exe\u0027 -u ml/compare_xgboost.py --output-dir artifacts/models/xgboost-comparison-2026-10-09",
+    "completed_attempt_command":  "\u0026 \u0027C:/Users/CypherTeQ/AppData/Local/Programs/Python/Python314/python.exe\u0027 -u ml/compare_xgboost.py --output-dir artifacts/models/xgboost-comparison-replay-2026-10-09 --verify-replay-of artifacts/models/xgboost-comparison-2026-10-09/xgboost-all.joblib",
+    "tests_command":  "\u0026 \u0027C:/Users/CypherTeQ/AppData/Local/Programs/Python/Python314/python.exe\u0027 -m pytest tests/ml tests/contract -q -p no:cacheprovider --basetemp artifacts/metrics/xgboost-replay-final-pytest-2026-10-09",
+    "tests_result":  "24 passed in 20.57s",
+    "lint_command":  "\u0026 .venv/Scripts/python.exe -m ruff check ml/compare_xgboost.py tests/ml/test_compare_xgboost.py",
+    "format_command":  "\u0026 .venv/Scripts/python.exe -m ruff format --check ml/compare_xgboost.py tests/ml/test_compare_xgboost.py",
+    "lint_result":  "passed",
+    "initial_failure":  "XGBClassifier.save_model: _estimator_type undefined with XGBoost 3.1.2/scikit-learn 1.8. Initial joblib candidate preserved; test not reached.",
+    "recovery":  "Native Booster export; unchanged config replay checked for exact fitted-booster bytes and selected threshold before test.",
+    "script_sha256":  "333b15e39de321d5e7b9f49d62f5b4ed7c374bb73200c9c934641966a2755977",
+    "cpu":  {
+                "Name":  "11th Gen Intel(R) Core(TM) i5-1145G7 @ 2.60GHz",
+                "NumberOfCores":  4,
+                "NumberOfLogicalProcessors":  8
+            }
+}

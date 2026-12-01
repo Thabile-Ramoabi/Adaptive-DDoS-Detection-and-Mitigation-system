@@ -1,0 +1,972 @@
+{
+  "validation": {
+    "RF": {
+      "threshold_0_5": {
+        "accuracy": 0.9465791668451434,
+        "attack_recall": 0.9462262093174255,
+        "false_positive_rate": 0.0,
+        "benign_recall": 1.0,
+        "macro_f1": 0.5848163909476679,
+        "confusion_matrix": [
+          [
+            5210,
+            0
+          ],
+          [
+            42403,
+            746141
+          ]
+        ],
+        "support": {
+          "benign": 5210,
+          "attack": 788544
+        },
+        "roc_auc": 0.9999999194316742,
+        "class_order": [
+          "BENIGN",
+          "ATTACK"
+        ],
+        "confusion_matrix_axes": "actual rows, predicted columns",
+        "false_positive_count": 0,
+        "attack_precision": 1.0,
+        "balanced_accuracy": 0.9731131046587127,
+        "average_precision": 0.9999999994676125,
+        "acceptance": {
+          "accuracy": true,
+          "attack_recall": true,
+          "benign_recall": true,
+          "fpr_le_1_percent": true
+        },
+        "per_original_attack": {
+          "DrDoS_SNMP": {
+            "support": 87073,
+            "recall": 0.9999196076855053
+          },
+          "DrDoS_SSDP": {
+            "support": 299878,
+            "recall": 0.999936640900633
+          },
+          "DrDoS_UDP": {
+            "support": 299022,
+            "recall": 0.9997391496277865
+          },
+          "UDP-lag": {
+            "support": 102158,
+            "recall": 0.5860529767614872
+          },
+          "WebDDoS": {
+            "support": 413,
+            "recall": 0.9733656174334141
+          }
+        }
+      },
+      "selected_threshold": {
+        "accuracy": 0.9999823622936074,
+        "attack_recall": 1.0,
+        "false_positive_rate": 0.002687140115163148,
+        "benign_recall": 0.9973128598848369,
+        "macro_f1": 0.9993228726458541,
+        "confusion_matrix": [
+          [
+            5196,
+            14
+          ],
+          [
+            0,
+            788544
+          ]
+        ],
+        "support": {
+          "benign": 5210,
+          "attack": 788544
+        },
+        "roc_auc": 0.9999999194316742,
+        "class_order": [
+          "BENIGN",
+          "ATTACK"
+        ],
+        "confusion_matrix_axes": "actual rows, predicted columns",
+        "false_positive_count": 14,
+        "attack_precision": 0.9999822460744803,
+        "balanced_accuracy": 0.9986564299424184,
+        "average_precision": 0.9999999994676125,
+        "acceptance": {
+          "accuracy": true,
+          "attack_recall": true,
+          "benign_recall": true,
+          "fpr_le_1_percent": true
+        },
+        "per_original_attack": {
+          "DrDoS_SNMP": {
+            "support": 87073,
+            "recall": 1.0
+          },
+          "DrDoS_SSDP": {
+            "support": 299878,
+            "recall": 1.0
+          },
+          "DrDoS_UDP": {
+            "support": 299022,
+            "recall": 1.0
+          },
+          "UDP-lag": {
+            "support": 102158,
+            "recall": 1.0
+          },
+          "WebDDoS": {
+            "support": 413,
+            "recall": 1.0
+          }
+        }
+      }
+    },
+    "XGBoost": {
+      "threshold_0_5": {
+        "accuracy": 0.9998211032637316,
+        "attack_recall": 0.999819921272624,
+        "false_positive_rate": 0.0,
+        "benign_recall": 1.0,
+        "macro_f1": 0.9932327645619183,
+        "confusion_matrix": [
+          [
+            5210,
+            0
+          ],
+          [
+            142,
+            788402
+          ]
+        ],
+        "support": {
+          "benign": 5210,
+          "attack": 788544
+        },
+        "roc_auc": 0.9999998086806523,
+        "class_order": [
+          "BENIGN",
+          "ATTACK"
+        ],
+        "confusion_matrix_axes": "actual rows, predicted columns",
+        "false_positive_count": 0,
+        "attack_precision": 1.0,
+        "balanced_accuracy": 0.999909960636312,
+        "average_precision": 0.9999999987360577,
+        "acceptance": {
+          "accuracy": true,
+          "attack_recall": true,
+          "benign_recall": true,
+          "fpr_le_1_percent": true
+        },
+        "per_original_attack": {
+          "DrDoS_SNMP": {
+            "support": 87073,
+            "recall": 0.9999196076855053
+          },
+          "DrDoS_SSDP": {
+            "support": 299878,
+            "recall": 0.9999533143478347
+          },
+          "DrDoS_UDP": {
+            "support": 299022,
+            "recall": 0.9995953474995151
+          },
+          "UDP-lag": {
+            "support": 102158,
+            "recall": 1.0
+          },
+          "WebDDoS": {
+            "support": 413,
+            "recall": 1.0
+          }
+        }
+      },
+      "selected_threshold": {
+        "accuracy": 0.9999647245872146,
+        "attack_recall": 0.9999961955198442,
+        "false_positive_rate": 0.0047984644913627635,
+        "benign_recall": 0.9952015355086372,
+        "macro_f1": 0.9986447102317815,
+        "confusion_matrix": [
+          [
+            5185,
+            25
+          ],
+          [
+            3,
+            788541
+          ]
+        ],
+        "support": {
+          "benign": 5210,
+          "attack": 788544
+        },
+        "roc_auc": 0.9999998086806523,
+        "class_order": [
+          "BENIGN",
+          "ATTACK"
+        ],
+        "confusion_matrix_axes": "actual rows, predicted columns",
+        "false_positive_count": 25,
+        "attack_precision": 0.9999682968832032,
+        "balanced_accuracy": 0.9975988655142407,
+        "average_precision": 0.9999999987360577,
+        "acceptance": {
+          "accuracy": true,
+          "attack_recall": true,
+          "benign_recall": true,
+          "fpr_le_1_percent": true
+        },
+        "per_original_attack": {
+          "DrDoS_SNMP": {
+            "support": 87073,
+            "recall": 1.0
+          },
+          "DrDoS_SSDP": {
+            "support": 299878,
+            "recall": 0.9999966653105596
+          },
+          "DrDoS_UDP": {
+            "support": 299022,
+            "recall": 0.9999933115289176
+          },
+          "UDP-lag": {
+            "support": 102158,
+            "recall": 1.0
+          },
+          "WebDDoS": {
+            "support": 413,
+            "recall": 1.0
+          }
+        }
+      }
+    }
+  },
+  "test": {
+    "RF": {
+      "threshold_0_5": {
+        "accuracy": 0.3072194820820026,
+        "attack_recall": 0.3063919637541498,
+        "false_positive_rate": 0.0,
+        "benign_recall": 1.0,
+        "macro_f1": 0.23624917842391055,
+        "confusion_matrix": [
+          [
+            947,
+            0
+          ],
+          [
+            549898,
+            242910
+          ]
+        ],
+        "support": {
+          "benign": 947,
+          "attack": 792808
+        },
+        "roc_auc": 0.9999999800210226,
+        "class_order": [
+          "BENIGN",
+          "ATTACK"
+        ],
+        "confusion_matrix_axes": "actual rows, predicted columns",
+        "false_positive_count": 0,
+        "attack_precision": 1.0,
+        "balanced_accuracy": 0.653195981877075,
+        "average_precision": 0.9999999999761351,
+        "acceptance": {
+          "accuracy": false,
+          "attack_recall": false,
+          "benign_recall": true,
+          "fpr_le_1_percent": true
+        },
+        "per_original_attack": {
+          "Syn": {
+            "support": 299953,
+            "recall": 0.1813650805292829
+          },
+          "TFTP": {
+            "support": 299129,
+            "recall": 0.5507222636387645
+          },
+          "UDP-lag": {
+            "support": 193707,
+            "recall": 0.12262334350333236
+          },
+          "WebDDoS": {
+            "support": 19,
+            "recall": 1.0
+          }
+        }
+      },
+      "selected_threshold": {
+        "accuracy": 0.9999974803308326,
+        "attack_recall": 1.0,
+        "false_positive_rate": 0.0021119324181626186,
+        "benign_recall": 0.9978880675818373,
+        "macro_f1": 0.999470828104859,
+        "confusion_matrix": [
+          [
+            945,
+            2
+          ],
+          [
+            0,
+            792808
+          ]
+        ],
+        "support": {
+          "benign": 947,
+          "attack": 792808
+        },
+        "roc_auc": 0.9999999800210226,
+        "class_order": [
+          "BENIGN",
+          "ATTACK"
+        ],
+        "confusion_matrix_axes": "actual rows, predicted columns",
+        "false_positive_count": 2,
+        "attack_precision": 0.9999974773274808,
+        "balanced_accuracy": 0.9989440337909187,
+        "average_precision": 0.9999999999761351,
+        "acceptance": {
+          "accuracy": true,
+          "attack_recall": true,
+          "benign_recall": true,
+          "fpr_le_1_percent": true
+        },
+        "per_original_attack": {
+          "Syn": {
+            "support": 299953,
+            "recall": 1.0
+          },
+          "TFTP": {
+            "support": 299129,
+            "recall": 1.0
+          },
+          "UDP-lag": {
+            "support": 193707,
+            "recall": 1.0
+          },
+          "WebDDoS": {
+            "support": 19,
+            "recall": 1.0
+          }
+        }
+      }
+    },
+    "XGBoost": {
+      "threshold_0_5": {
+        "accuracy": 0.9999937008270814,
+        "attack_recall": 0.9999936933027921,
+        "false_positive_rate": 0.0,
+        "benign_recall": 1.0,
+        "macro_f1": 0.9986819409615898,
+        "confusion_matrix": [
+          [
+            947,
+            0
+          ],
+          [
+            5,
+            792803
+          ]
+        ],
+        "support": {
+          "benign": 947,
+          "attack": 792808
+        },
+        "roc_auc": 0.9999997855589756,
+        "class_order": [
+          "BENIGN",
+          "ATTACK"
+        ],
+        "confusion_matrix_axes": "actual rows, predicted columns",
+        "false_positive_count": 0,
+        "attack_precision": 1.0,
+        "balanced_accuracy": 0.999996846651396,
+        "average_precision": 0.9999999997438751,
+        "acceptance": {
+          "accuracy": true,
+          "attack_recall": true,
+          "benign_recall": true,
+          "fpr_le_1_percent": true
+        },
+        "per_original_attack": {
+          "Syn": {
+            "support": 299953,
+            "recall": 0.9999933322887252
+          },
+          "TFTP": {
+            "support": 299129,
+            "recall": 0.9999899708821278
+          },
+          "UDP-lag": {
+            "support": 193707,
+            "recall": 1.0
+          },
+          "WebDDoS": {
+            "support": 19,
+            "recall": 1.0
+          }
+        }
+      },
+      "selected_threshold": {
+        "accuracy": 0.9999811024812442,
+        "attack_recall": 0.9999974773211169,
+        "false_positive_rate": 0.013727560718057022,
+        "benign_recall": 0.986272439281943,
+        "macro_f1": 0.9960122641681659,
+        "confusion_matrix": [
+          [
+            934,
+            13
+          ],
+          [
+            2,
+            792806
+          ]
+        ],
+        "support": {
+          "benign": 947,
+          "attack": 792808
+        },
+        "roc_auc": 0.9999997855589756,
+        "class_order": [
+          "BENIGN",
+          "ATTACK"
+        ],
+        "confusion_matrix_axes": "actual rows, predicted columns",
+        "false_positive_count": 13,
+        "attack_precision": 0.9999836028147661,
+        "balanced_accuracy": 0.9931349583015299,
+        "average_precision": 0.9999999997438751,
+        "acceptance": {
+          "accuracy": true,
+          "attack_recall": true,
+          "benign_recall": true,
+          "fpr_le_1_percent": false
+        },
+        "per_original_attack": {
+          "Syn": {
+            "support": 299953,
+            "recall": 1.0
+          },
+          "TFTP": {
+            "support": 299129,
+            "recall": 0.9999933139214185
+          },
+          "UDP-lag": {
+            "support": 193707,
+            "recall": 1.0
+          },
+          "WebDDoS": {
+            "support": 19,
+            "recall": 1.0
+          }
+        }
+      }
+    }
+  },
+  "thresholds": {
+    "RF": 0.06613759832355048,
+    "XGBoost": 0.005002391524612904
+  },
+  "configuration": {
+    "n_estimators": 300,
+    "max_depth": 6,
+    "learning_rate": 0.1,
+    "min_child_weight": 5,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 1,
+    "tree_method": "hist",
+    "max_bin": 128,
+    "n_jobs": 2,
+    "random_state": 42,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "early_stopping_rounds": 20,
+    "scale_pos_weight": 1
+  },
+  "features": [
+    "Source Port",
+    "Destination Port",
+    "Protocol",
+    "Flow Duration",
+    "Total Fwd Packets",
+    "Total Backward Packets",
+    "Total Length of Fwd Packets",
+    "Total Length of Bwd Packets",
+    "Fwd Packet Length Max",
+    "Fwd Packet Length Min",
+    "Fwd Packet Length Mean",
+    "Fwd Packet Length Std",
+    "Bwd Packet Length Max",
+    "Bwd Packet Length Min",
+    "Bwd Packet Length Mean",
+    "Bwd Packet Length Std",
+    "Flow Bytes/s",
+    "Flow Packets/s",
+    "Flow IAT Mean",
+    "Flow IAT Std",
+    "Flow IAT Max",
+    "Flow IAT Min",
+    "Fwd IAT Total",
+    "Fwd IAT Mean",
+    "Fwd IAT Std",
+    "Fwd IAT Max",
+    "Fwd IAT Min",
+    "Bwd IAT Total",
+    "Bwd IAT Mean",
+    "Bwd IAT Std",
+    "Bwd IAT Max",
+    "Bwd IAT Min",
+    "Fwd PSH Flags",
+    "Bwd PSH Flags",
+    "Fwd URG Flags",
+    "Bwd URG Flags",
+    "Fwd Header Length",
+    "Bwd Header Length",
+    "Fwd Packets/s",
+    "Bwd Packets/s",
+    "Min Packet Length",
+    "Max Packet Length",
+    "Packet Length Mean",
+    "Packet Length Std",
+    "Packet Length Variance",
+    "FIN Flag Count",
+    "SYN Flag Count",
+    "RST Flag Count",
+    "PSH Flag Count",
+    "ACK Flag Count",
+    "URG Flag Count",
+    "CWE Flag Count",
+    "ECE Flag Count",
+    "Down/Up Ratio",
+    "Average Packet Size",
+    "Avg Fwd Segment Size",
+    "Avg Bwd Segment Size",
+    "Fwd Avg Bytes/Bulk",
+    "Fwd Avg Packets/Bulk",
+    "Fwd Avg Bulk Rate",
+    "Bwd Avg Bytes/Bulk",
+    "Bwd Avg Packets/Bulk",
+    "Bwd Avg Bulk Rate",
+    "Subflow Fwd Packets",
+    "Subflow Fwd Bytes",
+    "Subflow Bwd Packets",
+    "Subflow Bwd Bytes",
+    "Init_Win_bytes_forward",
+    "Init_Win_bytes_backward",
+    "act_data_pkt_fwd",
+    "min_seg_size_forward",
+    "Active Mean",
+    "Active Std",
+    "Active Max",
+    "Active Min",
+    "Idle Mean",
+    "Idle Std",
+    "Idle Max",
+    "Idle Min",
+    "Inbound"
+  ],
+  "training_duration_seconds": 148.56899050000357,
+  "best_iteration": 258,
+  "boosted_rounds_stored": 279,
+  "best_validation_logloss": 0.00100297323319191,
+  "model_bytes": {
+    "RF": 2271095,
+    "XGBoost": 293777,
+    "XGBoost_native": 283379
+  },
+  "timings": {
+    "RF": {
+      "1": {
+        "repeats": 50,
+        "warmup_calls": 3,
+        "median_ms": 40.34615,
+        "p95_ms": 63.18088999999998,
+        "min_ms": 26.6283,
+        "median_ms_per_row": 40.34615,
+        "samples_ms": [
+          66.1994,
+          56.0652,
+          52.7547,
+          54.0437,
+          55.3966,
+          39.8903,
+          53.451,
+          40.2348,
+          47.5396,
+          41.3311,
+          38.3377,
+          38.5279,
+          40.2045,
+          40.0555,
+          53.4857,
+          40.0943,
+          46.3802,
+          42.1277,
+          40.6287,
+          41.0212,
+          26.9214,
+          38.327,
+          43.0801,
+          40.7232,
+          38.2993,
+          40.4575,
+          39.0839,
+          41.5068,
+          42.741,
+          40.8153,
+          37.6048,
+          36.7872,
+          28.2557,
+          26.6283,
+          38.2583,
+          39.8044,
+          55.5454,
+          59.4916,
+          107.1475,
+          39.4625,
+          81.2441,
+          44.0292,
+          40.9092,
+          37.4141,
+          38.7032,
+          38.65,
+          27.8663,
+          26.8706,
+          27.9355,
+          38.3661
+        ]
+      },
+      "256": {
+        "repeats": 20,
+        "warmup_calls": 3,
+        "median_ms": 46.8374,
+        "p95_ms": 94.59805000000001,
+        "min_ms": 36.8971,
+        "median_ms_per_row": 0.18295859375,
+        "samples_ms": [
+          36.8971,
+          37.9631,
+          37.9587,
+          39.1246,
+          37.4013,
+          39.3835,
+          37.4686,
+          38.2073,
+          39.8672,
+          120.6613,
+          49.4557,
+          65.0021,
+          52.0032,
+          64.2364,
+          50.9987,
+          93.2263,
+          86.4632,
+          52.8848,
+          74.6847,
+          44.2191
+        ]
+      },
+      "4096": {
+        "repeats": 10,
+        "warmup_calls": 3,
+        "median_ms": 59.049350000000004,
+        "p95_ms": 69.79409,
+        "min_ms": 52.2328,
+        "median_ms_per_row": 0.014416345214843751,
+        "samples_ms": [
+          52.5209,
+          52.6752,
+          52.2328,
+          58.7801,
+          62.3382,
+          55.7653,
+          66.9989,
+          69.9749,
+          69.5731,
+          59.3186
+        ]
+      }
+    },
+    "XGBoost": {
+      "1": {
+        "repeats": 50,
+        "warmup_calls": 3,
+        "median_ms": 2.4914,
+        "p95_ms": 4.674024999999999,
+        "min_ms": 1.7475,
+        "median_ms_per_row": 2.4914,
+        "samples_ms": [
+          3.4007,
+          5.1211,
+          3.1202,
+          2.2844,
+          2.1742,
+          2.5089,
+          3.512,
+          2.3402,
+          1.909,
+          1.8302,
+          1.8412,
+          1.7475,
+          1.9836,
+          1.8458,
+          3.9569,
+          2.5751,
+          2.5632,
+          2.2295,
+          2.3885,
+          2.5457,
+          4.1014,
+          2.4739,
+          2.3813,
+          2.1199,
+          3.2214,
+          2.0515,
+          4.5194,
+          2.1866,
+          2.0041,
+          2.4638,
+          2.551,
+          1.8561,
+          3.4764,
+          3.6508,
+          2.2144,
+          2.5897,
+          2.0019,
+          2.0796,
+          3.9221,
+          2.2626,
+          1.9159,
+          2.6477,
+          2.8646,
+          2.9929,
+          4.6468,
+          3.4192,
+          5.5253,
+          2.4215,
+          4.6963,
+          3.2703
+        ]
+      },
+      "256": {
+        "repeats": 20,
+        "warmup_calls": 3,
+        "median_ms": 4.1076999999999995,
+        "p95_ms": 6.0813450000000016,
+        "min_ms": 2.6009,
+        "median_ms_per_row": 0.016045703124999998,
+        "samples_ms": [
+          5.6714,
+          3.7011,
+          2.7421,
+          2.6009,
+          4.4388,
+          2.9493,
+          2.6932,
+          2.8685,
+          2.8929,
+          3.9402,
+          5.6202,
+          4.1658,
+          3.3932,
+          6.0033,
+          4.7495,
+          4.5683,
+          7.5642,
+          4.0496,
+          4.1746,
+          5.5248
+        ]
+      },
+      "4096": {
+        "repeats": 10,
+        "warmup_calls": 3,
+        "median_ms": 27.5638,
+        "p95_ms": 45.28393499999999,
+        "min_ms": 20.6073,
+        "median_ms_per_row": 0.006729443359375,
+        "samples_ms": [
+          20.6073,
+          24.1006,
+          21.5047,
+          23.4502,
+          39.7619,
+          47.8938,
+          42.0941,
+          23.496,
+          31.027,
+          38.6818
+        ]
+      }
+    }
+  },
+  "memory": {
+    "before": {
+      "total_physical": 16868499456,
+      "available_physical": 1570045952,
+      "process_working_set": 161017856,
+      "process_peak_working_set": 161017856
+    },
+    "before_fit": {
+      "total_physical": 16868499456,
+      "available_physical": 860090368,
+      "process_working_set": 817733632,
+      "process_peak_working_set": 981450752
+    },
+    "after_fit": {
+      "total_physical": 16868499456,
+      "available_physical": 974938112,
+      "process_working_set": 822833152,
+      "process_peak_working_set": 1047392256
+    },
+    "completed": {
+      "total_physical": 16868499456,
+      "available_physical": 1393332224,
+      "process_working_set": 577146880,
+      "process_peak_working_set": 1047392256
+    }
+  },
+  "dependencies": {
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.2",
+    "xgboost": "3.1.2"
+  },
+  "python": "3.14.2",
+  "replay": {
+    "source": "artifacts\\models\\xgboost-comparison-2026-10-09\\xgboost-all.joblib",
+    "sha256": "9d5e4a04e1089fb0d25aa4babe7190caa9e568445c787271a3a8e615a6cf274f",
+    "fitted_booster_bytes_identical": true,
+    "prior_threshold": 0.005002391524612904
+  },
+  "membership": {
+    "input_sha256": "75e998095ab8d16324ac5763e95dee864895cf5c1093391b8d1ab255f3522c2c",
+    "rf_sha256": "816e3ef0d2143c88ef8c59cfa7f17970cfae7b2e89a5684fccbba43d463e7c0b",
+    "training_sample_index_sha256": "5dc36cc39e83345e7f8de847eb4bcfb1ab47f6426eba46997faf99f394abdaf5",
+    "partitions": {
+      "train": {
+        "index_sha256": "0643ecaf158ee34c58eb59d6fc907cb827a830f8e96e2bf6b659b1de5dd73058",
+        "rows": 3704185,
+        "reference": {
+          "rows": 3704185,
+          "time_range_utc": {
+            "start": "2018-11-03T09:18:16.964447+00:00",
+            "end": "2018-12-01T12:00:42.466936+00:00"
+          },
+          "target_counts": {
+            "benign": 29872,
+            "attack": 3674313
+          },
+          "original_label_counts": {
+            "NetBIOS": 502883,
+            "Syn": 481723,
+            "UDP": 386346,
+            "MSSQL": 313837,
+            "DrDoS_LDAP": 299947,
+            "DrDoS_NetBIOS": 299401,
+            "DrDoS_MSSQL": 299342,
+            "DrDoS_DNS": 298203,
+            "DrDoS_NTP": 287212,
+            "DrDoS_SNMP": 212433,
+            "Portmap": 186960,
+            "LDAP": 104153,
+            "BENIGN": 29872,
+            "UDPLag": 1873,
+            "DrDoS_UDP": 0,
+            "DrDoS_SSDP": 0,
+            "TFTP": 0,
+            "UDP-lag": 0,
+            "WebDDoS": 0
+          }
+        }
+      },
+      "validation": {
+        "index_sha256": "53c8bfab71e1edb355be46a8343f019d5798923c9f25c07f5bea50302f52a47d",
+        "rows": 793754,
+        "reference": {
+          "rows": 793754,
+          "time_range_utc": {
+            "start": "2018-12-01T12:00:42.467190+00:00",
+            "end": "2018-12-01T13:29:49.067292+00:00"
+          },
+          "target_counts": {
+            "benign": 5210,
+            "attack": 788544
+          },
+          "original_label_counts": {
+            "DrDoS_SSDP": 299878,
+            "DrDoS_UDP": 299022,
+            "UDP-lag": 102158,
+            "DrDoS_SNMP": 87073,
+            "BENIGN": 5210,
+            "WebDDoS": 413,
+            "DrDoS_DNS": 0,
+            "DrDoS_LDAP": 0,
+            "DrDoS_NTP": 0,
+            "DrDoS_NetBIOS": 0,
+            "DrDoS_MSSQL": 0,
+            "MSSQL": 0,
+            "LDAP": 0,
+            "NetBIOS": 0,
+            "Portmap": 0,
+            "TFTP": 0,
+            "Syn": 0,
+            "UDP": 0,
+            "UDPLag": 0
+          }
+        }
+      },
+      "test": {
+        "index_sha256": "cfebab48c3c6b08053522606dc5d9253ae5130c333540dcffc09899e89295bc8",
+        "rows": 793755,
+        "reference": {
+          "rows": 793755,
+          "time_range_utc": {
+            "start": "2018-12-01T13:29:49.067347+00:00",
+            "end": "2018-12-01T13:39:56.463599+00:00"
+          },
+          "target_counts": {
+            "benign": 947,
+            "attack": 792808
+          },
+          "original_label_counts": {
+            "Syn": 299953,
+            "TFTP": 299129,
+            "UDP-lag": 193707,
+            "BENIGN": 947,
+            "WebDDoS": 19,
+            "DrDoS_LDAP": 0,
+            "DrDoS_DNS": 0,
+            "DrDoS_MSSQL": 0,
+            "DrDoS_NTP": 0,
+            "DrDoS_NetBIOS": 0,
+            "DrDoS_SNMP": 0,
+            "MSSQL": 0,
+            "LDAP": 0,
+            "DrDoS_UDP": 0,
+            "DrDoS_SSDP": 0,
+            "NetBIOS": 0,
+            "Portmap": 0,
+            "UDP": 0,
+            "UDPLag": 0
+          }
+        }
+      }
+    },
+    "training_medians_exact_match": true,
+    "evidence": "Pinned input; original chronological algorithm/boundaries/counts/labels and sample index hash all matched. New partition hashes record reconstruction; original report has no partition index hashes."
+  },
+  "limitations": [
+    "Diagnostic same-dataset comparison, not independent validation; test previously inspected.",
+    "One unweighted XGBoost configuration versus existing balanced-subsample RF; not exhaustive architecture superiority evidence.",
+    "Validation selects both iteration and threshold; optimistic validation estimates.",
+    "Offline timings exclude feature extraction, networking and enforcement; no live deadline demonstrated.",
+    "Historical exporter/feature parity and capture independence remain unresolved."
+  ]
+}

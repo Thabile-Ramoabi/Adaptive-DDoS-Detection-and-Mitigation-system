@@ -1,0 +1,255 @@
+{
+  "threshold": 0.005002391524612904,
+  "decision": "ATTACK iff score >= threshold",
+  "policy": "Maximize validation attack recall subject to FPR <=1%; ties lower FPR then higher threshold; distinct score boundaries plus above-maximum endpoint.",
+  "selection_partition": "validation",
+  "best_iteration": 258,
+  "model_sha256": "9d5e4a04e1089fb0d25aa4babe7190caa9e568445c787271a3a8e615a6cf274f",
+  "validation": {
+    "RF": {
+      "threshold_0_5": {
+        "accuracy": 0.9465791668451434,
+        "attack_recall": 0.9462262093174255,
+        "false_positive_rate": 0.0,
+        "benign_recall": 1.0,
+        "macro_f1": 0.5848163909476679,
+        "confusion_matrix": [
+          [
+            5210,
+            0
+          ],
+          [
+            42403,
+            746141
+          ]
+        ],
+        "support": {
+          "benign": 5210,
+          "attack": 788544
+        },
+        "roc_auc": 0.9999999194316742,
+        "class_order": [
+          "BENIGN",
+          "ATTACK"
+        ],
+        "confusion_matrix_axes": "actual rows, predicted columns",
+        "false_positive_count": 0,
+        "attack_precision": 1.0,
+        "balanced_accuracy": 0.9731131046587127,
+        "average_precision": 0.9999999994676125,
+        "acceptance": {
+          "accuracy": true,
+          "attack_recall": true,
+          "benign_recall": true,
+          "fpr_le_1_percent": true
+        },
+        "per_original_attack": {
+          "DrDoS_SNMP": {
+            "support": 87073,
+            "recall": 0.9999196076855053
+          },
+          "DrDoS_SSDP": {
+            "support": 299878,
+            "recall": 0.999936640900633
+          },
+          "DrDoS_UDP": {
+            "support": 299022,
+            "recall": 0.9997391496277865
+          },
+          "UDP-lag": {
+            "support": 102158,
+            "recall": 0.5860529767614872
+          },
+          "WebDDoS": {
+            "support": 413,
+            "recall": 0.9733656174334141
+          }
+        }
+      },
+      "selected_threshold": {
+        "accuracy": 0.9999823622936074,
+        "attack_recall": 1.0,
+        "false_positive_rate": 0.002687140115163148,
+        "benign_recall": 0.9973128598848369,
+        "macro_f1": 0.9993228726458541,
+        "confusion_matrix": [
+          [
+            5196,
+            14
+          ],
+          [
+            0,
+            788544
+          ]
+        ],
+        "support": {
+          "benign": 5210,
+          "attack": 788544
+        },
+        "roc_auc": 0.9999999194316742,
+        "class_order": [
+          "BENIGN",
+          "ATTACK"
+        ],
+        "confusion_matrix_axes": "actual rows, predicted columns",
+        "false_positive_count": 14,
+        "attack_precision": 0.9999822460744803,
+        "balanced_accuracy": 0.9986564299424184,
+        "average_precision": 0.9999999994676125,
+        "acceptance": {
+          "accuracy": true,
+          "attack_recall": true,
+          "benign_recall": true,
+          "fpr_le_1_percent": true
+        },
+        "per_original_attack": {
+          "DrDoS_SNMP": {
+            "support": 87073,
+            "recall": 1.0
+          },
+          "DrDoS_SSDP": {
+            "support": 299878,
+            "recall": 1.0
+          },
+          "DrDoS_UDP": {
+            "support": 299022,
+            "recall": 1.0
+          },
+          "UDP-lag": {
+            "support": 102158,
+            "recall": 1.0
+          },
+          "WebDDoS": {
+            "support": 413,
+            "recall": 1.0
+          }
+        }
+      }
+    },
+    "XGBoost": {
+      "threshold_0_5": {
+        "accuracy": 0.9998211032637316,
+        "attack_recall": 0.999819921272624,
+        "false_positive_rate": 0.0,
+        "benign_recall": 1.0,
+        "macro_f1": 0.9932327645619183,
+        "confusion_matrix": [
+          [
+            5210,
+            0
+          ],
+          [
+            142,
+            788402
+          ]
+        ],
+        "support": {
+          "benign": 5210,
+          "attack": 788544
+        },
+        "roc_auc": 0.9999998086806523,
+        "class_order": [
+          "BENIGN",
+          "ATTACK"
+        ],
+        "confusion_matrix_axes": "actual rows, predicted columns",
+        "false_positive_count": 0,
+        "attack_precision": 1.0,
+        "balanced_accuracy": 0.999909960636312,
+        "average_precision": 0.9999999987360577,
+        "acceptance": {
+          "accuracy": true,
+          "attack_recall": true,
+          "benign_recall": true,
+          "fpr_le_1_percent": true
+        },
+        "per_original_attack": {
+          "DrDoS_SNMP": {
+            "support": 87073,
+            "recall": 0.9999196076855053
+          },
+          "DrDoS_SSDP": {
+            "support": 299878,
+            "recall": 0.9999533143478347
+          },
+          "DrDoS_UDP": {
+            "support": 299022,
+            "recall": 0.9995953474995151
+          },
+          "UDP-lag": {
+            "support": 102158,
+            "recall": 1.0
+          },
+          "WebDDoS": {
+            "support": 413,
+            "recall": 1.0
+          }
+        }
+      },
+      "selected_threshold": {
+        "accuracy": 0.9999647245872146,
+        "attack_recall": 0.9999961955198442,
+        "false_positive_rate": 0.0047984644913627635,
+        "benign_recall": 0.9952015355086372,
+        "macro_f1": 0.9986447102317815,
+        "confusion_matrix": [
+          [
+            5185,
+            25
+          ],
+          [
+            3,
+            788541
+          ]
+        ],
+        "support": {
+          "benign": 5210,
+          "attack": 788544
+        },
+        "roc_auc": 0.9999998086806523,
+        "class_order": [
+          "BENIGN",
+          "ATTACK"
+        ],
+        "confusion_matrix_axes": "actual rows, predicted columns",
+        "false_positive_count": 25,
+        "attack_precision": 0.9999682968832032,
+        "balanced_accuracy": 0.9975988655142407,
+        "average_precision": 0.9999999987360577,
+        "acceptance": {
+          "accuracy": true,
+          "attack_recall": true,
+          "benign_recall": true,
+          "fpr_le_1_percent": true
+        },
+        "per_original_attack": {
+          "DrDoS_SNMP": {
+            "support": 87073,
+            "recall": 1.0
+          },
+          "DrDoS_SSDP": {
+            "support": 299878,
+            "recall": 0.9999966653105596
+          },
+          "DrDoS_UDP": {
+            "support": 299022,
+            "recall": 0.9999933115289176
+          },
+          "UDP-lag": {
+            "support": 102158,
+            "recall": 1.0
+          },
+          "WebDDoS": {
+            "support": 413,
+            "recall": 1.0
+          }
+        }
+      }
+    }
+  },
+  "classes": [
+    0,
+    1
+  ],
+  "attack_probability_column": 1
+}

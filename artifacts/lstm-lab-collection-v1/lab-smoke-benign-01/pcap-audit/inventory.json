@@ -1,0 +1,25 @@
+{
+  "disk_before": {
+    "total": 510848397312,
+    "used": 430554492928,
+    "free": 80293904384
+  },
+  "files": [
+    {
+      "path": "/mnt/c/Users/CypherTeQ/Documents/Projets/adaptive-ddos/artifacts/lstm-lab-collection-v1/lab-smoke-benign-01/capture-package/capture.zip",
+      "bytes": 2604345,
+      "members": [
+        {
+          "name": "session-capture.pcap",
+          "compressed_bytes": 2604207,
+          "uncompressed_bytes": 2604207,
+          "compression": 0,
+          "crc32": "aa49d22d",
+          "encrypted": false
+        }
+      ],
+      "uncompressed_total_bytes": 2604207,
+      "sha256": "2580d5ca8e6d08023ed8d5a87b10a46e43eefa0843d505c399c86778c360daab"
+    }
+  ]
+}

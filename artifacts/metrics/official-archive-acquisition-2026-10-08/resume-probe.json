@@ -1,0 +1,13 @@
+{
+  "checkedAt": "2026-10-08T20:02:02.994Z",
+  "requestedOffset": 187367428,
+  "range": "bytes=187367428-",
+  "status": 200,
+  "finalUrl": "https://cicresearch.ca//CICDataset/CICDDoS2019/download.php?file=CSVs%2FCSV-01-12.zip",
+  "headers": {
+    "content-type": "application/octet-stream",
+    "content-disposition": "attachment; filename=\"CSV-01-12.zip\""
+  },
+  "resumeConfirmed": false,
+  "partialBytesAfter": 187367428
+}

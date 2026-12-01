@@ -1,0 +1,14 @@
+{
+  "missing": [],
+  "additional": [
+    "Unnamed: 0",
+    "Flow ID",
+    "Source IP",
+    "Destination IP",
+    "Timestamp",
+    "Fwd Header Length.1",
+    "SimillarHTTP",
+    "Label"
+  ],
+  "featureOrderMatches": true
+}

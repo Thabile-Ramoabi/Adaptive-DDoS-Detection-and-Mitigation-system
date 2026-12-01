@@ -1,0 +1,55 @@
+{
+  "input_file": "C:\\Users\\CypherTeQ\\Documents\\Projets\\adaptive-ddos\\artifacts\\metrics\\official-tftp-audit-2026-10-09\\pytest-final-1\\test_cleaner_preserves_source_0\\raw.csv",
+  "output_file": "C:\\Users\\CypherTeQ\\Documents\\Projets\\adaptive-ddos\\artifacts\\metrics\\official-tftp-audit-2026-10-09\\pytest-final-1\\test_cleaner_preserves_source_0\\cleaned.csv.gz",
+  "rows_written": 1,
+  "input_columns": 10,
+  "output_columns": 9,
+  "dropped_columns": {
+    "Fwd Header Length.1": "verified duplicate"
+  },
+  "duplicate_check": {
+    "source_column": "Fwd Header Length",
+    "duplicate_column": "Fwd Header Length.1",
+    "compared_rows": 1,
+    "mismatches": 0
+  },
+  "blanked_negative_values": {
+    "Fwd Header Length": 1,
+    "min_seg_size_forward": 1
+  },
+  "blanked_nonfinite_values": {
+    "Flow Bytes/s": 1
+  },
+  "blanked_non_numeric_values": {},
+  "negative_init_window_values_preserved": {
+    "Init_Win_bytes_forward": 1,
+    "Init_Win_bytes_backward": 1
+  },
+  "negative_init_window_breakdown": [
+    {
+      "column": "Init_Win_bytes_backward",
+      "protocol": "6",
+      "label": "BENIGN",
+      "value": "-1",
+      "rows": 1
+    },
+    {
+      "column": "Init_Win_bytes_forward",
+      "protocol": "6",
+      "label": "BENIGN",
+      "value": "-1",
+      "rows": 1
+    }
+  ],
+  "malformed_rows": 0,
+  "policies": [
+    "Drop Fwd Header Length.1 only after verifying exact row-wise agreement with Fwd Header Length.",
+    "Drop Unnamed: 0 as a source row index when present.",
+    "Replace negative header-length and minimum-segment-size values with blanks in the processed copy.",
+    "Replace non-finite or non-numeric Flow Bytes/s and Flow Packets/s values with blanks.",
+    "Preserve negative Init_Win_bytes_forward/backward values unchanged pending protocol-specific review.",
+    "Trim surrounding whitespace from cell values; preserve labels without relabeling.",
+    "Preserve all well-formed rows; do not impute, resample, or drop rows."
+  ],
+  "audit_file": "C:\\Users\\CypherTeQ\\Documents\\Projets\\adaptive-ddos\\artifacts\\metrics\\official-tftp-audit-2026-10-09\\pytest-final-1\\test_cleaner_preserves_source_0\\cleaned-audit.json"
+}

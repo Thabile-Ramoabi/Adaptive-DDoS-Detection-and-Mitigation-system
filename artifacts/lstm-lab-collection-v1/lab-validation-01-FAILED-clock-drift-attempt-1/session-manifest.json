@@ -1,0 +1,295 @@
+{
+  "version": "controlled-lstm-lab-session-v2",
+  "status": "FAILED_PARTIALS_PRESERVED",
+  "session_id": "lab-validation-01",
+  "reserved_split": "validation",
+  "session_profile": "paired",
+  "seed": 2203,
+  "config_path": "/mnt/c/Users/CypherTeQ/Documents/Projets/adaptive-ddos/config/lstm-controlled-sessions-v2.json",
+  "config_sha256": "70af82550f595a76366061d35a6cfa129f5b0627683a2cf10b9a41694574a58c",
+  "runtime_mapping_path": "/mnt/c/Users/CypherTeQ/Documents/Projets/adaptive-ddos/artifacts/lstm-mininet-runtime-map.json",
+  "runtime_mapping_sha256": "a87856c42786e36170e696549df495d35033ec1b648b20a0b71127413e51a85b",
+  "collector_script_sha256": "7886108e2cf92efe073e906a8093aa4b0da5c2511e7c8397c1b1568b4c349a22",
+  "runtime_helper_sha256": "41ddc4a3edb2663d32e0c6cdb040901fdad7421ea20e3ba72b54963f9f56f5f9",
+  "udp_sender_script_sha256": "419975fed54efc67228d78a1a1ef0e15f3d20327e13915c74a8fca09d0c73ece",
+  "feature_group_config_sha256": "72a278fa1dc16d3352af519374510089b720fc73ee9b5367d0604f42193caadc",
+  "runtime_roles": {
+    "capture": "internal-e",
+    "benign_client": "legitimate-client",
+    "attack_client": "traffic-testing-client",
+    "protected_server": "protected-server"
+  },
+  "runtime_backend": "mininet",
+  "capture_namespace": "internal-e",
+  "capture_interface": "internal-e-eth2",
+  "capture_link_type": "ethernet",
+  "capture_path_evidence": [
+    {
+      "direction": "inbound",
+      "evidence": "Topology and route verification show both clients traverse internal-e-eth2 toward protected-server: 192.168.50.1 via 10.10.1.1 dev legit-eth0 src 10.10.1.2 uid 0 \r\n    cache; 192.168.50.1 via 10.10.2.1 dev test-eth0 src 10.10.2.2 uid 0 \r\n    cache"
+    },
+    {
+      "direction": "outbound",
+      "evidence": "Protected-server routes return through internal-e-eth2 before traffic reaches internal-c/internal-d and the clients: 10.10.1.2 via 192.168.50.254 dev server-eth0 src 192.168.50.1 uid 0 \r\n    cache; 10.10.2.2 via 192.168.50.254 dev server-eth0 src 192.168.50.1 uid 0 \r\n    cache"
+    }
+  ],
+  "isolation_evidence": [
+    {
+      "evidence": "{\"description\": \"All links are Mininet-created veth pairs. No node is connected to a host interface, NAT, or external bridge; routers and the upstream node have no default route, and all endpoint defaults terminate inside the lab.\", \"node_default_routes\": {\"border-a\": \"\", \"border-b\": \"\", \"internal-c\": \"\", \"internal-d\": \"\", \"internal-e\": \"\", \"isp-upstream\": \"\", \"legitimate-client\": \"default via 10.10.1.1 dev legit-eth0\", \"protected-server\": \"default via 192.168.50.254 dev server-eth0\", \"traffic-testing-client\": \"default via 10.10.2.1 dev test-eth0\"}, \"public_route_lookup\": {\"border-a\": \"RTNETLINK answers: Network is unreachable\", \"border-b\": \"RTNETLINK answers: Network is unreachable\", \"internal-c\": \"RTNETLINK answers: Network is unreachable\", \"internal-d\": \"RTNETLINK answers: Network is unreachable\", \"internal-e\": \"RTNETLINK answers: Network is unreachable\", \"isp-upstream\": \"RTNETLINK answers: Network is unreachable\", \"legitimate-client\": \"1.1.1.1 via 10.10.1.1 dev legit-eth0 src 10.10.1.2 uid 0 \\r\\n    cache\", \"protected-server\": \"1.1.1.1 via 192.168.50.254 dev server-eth0 src 192.168.50.1 uid 0 \\r\\n    cache\", \"traffic-testing-client\": \"1.1.1.1 via 10.10.2.1 dev test-eth0 src 10.10.2.2 uid 0 \\r\\n    cache\"}, \"verified_at_utc\": \"2026-11-30T18:33:03.654752+00:00\"}"
+    }
+  ],
+  "capture_filter": "host 192.168.50.1 and (tcp or udp)",
+  "protected_address": "192.168.50.1",
+  "capture_process_launch_ack_utc": "2026-11-30T18:43:27.059738Z",
+  "capture_process_launch_request_utc": "2026-11-30T18:43:27.048969Z",
+  "capture_ready_ack_utc": "2026-11-30T18:43:27.164186Z",
+  "schedule_anchor_after_capture_ready_utc": "2026-11-30T18:43:27.164186Z",
+  "feature_grid_start_ns": 1796064207150000000,
+  "feature_grid_end_ns_exclusive": 1796064447200000000,
+  "feature_grid_start_utc": "2026-11-30T18:43:27.150000000Z",
+  "feature_grid_end_utc_exclusive": "2026-11-30T18:47:27.200000000Z",
+  "feature_grid_bin_count": 4801,
+  "feature_grid_edge_uncertain_bin_indices": [
+    0,
+    4800
+  ],
+  "feature_grid_edge_uncertainty": {
+    "first_bin": "capture readiness follows process launch; first bin may be partial",
+    "last_bin": "capture stop is requested at the schedule boundary; final packet time is not asserted",
+    "capture_launch_ack_utc": "2026-11-30T18:43:27.059738Z",
+    "capture_launch_request_utc": "2026-11-30T18:43:27.048969Z",
+    "capture_ready_ack_utc": "2026-11-30T18:43:27.164186Z",
+    "capture_readiness_observation_lower_bound_utc": "2026-11-30T18:43:27.060410Z",
+    "capture_readiness_observation_upper_bound_utc": "2026-11-30T18:43:27.164186Z",
+    "capture_readiness_observation_uncertainty_seconds": 0.10446062499977415,
+    "capture_process_start_to_readiness_seconds": 0.10446523800010254,
+    "capture_stop_policy": "schedule end triggers a stop signal; packet timestamp at final write is not inferred from process exit"
+  },
+  "bin_width_ns": 50000000,
+  "sequence_length_bins": 40,
+  "scenario_acknowledgements": [
+    {
+      "action_id": "lead-in",
+      "scheduled_offset_seconds": 0,
+      "scheduled_duration_seconds": 20,
+      "scheduled_start_utc": "2026-11-30T18:43:27.164186000Z",
+      "scheduled_end_utc": "2026-11-30T18:43:47.164186000Z",
+      "scheduled_context": "UNKNOWN",
+      "scenario_description": null,
+      "scenario_kind": "quiet",
+      "transport_protocol": null,
+      "application_protocol": null,
+      "service_port": null,
+      "generator_namespace": null,
+      "process_launch_ack_utc": null,
+      "process_exit_observed_utc": null,
+      "exit_time_lower_bound_utc": null,
+      "exit_time_upper_bound_utc": null,
+      "exit_time_uncertainty_seconds": null,
+      "generator_reported_timing": null,
+      "target_observed_packets": null,
+      "acknowledgement": "quiet interval scheduled; no generator process started"
+    },
+    {
+      "action_id": "benign-tcp-ingress",
+      "scheduled_offset_seconds": 20,
+      "scheduled_duration_seconds": 30,
+      "scheduled_start_utc": "2026-11-30T18:43:47.164186000Z",
+      "scheduled_end_utc": "2026-11-30T18:44:17.164186000Z",
+      "scheduled_context": "BENIGN_SCENARIO",
+      "scenario_description": null,
+      "scenario_kind": "iperf_tcp",
+      "transport_protocol": "TCP",
+      "application_protocol": "iperf3",
+      "service_port": 5201,
+      "generator_namespace": "legitimate-client",
+      "process_launch_ack_utc": "2026-11-30T18:43:46.777420Z",
+      "process_exit_observed_utc": "2026-11-30T18:44:16.475912Z",
+      "exit_time_lower_bound_utc": "2026-11-30T18:44:16.375250Z",
+      "exit_time_upper_bound_utc": "2026-11-30T18:44:16.475912Z",
+      "exit_time_uncertainty_seconds": 0.10064231000023938,
+      "generator_reported_timing": {
+        "status": "parsed",
+        "generator": "iperf3",
+        "reported_start_time_raw": "Mon, 30 Nov 2026 18:43:46 GMT",
+        "reported_start_epoch_seconds": 1796064226,
+        "reported_duration_seconds": 30.00069,
+        "reported_sent_bytes": 18874368,
+        "reported_received_bytes": 18874368
+      },
+      "target_observed_packets": null,
+      "launch_lateness_seconds": 0.027594048000082694,
+      "launch_wall_lateness_seconds": -0.386766,
+      "generator_identity": "legitimate-client:iperf3:lab-validation-01:benign-tcp-ingress",
+      "command": [
+        "mnexec",
+        "-a",
+        "1257",
+        "iperf3",
+        "--client",
+        "192.168.50.1",
+        "--port",
+        "5201",
+        "--time",
+        "30",
+        "--bitrate",
+        "5M",
+        "--json"
+      ],
+      "log_file": "generator-benign-tcp-ingress.log",
+      "acknowledgement": "owned process group launched; this does not prove target packet reception",
+      "process_returncode": 0,
+      "exit_relative_to_schedule": "LATE",
+      "early_exit_observed": false,
+      "observed_process_outcome": "EXITED_ZERO"
+    },
+    {
+      "action_id": "benign-ntp-udp-ingress",
+      "scheduled_offset_seconds": 50,
+      "scheduled_duration_seconds": 30,
+      "scheduled_start_utc": "2026-11-30T18:44:17.164186000Z",
+      "scheduled_end_utc": "2026-11-30T18:44:47.164186000Z",
+      "scheduled_context": "BENIGN_SCENARIO",
+      "scenario_description": null,
+      "scenario_kind": "ntp_request",
+      "transport_protocol": "UDP",
+      "application_protocol": "NTPv4 client request",
+      "service_port": 123,
+      "generator_namespace": "legitimate-client",
+      "process_launch_ack_utc": "2026-11-30T18:44:16.351610Z",
+      "process_exit_observed_utc": "2026-11-30T18:44:41.978870Z",
+      "exit_time_lower_bound_utc": "2026-11-30T18:44:38.963110Z",
+      "exit_time_upper_bound_utc": "2026-11-30T18:44:41.978870Z",
+      "exit_time_uncertainty_seconds": 3.015756438000153,
+      "generator_reported_timing": {
+        "status": "missing_or_invalid_json"
+      },
+      "target_observed_packets": null,
+      "launch_lateness_seconds": 0.013533023000036337,
+      "launch_wall_lateness_seconds": -0.812576,
+      "generator_identity": "legitimate-client:python3:lab-validation-01:benign-ntp-udp-ingress",
+      "command": [
+        "mnexec",
+        "-a",
+        "1257",
+        "/usr/bin/python3",
+        "/mnt/c/Users/CypherTeQ/Documents/Projets/adaptive-ddos/ml/data/lstm_udp_ntp_sender.py",
+        "--target",
+        "192.168.50.1",
+        "--port",
+        "123",
+        "--rate-pps",
+        "1",
+        "--duration",
+        "30",
+        "--seed",
+        "2203",
+        "--max-packets",
+        "30"
+      ],
+      "log_file": "generator-benign-ntp-udp-ingress.log",
+      "acknowledgement": "owned process group launched; this does not prove target packet reception",
+      "process_returncode": -15,
+      "exit_relative_to_schedule": "EARLY",
+      "early_exit_observed": true,
+      "observed_process_outcome": "EXITED_NONZERO"
+    }
+  ],
+  "target_observed_packets": null,
+  "label_status": "NOT_RECONCILED; process launch and schedule are not packet evidence",
+  "capture_health": "UNKNOWN",
+  "preflight": {
+    "namespaces": [
+      "border-a",
+      "border-b",
+      "internal-c",
+      "internal-d",
+      "internal-e",
+      "isp-upstream",
+      "legitimate-client",
+      "protected-server",
+      "traffic-testing-client"
+    ],
+    "required_namespaces": [
+      "internal-e",
+      "legitimate-client",
+      "protected-server",
+      "traffic-testing-client"
+    ],
+    "runtime_roles": {
+      "capture": "internal-e",
+      "benign_client": "legitimate-client",
+      "attack_client": "traffic-testing-client",
+      "protected_server": "protected-server"
+    },
+    "capture_interface": "internal-e-eth2",
+    "protected_address": "192.168.50.1",
+    "disk_free_bytes": 82169880576,
+    "required_tools": [
+      "dumpcap",
+      "ip",
+      "iperf3",
+      "mnexec",
+      "nping",
+      "ss"
+    ],
+    "bidirectional_capture_path_evidence": [
+      {
+        "direction": "inbound",
+        "evidence": "Topology and route verification show both clients traverse internal-e-eth2 toward protected-server: 192.168.50.1 via 10.10.1.1 dev legit-eth0 src 10.10.1.2 uid 0 \r\n    cache; 192.168.50.1 via 10.10.2.1 dev test-eth0 src 10.10.2.2 uid 0 \r\n    cache"
+      },
+      {
+        "direction": "outbound",
+        "evidence": "Protected-server routes return through internal-e-eth2 before traffic reaches internal-c/internal-d and the clients: 10.10.1.2 via 192.168.50.254 dev server-eth0 src 192.168.50.1 uid 0 \r\n    cache; 10.10.2.2 via 192.168.50.254 dev server-eth0 src 192.168.50.1 uid 0 \r\n    cache"
+      }
+    ],
+    "isolation_evidence": [
+      {
+        "evidence": "{\"description\": \"All links are Mininet-created veth pairs. No node is connected to a host interface, NAT, or external bridge; routers and the upstream node have no default route, and all endpoint defaults terminate inside the lab.\", \"node_default_routes\": {\"border-a\": \"\", \"border-b\": \"\", \"internal-c\": \"\", \"internal-d\": \"\", \"internal-e\": \"\", \"isp-upstream\": \"\", \"legitimate-client\": \"default via 10.10.1.1 dev legit-eth0\", \"protected-server\": \"default via 192.168.50.254 dev server-eth0\", \"traffic-testing-client\": \"default via 10.10.2.1 dev test-eth0\"}, \"public_route_lookup\": {\"border-a\": \"RTNETLINK answers: Network is unreachable\", \"border-b\": \"RTNETLINK answers: Network is unreachable\", \"internal-c\": \"RTNETLINK answers: Network is unreachable\", \"internal-d\": \"RTNETLINK answers: Network is unreachable\", \"internal-e\": \"RTNETLINK answers: Network is unreachable\", \"isp-upstream\": \"RTNETLINK answers: Network is unreachable\", \"legitimate-client\": \"1.1.1.1 via 10.10.1.1 dev legit-eth0 src 10.10.1.2 uid 0 \\r\\n    cache\", \"protected-server\": \"1.1.1.1 via 192.168.50.254 dev server-eth0 src 192.168.50.1 uid 0 \\r\\n    cache\", \"traffic-testing-client\": \"1.1.1.1 via 10.10.2.1 dev test-eth0 src 10.10.2.2 uid 0 \\r\\n    cache\"}, \"verified_at_utc\": \"2026-11-30T18:33:03.654752+00:00\"}"
+      }
+    ]
+  },
+  "capture_command": [
+    "mnexec",
+    "-a",
+    "1253",
+    "dumpcap",
+    "-P",
+    "-i",
+    "internal-e-eth2",
+    "-s",
+    "256",
+    "-a",
+    "duration:255",
+    "-a",
+    "filesize:524288",
+    "-f",
+    "host 192.168.50.1 and (tcp or udp)",
+    "-w",
+    "/mnt/c/Users/CypherTeQ/Documents/Projets/adaptive-ddos/artifacts/lstm-lab-collection-v1/lab-validation-01/capture.pcap.part"
+  ],
+  "runtime_deadlines": {
+    "capture_readiness_seconds": 10.0,
+    "poll_interval_seconds": 0.1,
+    "action_exit_grace_seconds": 10.0,
+    "overall_session_grace_seconds": 15.0,
+    "owned_process_cleanup_grace_seconds": 3.0
+  },
+  "clock_alignment": {
+    "anchor_utc": "2026-11-30T18:43:27.164186Z",
+    "anchor_monotonic": 2813.268759654,
+    "tolerance_seconds": 1.0,
+    "max_absolute_drift_seconds": 1.226536,
+    "last_drift_seconds": -1.226536,
+    "violation": {
+      "observed_utc": "2026-11-30T18:44:38.962883Z",
+      "expected_utc": "2026-11-30T18:44:40.189419+00:00",
+      "drift_seconds": -1.226536
+    }
+  },
+  "capture_process_exit_observed_utc": "2026-11-30T18:44:41.990469Z",
+  "capture_process_returncode": 0,
+  "capture_exit_observation_note": "Observed after owned-group cleanup; this timestamp is not the final packet time.",
+  "error": "RuntimeError: Wall-clock drift exceeded 1.0s: -1.227s",
+  "cleanup_completed_utc": "2026-11-30T18:44:41.992315Z"
+}

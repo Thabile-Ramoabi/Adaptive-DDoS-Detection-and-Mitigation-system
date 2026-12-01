@@ -1,0 +1,23 @@
+{
+  "archive_name": "archive.zip",
+  "archive_bytes": 264203618,
+  "archive_sha256": "989ad65b5c7e0ced5f151698dc826efa33d2ea7cd05b10602730821afd98551e",
+  "entries": [
+    {
+      "name": "cicddos201950lac rows.csv",
+      "file_size": 2343209369,
+      "compress_size": 264203430,
+      "crc32": "acd46df7",
+      "zip_date_time": [
+        2025,
+        7,
+        8,
+        6,
+        9,
+        16
+      ]
+    }
+  ],
+  "entry_sha256": "5e05241bb125adff00f056b765e74564aa235356a42939d2506e471b09684694",
+  "entry_matches_existing_raw": true
+}

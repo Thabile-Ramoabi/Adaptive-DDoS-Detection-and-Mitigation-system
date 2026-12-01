@@ -1,0 +1,2682 @@
+{
+  "input": "C:\\Users\\CypherTeQ\\Documents\\Projets\\adaptive-ddos\\data\\raw\\cic-ddos-2019.csv",
+  "raw_sha256": "5e05241bb125adff00f056b765e74564aa235356a42939d2506e471b09684694",
+  "rows": 5291694,
+  "malformed_rows": 0,
+  "label_counts_raw_exact": {
+    "DrDoS_NetBIOS": 299401,
+    "BENIGN": 36029,
+    "DrDoS_SSDP": 299878,
+    "DrDoS_NTP": 287212,
+    "TFTP": 299129,
+    "UDP-lag": 295865,
+    "WebDDoS": 432,
+    "DrDoS_UDP": 299022,
+    "Syn": 781676,
+    "DrDoS_MSSQL": 299342,
+    "DrDoS_SNMP": 299506,
+    "DrDoS_DNS": 298203,
+    "DrDoS_LDAP": 299947,
+    "NetBIOS": 502883,
+    "UDP": 386346,
+    "UDPLag": 1873,
+    "LDAP": 104153,
+    "MSSQL": 313837,
+    "Portmap": 186960
+  },
+  "binary_counts": {
+    "BENIGN": 36029,
+    "ATTACK": 5255665
+  },
+  "date_counts_raw": {
+    "2018-12-01": 3300000,
+    "2018-11-03": 1991694
+  },
+  "timestamp_shape_counts": {
+    "year-first ISO-like": 5291694
+  },
+  "date_interpretations": {
+    "2018-12-01": {
+      "literal_year_month_day": "2018-12-01",
+      "hypothetical_year_day_month_swap": "2018-01-12",
+      "note": "Swap is a counterfactual upstream parsing hypothesis, not a valid reinterpretation of explicit ISO dates."
+    },
+    "2018-11-03": {
+      "literal_year_month_day": "2018-11-03",
+      "hypothetical_year_day_month_swap": "2018-03-11",
+      "note": "Swap is a counterfactual upstream parsing hypothesis, not a valid reinterpretation of explicit ISO dates."
+    }
+  },
+  "by_date_original_label": [
+    {
+      "raw_date": "2018-12-01",
+      "label": "DrDoS_NetBIOS",
+      "rows": 299401,
+      "first_row": 1,
+      "last_row": 300000,
+      "min_timestamp_raw": "2018-12-01 11:47:08.463789",
+      "max_timestamp_raw": "2018-12-01 11:51:20.152189",
+      "source_index_min": 0,
+      "source_index_max": 346341,
+      "source_index_ge_300000": 3304,
+      "examples": [
+        "2018-12-01 11:47:08.463789"
+      ]
+    },
+    {
+      "raw_date": "2018-12-01",
+      "label": "BENIGN",
+      "rows": 22110,
+      "first_row": 186,
+      "last_row": 3290713,
+      "min_timestamp_raw": "2018-12-01 09:17:12.634569",
+      "max_timestamp_raw": "2018-12-01 13:39:56.333159",
+      "source_index_min": 0,
+      "source_index_max": 772968,
+      "source_index_ge_300000": 479,
+      "examples": [
+        "2018-12-01 11:47:08.491667"
+      ]
+    },
+    {
+      "raw_date": "2018-12-01",
+      "label": "DrDoS_SSDP",
+      "rows": 299878,
+      "first_row": 300001,
+      "last_row": 600000,
+      "min_timestamp_raw": "2018-12-01 12:23:13.663425",
+      "max_timestamp_raw": "2018-12-01 12:27:42.508914",
+      "source_index_min": 0,
+      "source_index_max": 128074,
+      "source_index_ge_300000": 0,
+      "examples": [
+        "2018-12-01 12:23:13.663425"
+      ]
+    },
+    {
+      "raw_date": "2018-12-01",
+      "label": "DrDoS_NTP",
+      "rows": 287212,
+      "first_row": 600001,
+      "last_row": 900000,
+      "min_timestamp_raw": "2018-12-01 09:17:11.183810",
+      "max_timestamp_raw": "2018-12-01 10:38:01.735083",
+      "source_index_min": 0,
+      "source_index_max": 15874,
+      "source_index_ge_300000": 0,
+      "examples": [
+        "2018-12-01 09:17:11.183810"
+      ]
+    },
+    {
+      "raw_date": "2018-12-01",
+      "label": "TFTP",
+      "rows": 299129,
+      "first_row": 900001,
+      "last_row": 1200000,
+      "min_timestamp_raw": "2018-12-01 13:34:27.403713",
+      "max_timestamp_raw": "2018-12-01 13:39:56.463599",
+      "source_index_min": 0,
+      "source_index_max": 179392,
+      "source_index_ge_300000": 0,
+      "examples": [
+        "2018-12-01 13:34:27.403713"
+      ]
+    },
+    {
+      "raw_date": "2018-12-01",
+      "label": "UDP-lag",
+      "rows": 295865,
+      "first_row": 1200001,
+      "last_row": 1500000,
+      "min_timestamp_raw": "2018-12-01 13:04:45.928673",
+      "max_timestamp_raw": "2018-12-01 13:30:18.671838",
+      "source_index_min": 0,
+      "source_index_max": 370604,
+      "source_index_ge_300000": 56654,
+      "examples": [
+        "2018-12-01 13:04:45.928673"
+      ]
+    },
+    {
+      "raw_date": "2018-12-01",
+      "label": "WebDDoS",
+      "rows": 432,
+      "first_row": 1221194,
+      "last_row": 1457483,
+      "min_timestamp_raw": "2018-12-01 13:04:49.318554",
+      "max_timestamp_raw": "2018-12-01 13:30:11.174569",
+      "source_index_min": 2,
+      "source_index_max": 367402,
+      "source_index_ge_300000": 30,
+      "examples": [
+        "2018-12-01 13:04:49.318554"
+      ]
+    },
+    {
+      "raw_date": "2018-12-01",
+      "label": "DrDoS_UDP",
+      "rows": 299022,
+      "first_row": 1500001,
+      "last_row": 1800000,
+      "min_timestamp_raw": "2018-12-01 12:36:57.628026",
+      "max_timestamp_raw": "2018-12-01 12:55:48.237710",
+      "source_index_min": 0,
+      "source_index_max": 129053,
+      "source_index_ge_300000": 0,
+      "examples": [
+        "2018-12-01 12:36:57.628026"
+      ]
+    },
+    {
+      "raw_date": "2018-12-01",
+      "label": "Syn",
+      "rows": 299953,
+      "first_row": 1800001,
+      "last_row": 2100000,
+      "min_timestamp_raw": "2018-12-01 13:30:30.741451",
+      "max_timestamp_raw": "2018-12-01 13:31:11.323082",
+      "source_index_min": 1,
+      "source_index_max": 777428,
+      "source_index_ge_300000": 184148,
+      "examples": [
+        "2018-12-01 13:30:30.741451"
+      ]
+    },
+    {
+      "raw_date": "2018-12-01",
+      "label": "DrDoS_MSSQL",
+      "rows": 299342,
+      "first_row": 2100001,
+      "last_row": 2400000,
+      "min_timestamp_raw": "2018-12-01 11:32:32.915441",
+      "max_timestamp_raw": "2018-12-01 11:37:48.830834",
+      "source_index_min": 0,
+      "source_index_max": 148920,
+      "source_index_ge_300000": 0,
+      "examples": [
+        "2018-12-01 11:32:32.915441"
+      ]
+    },
+    {
+      "raw_date": "2018-12-01",
+      "label": "DrDoS_SNMP",
+      "rows": 299506,
+      "first_row": 2400001,
+      "last_row": 2700000,
+      "min_timestamp_raw": "2018-12-01 12:00:13.902782",
+      "max_timestamp_raw": "2018-12-01 12:13:24.852437",
+      "source_index_min": 0,
+      "source_index_max": 251025,
+      "source_index_ge_300000": 0,
+      "examples": [
+        "2018-12-01 12:00:13.902782"
+      ]
+    },
+    {
+      "raw_date": "2018-12-01",
+      "label": "DrDoS_DNS",
+      "rows": 298203,
+      "first_row": 2700001,
+      "last_row": 3000000,
+      "min_timestamp_raw": "2018-12-01 10:51:39.813448",
+      "max_timestamp_raw": "2018-12-01 11:06:38.463096",
+      "source_index_min": 0,
+      "source_index_max": 27537,
+      "source_index_ge_300000": 0,
+      "examples": [
+        "2018-12-01 10:51:39.813448"
+      ]
+    },
+    {
+      "raw_date": "2018-12-01",
+      "label": "DrDoS_LDAP",
+      "rows": 299947,
+      "first_row": 3000001,
+      "last_row": 3300000,
+      "min_timestamp_raw": "2018-12-01 11:22:40.254769",
+      "max_timestamp_raw": "2018-12-01 11:24:00.453769",
+      "source_index_min": 0,
+      "source_index_max": 34130,
+      "source_index_ge_300000": 0,
+      "examples": [
+        "2018-12-01 11:22:40.254769"
+      ]
+    },
+    {
+      "raw_date": "2018-11-03",
+      "label": "NetBIOS",
+      "rows": 502883,
+      "first_row": 3300001,
+      "last_row": 5196689,
+      "min_timestamp_raw": "2018-11-03 10:01:48.920574",
+      "max_timestamp_raw": "2018-11-03 10:18:39.121734",
+      "source_index_min": 5,
+      "source_index_max": 347713,
+      "source_index_ge_300000": 41194,
+      "examples": [
+        "2018-11-03 10:01:48.920574"
+      ]
+    },
+    {
+      "raw_date": "2018-11-03",
+      "label": "BENIGN",
+      "rows": 13919,
+      "first_row": 3306619,
+      "last_row": 5291114,
+      "min_timestamp_raw": "2018-11-03 09:18:16.964447",
+      "max_timestamp_raw": "2018-11-03 11:36:53.362074",
+      "source_index_min": 0,
+      "source_index_max": 610308,
+      "source_index_ge_300000": 564,
+      "examples": [
+        "2018-11-03 10:01:49.731314"
+      ]
+    },
+    {
+      "raw_date": "2018-11-03",
+      "label": "UDP",
+      "rows": 386346,
+      "first_row": 3600001,
+      "last_row": 4991694,
+      "min_timestamp_raw": "2018-11-03 10:52:00.076641",
+      "max_timestamp_raw": "2018-11-03 11:12:58.054529",
+      "source_index_min": 3,
+      "source_index_max": 131280,
+      "source_index_ge_300000": 0,
+      "examples": [
+        "2018-11-03 11:01:43.652742"
+      ]
+    },
+    {
+      "raw_date": "2018-11-03",
+      "label": "UDPLag",
+      "rows": 1873,
+      "first_row": 3713980,
+      "last_row": 3718144,
+      "min_timestamp_raw": "2018-11-03 11:13:03.684601",
+      "max_timestamp_raw": "2018-11-03 11:27:53.999196",
+      "source_index_min": 9,
+      "source_index_max": 610831,
+      "source_index_ge_300000": 865,
+      "examples": [
+        "2018-11-03 11:13:03.684601"
+      ]
+    },
+    {
+      "raw_date": "2018-11-03",
+      "label": "Syn",
+      "rows": 481723,
+      "first_row": 3718145,
+      "last_row": 4200000,
+      "min_timestamp_raw": "2018-11-03 11:28:00.424130",
+      "max_timestamp_raw": "2018-11-03 11:36:55.671575",
+      "source_index_min": 0,
+      "source_index_max": 610882,
+      "source_index_ge_300000": 206702,
+      "examples": [
+        "2018-11-03 11:28:00.424130"
+      ]
+    },
+    {
+      "raw_date": "2018-11-03",
+      "label": "LDAP",
+      "rows": 104153,
+      "first_row": 4200001,
+      "last_row": 5291694,
+      "min_timestamp_raw": "2018-11-03 10:19:10.280344",
+      "max_timestamp_raw": "2018-11-03 10:31:59.708671",
+      "source_index_min": 3,
+      "source_index_max": 212813,
+      "source_index_ge_300000": 0,
+      "examples": [
+        "2018-11-03 10:29:52.072724"
+      ]
+    },
+    {
+      "raw_date": "2018-11-03",
+      "label": "MSSQL",
+      "rows": 313837,
+      "first_row": 4210275,
+      "last_row": 4717436,
+      "min_timestamp_raw": "2018-11-03 10:32:02.303912",
+      "max_timestamp_raw": "2018-11-03 10:51:59.988466",
+      "source_index_min": 6,
+      "source_index_max": 152690,
+      "source_index_ge_300000": 0,
+      "examples": [
+        "2018-11-03 10:32:02.303912"
+      ]
+    },
+    {
+      "raw_date": "2018-11-03",
+      "label": "Portmap",
+      "rows": 186960,
+      "first_row": 4500010,
+      "last_row": 4691694,
+      "min_timestamp_raw": "2018-11-03 09:18:19.155867",
+      "max_timestamp_raw": "2018-11-03 10:01:48.920515",
+      "source_index_min": 22,
+      "source_index_max": 191693,
+      "source_index_ge_300000": 0,
+      "examples": [
+        "2018-11-03 09:18:19.155867"
+      ]
+    }
+  ],
+  "timestamp_regressions": 9,
+  "timestamp_regression_examples": [
+    {
+      "row": 600001,
+      "previous": "2018-12-01T12:27:42.508914",
+      "current_raw": "2018-12-01 09:17:11.183810"
+    },
+    {
+      "row": 1200001,
+      "previous": "2018-12-01T13:39:56.463599",
+      "current_raw": "2018-12-01 13:04:45.928673"
+    },
+    {
+      "row": 1500001,
+      "previous": "2018-12-01T13:30:18.671838",
+      "current_raw": "2018-12-01 12:36:57.628026"
+    },
+    {
+      "row": 2100001,
+      "previous": "2018-12-01T13:31:11.323082",
+      "current_raw": "2018-12-01 11:32:32.915441"
+    },
+    {
+      "row": 2700001,
+      "previous": "2018-12-01T12:13:24.852437",
+      "current_raw": "2018-12-01 10:51:39.813448"
+    },
+    {
+      "row": 3300001,
+      "previous": "2018-12-01T11:24:00.453769",
+      "current_raw": "2018-11-03 10:01:48.920574"
+    },
+    {
+      "row": 4200001,
+      "previous": "2018-11-03T11:36:55.671575",
+      "current_raw": "2018-11-03 10:29:52.072724"
+    },
+    {
+      "row": 4500001,
+      "previous": "2018-11-03T10:34:25.911437",
+      "current_raw": "2018-11-03 09:18:16.964447"
+    },
+    {
+      "row": 4991695,
+      "previous": "2018-11-03T10:54:39.277387",
+      "current_raw": "2018-11-03 10:09:00.565557"
+    }
+  ],
+  "source_index_adjacent_decreases": 2638951,
+  "attack_label_runs_ignoring_benign": [
+    {
+      "first_attack_row": 1,
+      "label": "DrDoS_NetBIOS",
+      "timestamp_raw": "2018-12-01 11:47:08.463789"
+    },
+    {
+      "first_attack_row": 300001,
+      "label": "DrDoS_SSDP",
+      "timestamp_raw": "2018-12-01 12:23:13.663425"
+    },
+    {
+      "first_attack_row": 600001,
+      "label": "DrDoS_NTP",
+      "timestamp_raw": "2018-12-01 09:17:11.183810"
+    },
+    {
+      "first_attack_row": 900001,
+      "label": "TFTP",
+      "timestamp_raw": "2018-12-01 13:34:27.403713"
+    },
+    {
+      "first_attack_row": 1200001,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:04:45.928673"
+    },
+    {
+      "first_attack_row": 1221194,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:04:49.318554"
+    },
+    {
+      "first_attack_row": 1221195,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:04:49.319160"
+    },
+    {
+      "first_attack_row": 1224017,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:04:50.065132"
+    },
+    {
+      "first_attack_row": 1224018,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:04:50.065865"
+    },
+    {
+      "first_attack_row": 1233935,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:04:53.836055"
+    },
+    {
+      "first_attack_row": 1233936,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:04:53.836204"
+    },
+    {
+      "first_attack_row": 1233937,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:04:53.836206"
+    },
+    {
+      "first_attack_row": 1233938,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:04:53.836857"
+    },
+    {
+      "first_attack_row": 1236037,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:04:55.067689"
+    },
+    {
+      "first_attack_row": 1236039,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:04:55.068344"
+    },
+    {
+      "first_attack_row": 1242986,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:05:35.817631"
+    },
+    {
+      "first_attack_row": 1242987,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:05:37.190348"
+    },
+    {
+      "first_attack_row": 1243004,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:05:41.135761"
+    },
+    {
+      "first_attack_row": 1243006,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:05:41.175932"
+    },
+    {
+      "first_attack_row": 1243033,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:05:47.364794"
+    },
+    {
+      "first_attack_row": 1243035,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:05:47.898039"
+    },
+    {
+      "first_attack_row": 1243064,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:05:52.770562"
+    },
+    {
+      "first_attack_row": 1243136,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:05:54.940033"
+    },
+    {
+      "first_attack_row": 1243175,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:06:01.225073"
+    },
+    {
+      "first_attack_row": 1243176,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:06:01.254114"
+    },
+    {
+      "first_attack_row": 1243187,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:06:01.608001"
+    },
+    {
+      "first_attack_row": 1243188,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:06:01.613366"
+    },
+    {
+      "first_attack_row": 1243210,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:06:02.020871"
+    },
+    {
+      "first_attack_row": 1243212,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:06:02.026632"
+    },
+    {
+      "first_attack_row": 1243222,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:06:02.322108"
+    },
+    {
+      "first_attack_row": 1243223,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:06:02.337601"
+    },
+    {
+      "first_attack_row": 1243248,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:06:06.946936"
+    },
+    {
+      "first_attack_row": 1243256,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:06:08.487872"
+    },
+    {
+      "first_attack_row": 1243272,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:06:13.919017"
+    },
+    {
+      "first_attack_row": 1243273,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:06:17.176019"
+    },
+    {
+      "first_attack_row": 1243275,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:06:19.221609"
+    },
+    {
+      "first_attack_row": 1243281,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:06:21.536153"
+    },
+    {
+      "first_attack_row": 1243292,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:06:23.882027"
+    },
+    {
+      "first_attack_row": 1243293,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:06:23.900009"
+    },
+    {
+      "first_attack_row": 1243294,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:06:24.188385"
+    },
+    {
+      "first_attack_row": 1243301,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:06:25.807519"
+    },
+    {
+      "first_attack_row": 1243329,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:06:29.249914"
+    },
+    {
+      "first_attack_row": 1243331,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:06:30.097695"
+    },
+    {
+      "first_attack_row": 1243334,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:06:30.451938"
+    },
+    {
+      "first_attack_row": 1243336,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:06:30.500811"
+    },
+    {
+      "first_attack_row": 1243337,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:06:30.975407"
+    },
+    {
+      "first_attack_row": 1243339,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:06:32.705495"
+    },
+    {
+      "first_attack_row": 1243340,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:06:35.044489"
+    },
+    {
+      "first_attack_row": 1243342,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:06:37.960089"
+    },
+    {
+      "first_attack_row": 1243358,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:06:40.156755"
+    },
+    {
+      "first_attack_row": 1243359,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:06:40.375139"
+    },
+    {
+      "first_attack_row": 1243364,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:06:42.907911"
+    },
+    {
+      "first_attack_row": 1243366,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:06:44.051106"
+    },
+    {
+      "first_attack_row": 1243376,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:06:45.126057"
+    },
+    {
+      "first_attack_row": 1243377,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:06:45.146049"
+    },
+    {
+      "first_attack_row": 1243403,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:06:50.132210"
+    },
+    {
+      "first_attack_row": 1243405,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:06:50.189193"
+    },
+    {
+      "first_attack_row": 1243407,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:06:51.746089"
+    },
+    {
+      "first_attack_row": 1243408,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:06:52.686835"
+    },
+    {
+      "first_attack_row": 1243411,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:06:55.566834"
+    },
+    {
+      "first_attack_row": 1243414,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:06:56.069300"
+    },
+    {
+      "first_attack_row": 1243427,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:06:59.231454"
+    },
+    {
+      "first_attack_row": 1243431,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:07:10.590502"
+    },
+    {
+      "first_attack_row": 1243529,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:07:35.217121"
+    },
+    {
+      "first_attack_row": 1243541,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:07:45.938019"
+    },
+    {
+      "first_attack_row": 1243542,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:07:46.218648"
+    },
+    {
+      "first_attack_row": 1243544,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:07:46.641604"
+    },
+    {
+      "first_attack_row": 1244342,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:09:36.355146"
+    },
+    {
+      "first_attack_row": 1244344,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:09:36.519895"
+    },
+    {
+      "first_attack_row": 1244350,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:09:37.595360"
+    },
+    {
+      "first_attack_row": 1244351,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:09:38.502996"
+    },
+    {
+      "first_attack_row": 1244367,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:09:41.926201"
+    },
+    {
+      "first_attack_row": 1244369,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:09:41.941092"
+    },
+    {
+      "first_attack_row": 1244474,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:10:04.593865"
+    },
+    {
+      "first_attack_row": 1244476,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:10:04.682883"
+    },
+    {
+      "first_attack_row": 1244505,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:10:10.177755"
+    },
+    {
+      "first_attack_row": 1244509,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:10:10.388904"
+    },
+    {
+      "first_attack_row": 1244724,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:10:28.656022"
+    },
+    {
+      "first_attack_row": 1244740,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:10:29.100058"
+    },
+    {
+      "first_attack_row": 1244754,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:10:30.163310"
+    },
+    {
+      "first_attack_row": 1244755,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:10:30.182928"
+    },
+    {
+      "first_attack_row": 1244824,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:10:35.230543"
+    },
+    {
+      "first_attack_row": 1244826,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:10:35.259935"
+    },
+    {
+      "first_attack_row": 1245249,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:10:58.104042"
+    },
+    {
+      "first_attack_row": 1245251,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:10:58.189939"
+    },
+    {
+      "first_attack_row": 1245319,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:11:00.992580"
+    },
+    {
+      "first_attack_row": 1245332,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:11:01.074163"
+    },
+    {
+      "first_attack_row": 1245521,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:11:04.351521"
+    },
+    {
+      "first_attack_row": 1245524,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:11:04.426884"
+    },
+    {
+      "first_attack_row": 1245603,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:11:08.036250"
+    },
+    {
+      "first_attack_row": 1245607,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:11:08.152782"
+    },
+    {
+      "first_attack_row": 1245613,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:11:08.373674"
+    },
+    {
+      "first_attack_row": 1245615,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:11:08.422854"
+    },
+    {
+      "first_attack_row": 1246213,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:11:29.866454"
+    },
+    {
+      "first_attack_row": 1246214,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:11:29.878922"
+    },
+    {
+      "first_attack_row": 1246244,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:11:30.936001"
+    },
+    {
+      "first_attack_row": 1246245,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:11:30.964594"
+    },
+    {
+      "first_attack_row": 1246295,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:11:34.371188"
+    },
+    {
+      "first_attack_row": 1246297,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:11:34.408698"
+    },
+    {
+      "first_attack_row": 1246327,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:11:35.162128"
+    },
+    {
+      "first_attack_row": 1246329,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:11:35.162781"
+    },
+    {
+      "first_attack_row": 1246930,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:12:08.004921"
+    },
+    {
+      "first_attack_row": 1246931,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:12:08.023635"
+    },
+    {
+      "first_attack_row": 1247028,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:12:13.394979"
+    },
+    {
+      "first_attack_row": 1247030,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:12:13.455709"
+    },
+    {
+      "first_attack_row": 1247678,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:12:50.741271"
+    },
+    {
+      "first_attack_row": 1247679,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:12:50.759329"
+    },
+    {
+      "first_attack_row": 1247703,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:12:52.512618"
+    },
+    {
+      "first_attack_row": 1247705,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:12:52.589345"
+    },
+    {
+      "first_attack_row": 1247715,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:12:53.494567"
+    },
+    {
+      "first_attack_row": 1247716,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:12:53.571348"
+    },
+    {
+      "first_attack_row": 1247732,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:12:54.137274"
+    },
+    {
+      "first_attack_row": 1247733,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:12:54.210602"
+    },
+    {
+      "first_attack_row": 1247791,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:12:58.024810"
+    },
+    {
+      "first_attack_row": 1247793,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:12:58.292026"
+    },
+    {
+      "first_attack_row": 1247815,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:12:59.143426"
+    },
+    {
+      "first_attack_row": 1247817,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:12:59.188228"
+    },
+    {
+      "first_attack_row": 1247947,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:13:05.351045"
+    },
+    {
+      "first_attack_row": 1247948,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:13:05.426374"
+    },
+    {
+      "first_attack_row": 1247955,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:13:05.602201"
+    },
+    {
+      "first_attack_row": 1247956,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:13:05.620594"
+    },
+    {
+      "first_attack_row": 1248012,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:13:09.469324"
+    },
+    {
+      "first_attack_row": 1248013,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:13:09.507212"
+    },
+    {
+      "first_attack_row": 1248066,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:13:10.357082"
+    },
+    {
+      "first_attack_row": 1248068,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:13:10.416363"
+    },
+    {
+      "first_attack_row": 1248086,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:13:11.302195"
+    },
+    {
+      "first_attack_row": 1248088,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:13:11.316958"
+    },
+    {
+      "first_attack_row": 1248135,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:13:14.475353"
+    },
+    {
+      "first_attack_row": 1248137,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:13:14.490197"
+    },
+    {
+      "first_attack_row": 1248482,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:13:24.840847"
+    },
+    {
+      "first_attack_row": 1248483,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:13:24.911709"
+    },
+    {
+      "first_attack_row": 1248541,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:13:29.153973"
+    },
+    {
+      "first_attack_row": 1248543,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:13:29.163764"
+    },
+    {
+      "first_attack_row": 1248820,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:13:49.152759"
+    },
+    {
+      "first_attack_row": 1248821,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:13:49.182166"
+    },
+    {
+      "first_attack_row": 1248916,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:13:54.431918"
+    },
+    {
+      "first_attack_row": 1248918,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:13:54.436629"
+    },
+    {
+      "first_attack_row": 1248920,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:13:54.472538"
+    },
+    {
+      "first_attack_row": 1248922,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:13:54.531255"
+    },
+    {
+      "first_attack_row": 1248954,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:13:55.638709"
+    },
+    {
+      "first_attack_row": 1248955,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:13:55.706934"
+    },
+    {
+      "first_attack_row": 1249016,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:14:00.097212"
+    },
+    {
+      "first_attack_row": 1249018,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:14:00.134924"
+    },
+    {
+      "first_attack_row": 1249409,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:14:19.364060"
+    },
+    {
+      "first_attack_row": 1249413,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:14:19.442057"
+    },
+    {
+      "first_attack_row": 1249551,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:14:28.419961"
+    },
+    {
+      "first_attack_row": 1249552,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:14:28.503864"
+    },
+    {
+      "first_attack_row": 1249553,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:14:28.661235"
+    },
+    {
+      "first_attack_row": 1249555,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:14:28.674226"
+    },
+    {
+      "first_attack_row": 1249681,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:14:37.318481"
+    },
+    {
+      "first_attack_row": 1249682,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:14:37.476870"
+    },
+    {
+      "first_attack_row": 1249685,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:14:37.759961"
+    },
+    {
+      "first_attack_row": 1249686,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:14:37.927339"
+    },
+    {
+      "first_attack_row": 1249759,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:14:42.946267"
+    },
+    {
+      "first_attack_row": 1249761,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:14:43.089627"
+    },
+    {
+      "first_attack_row": 1249823,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:14:48.476154"
+    },
+    {
+      "first_attack_row": 1249825,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:14:48.509461"
+    },
+    {
+      "first_attack_row": 1249960,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:14:54.429699"
+    },
+    {
+      "first_attack_row": 1249961,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:14:54.482330"
+    },
+    {
+      "first_attack_row": 1249988,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:14:54.908904"
+    },
+    {
+      "first_attack_row": 1249990,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:14:54.932301"
+    },
+    {
+      "first_attack_row": 1250031,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:14:58.340026"
+    },
+    {
+      "first_attack_row": 1250032,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:14:58.562298"
+    },
+    {
+      "first_attack_row": 1250057,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:14:59.371731"
+    },
+    {
+      "first_attack_row": 1250059,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:14:59.463457"
+    },
+    {
+      "first_attack_row": 1250065,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:14:59.683077"
+    },
+    {
+      "first_attack_row": 1250066,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:14:59.746557"
+    },
+    {
+      "first_attack_row": 1250095,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:15:02.343486"
+    },
+    {
+      "first_attack_row": 1250097,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:15:02.475582"
+    },
+    {
+      "first_attack_row": 1250102,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:15:03.668406"
+    },
+    {
+      "first_attack_row": 1250104,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:15:03.724251"
+    },
+    {
+      "first_attack_row": 1250115,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:15:04.373395"
+    },
+    {
+      "first_attack_row": 1250117,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:15:04.444452"
+    },
+    {
+      "first_attack_row": 1250145,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:15:06.532365"
+    },
+    {
+      "first_attack_row": 1250147,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:15:06.646862"
+    },
+    {
+      "first_attack_row": 1250157,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:15:07.959335"
+    },
+    {
+      "first_attack_row": 1250160,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:15:08.177783"
+    },
+    {
+      "first_attack_row": 1250170,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:15:09.171023"
+    },
+    {
+      "first_attack_row": 1250173,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:15:09.259860"
+    },
+    {
+      "first_attack_row": 1250210,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:15:11.257829"
+    },
+    {
+      "first_attack_row": 1250212,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:15:11.420045"
+    },
+    {
+      "first_attack_row": 1250484,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:15:29.982562"
+    },
+    {
+      "first_attack_row": 1250485,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:15:29.986288"
+    },
+    {
+      "first_attack_row": 1250593,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:15:35.582233"
+    },
+    {
+      "first_attack_row": 1250595,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:15:36.065824"
+    },
+    {
+      "first_attack_row": 1250620,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:15:41.819956"
+    },
+    {
+      "first_attack_row": 1250621,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:15:42.742559"
+    },
+    {
+      "first_attack_row": 1250635,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:15:47.213043"
+    },
+    {
+      "first_attack_row": 1250637,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:15:47.377152"
+    },
+    {
+      "first_attack_row": 1250749,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:16:24.076567"
+    },
+    {
+      "first_attack_row": 1250757,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:16:40.871060"
+    },
+    {
+      "first_attack_row": 1250775,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:16:53.986100"
+    },
+    {
+      "first_attack_row": 1250777,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:16:55.183564"
+    },
+    {
+      "first_attack_row": 1250779,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:16:55.502356"
+    },
+    {
+      "first_attack_row": 1250781,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:16:56.148169"
+    },
+    {
+      "first_attack_row": 1250785,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:17:00.513602"
+    },
+    {
+      "first_attack_row": 1250789,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:17:02.766757"
+    },
+    {
+      "first_attack_row": 1250792,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:17:03.905484"
+    },
+    {
+      "first_attack_row": 1250869,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:17:14.100264"
+    },
+    {
+      "first_attack_row": 1250892,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:17:23.968656"
+    },
+    {
+      "first_attack_row": 1250894,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:17:24.101672"
+    },
+    {
+      "first_attack_row": 1250932,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:17:39.596804"
+    },
+    {
+      "first_attack_row": 1250933,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:17:39.835255"
+    },
+    {
+      "first_attack_row": 1250961,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:17:45.191755"
+    },
+    {
+      "first_attack_row": 1250963,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:17:45.551954"
+    },
+    {
+      "first_attack_row": 1251053,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:17:49.739948"
+    },
+    {
+      "first_attack_row": 1251054,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:17:49.837756"
+    },
+    {
+      "first_attack_row": 1251058,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:17:51.444823"
+    },
+    {
+      "first_attack_row": 1251069,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:17:52.178506"
+    },
+    {
+      "first_attack_row": 1251083,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:17:54.486770"
+    },
+    {
+      "first_attack_row": 1251085,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:17:54.825526"
+    },
+    {
+      "first_attack_row": 1251089,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:17:55.613020"
+    },
+    {
+      "first_attack_row": 1251093,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:17:56.975600"
+    },
+    {
+      "first_attack_row": 1251097,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:17:57.527910"
+    },
+    {
+      "first_attack_row": 1251098,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:17:58.397949"
+    },
+    {
+      "first_attack_row": 1251100,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:17:59.555820"
+    },
+    {
+      "first_attack_row": 1251102,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:17:59.828344"
+    },
+    {
+      "first_attack_row": 1251108,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:18:01.872564"
+    },
+    {
+      "first_attack_row": 1251112,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:18:02.689772"
+    },
+    {
+      "first_attack_row": 1251121,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:18:06.949795"
+    },
+    {
+      "first_attack_row": 1251123,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:18:07.982149"
+    },
+    {
+      "first_attack_row": 1251156,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:18:28.718930"
+    },
+    {
+      "first_attack_row": 1251158,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:18:29.481040"
+    },
+    {
+      "first_attack_row": 1251163,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:18:31.571259"
+    },
+    {
+      "first_attack_row": 1251164,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:18:32.129891"
+    },
+    {
+      "first_attack_row": 1251168,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:18:33.412020"
+    },
+    {
+      "first_attack_row": 1251172,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:18:34.771621"
+    },
+    {
+      "first_attack_row": 1251181,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:18:37.740810"
+    },
+    {
+      "first_attack_row": 1251182,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:18:37.837767"
+    },
+    {
+      "first_attack_row": 1251184,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:18:37.975999"
+    },
+    {
+      "first_attack_row": 1251190,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:18:38.670282"
+    },
+    {
+      "first_attack_row": 1251202,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:18:43.136520"
+    },
+    {
+      "first_attack_row": 1251204,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:18:43.469545"
+    },
+    {
+      "first_attack_row": 1251250,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:18:56.617377"
+    },
+    {
+      "first_attack_row": 1251251,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:18:56.737627"
+    },
+    {
+      "first_attack_row": 1251262,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:19:01.973959"
+    },
+    {
+      "first_attack_row": 1251269,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:19:02.476910"
+    },
+    {
+      "first_attack_row": 1251290,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:19:12.459528"
+    },
+    {
+      "first_attack_row": 1251292,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:19:13.290402"
+    },
+    {
+      "first_attack_row": 1251304,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:19:16.917794"
+    },
+    {
+      "first_attack_row": 1251306,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:19:18.008267"
+    },
+    {
+      "first_attack_row": 1251308,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:19:18.699737"
+    },
+    {
+      "first_attack_row": 1251309,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:19:19.134783"
+    },
+    {
+      "first_attack_row": 1251311,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:19:19.345542"
+    },
+    {
+      "first_attack_row": 1251312,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:19:19.644616"
+    },
+    {
+      "first_attack_row": 1251396,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:19:23.552428"
+    },
+    {
+      "first_attack_row": 1251409,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:19:23.853521"
+    },
+    {
+      "first_attack_row": 1251424,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:19:24.698288"
+    },
+    {
+      "first_attack_row": 1251445,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:19:25.094713"
+    },
+    {
+      "first_attack_row": 1251456,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:19:29.311352"
+    },
+    {
+      "first_attack_row": 1251466,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:19:38.117250"
+    },
+    {
+      "first_attack_row": 1251480,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:19:43.413638"
+    },
+    {
+      "first_attack_row": 1251496,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:19:48.968788"
+    },
+    {
+      "first_attack_row": 1251499,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:19:54.637454"
+    },
+    {
+      "first_attack_row": 1251502,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:19:56.013672"
+    },
+    {
+      "first_attack_row": 1251738,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:20:23.382110"
+    },
+    {
+      "first_attack_row": 1251741,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:20:25.145894"
+    },
+    {
+      "first_attack_row": 1251742,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:20:25.477157"
+    },
+    {
+      "first_attack_row": 1251743,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:20:25.565902"
+    },
+    {
+      "first_attack_row": 1251745,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:20:26.713203"
+    },
+    {
+      "first_attack_row": 1251751,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:20:27.927414"
+    },
+    {
+      "first_attack_row": 1251755,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:20:28.740172"
+    },
+    {
+      "first_attack_row": 1251760,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:20:29.442320"
+    },
+    {
+      "first_attack_row": 1251762,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:20:30.238852"
+    },
+    {
+      "first_attack_row": 1251764,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:20:30.298809"
+    },
+    {
+      "first_attack_row": 1251766,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:20:30.732892"
+    },
+    {
+      "first_attack_row": 1251771,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:20:32.661245"
+    },
+    {
+      "first_attack_row": 1251773,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:20:33.661973"
+    },
+    {
+      "first_attack_row": 1251775,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:20:34.457822"
+    },
+    {
+      "first_attack_row": 1251780,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:20:37.815028"
+    },
+    {
+      "first_attack_row": 1251786,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:20:39.741770"
+    },
+    {
+      "first_attack_row": 1251838,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:20:52.808594"
+    },
+    {
+      "first_attack_row": 1251841,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:20:59.916544"
+    },
+    {
+      "first_attack_row": 1251867,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:21:32.068833"
+    },
+    {
+      "first_attack_row": 1251878,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:21:39.362191"
+    },
+    {
+      "first_attack_row": 1251884,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:21:50.822612"
+    },
+    {
+      "first_attack_row": 1251896,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:21:59.781048"
+    },
+    {
+      "first_attack_row": 1251899,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:22:06.710794"
+    },
+    {
+      "first_attack_row": 1251949,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:22:15.848428"
+    },
+    {
+      "first_attack_row": 1252003,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:22:20.522249"
+    },
+    {
+      "first_attack_row": 1252019,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:22:28.623123"
+    },
+    {
+      "first_attack_row": 1252020,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:22:29.609475"
+    },
+    {
+      "first_attack_row": 1252025,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:22:31.814723"
+    },
+    {
+      "first_attack_row": 1252030,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:22:33.607388"
+    },
+    {
+      "first_attack_row": 1252036,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:22:42.432866"
+    },
+    {
+      "first_attack_row": 1252038,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:22:49.854951"
+    },
+    {
+      "first_attack_row": 1252103,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:23:12.568317"
+    },
+    {
+      "first_attack_row": 1252207,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:23:21.899312"
+    },
+    {
+      "first_attack_row": 1252211,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:23:24.725036"
+    },
+    {
+      "first_attack_row": 1252219,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:23:26.002995"
+    },
+    {
+      "first_attack_row": 1252224,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:23:28.687679"
+    },
+    {
+      "first_attack_row": 1252230,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:23:29.357198"
+    },
+    {
+      "first_attack_row": 1252238,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:23:34.231086"
+    },
+    {
+      "first_attack_row": 1252243,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:23:34.961250"
+    },
+    {
+      "first_attack_row": 1252244,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:23:35.105010"
+    },
+    {
+      "first_attack_row": 1252246,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:23:35.413370"
+    },
+    {
+      "first_attack_row": 1252247,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:23:36.562060"
+    },
+    {
+      "first_attack_row": 1252260,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:23:39.414515"
+    },
+    {
+      "first_attack_row": 1252262,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:23:39.514655"
+    },
+    {
+      "first_attack_row": 1252266,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:23:39.734033"
+    },
+    {
+      "first_attack_row": 1252268,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:23:39.915571"
+    },
+    {
+      "first_attack_row": 1252269,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:23:39.989425"
+    },
+    {
+      "first_attack_row": 1252273,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:23:41.054724"
+    },
+    {
+      "first_attack_row": 1252284,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:23:45.860093"
+    },
+    {
+      "first_attack_row": 1252286,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:23:45.993783"
+    },
+    {
+      "first_attack_row": 1252288,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:23:46.332689"
+    },
+    {
+      "first_attack_row": 1252401,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:24:01.032979"
+    },
+    {
+      "first_attack_row": 1252426,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:24:28.106764"
+    },
+    {
+      "first_attack_row": 1252429,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:24:28.805129"
+    },
+    {
+      "first_attack_row": 1252477,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:24:33.665309"
+    },
+    {
+      "first_attack_row": 1252482,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:24:34.732833"
+    },
+    {
+      "first_attack_row": 1252494,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:24:39.622928"
+    },
+    {
+      "first_attack_row": 1252502,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:24:47.672580"
+    },
+    {
+      "first_attack_row": 1252507,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:24:48.378237"
+    },
+    {
+      "first_attack_row": 1252509,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:24:48.471987"
+    },
+    {
+      "first_attack_row": 1252565,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:25:21.156858"
+    },
+    {
+      "first_attack_row": 1252569,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:25:27.500398"
+    },
+    {
+      "first_attack_row": 1252574,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:25:38.083464"
+    },
+    {
+      "first_attack_row": 1252578,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:25:44.843168"
+    },
+    {
+      "first_attack_row": 1252583,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:25:52.381208"
+    },
+    {
+      "first_attack_row": 1252593,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:25:57.134379"
+    },
+    {
+      "first_attack_row": 1252594,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:25:57.725213"
+    },
+    {
+      "first_attack_row": 1252596,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:25:58.877441"
+    },
+    {
+      "first_attack_row": 1252638,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:26:07.407440"
+    },
+    {
+      "first_attack_row": 1252640,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:26:11.343432"
+    },
+    {
+      "first_attack_row": 1252865,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:26:32.744459"
+    },
+    {
+      "first_attack_row": 1252866,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:26:33.497148"
+    },
+    {
+      "first_attack_row": 1252880,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:26:37.755722"
+    },
+    {
+      "first_attack_row": 1252882,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:26:38.025287"
+    },
+    {
+      "first_attack_row": 1252900,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:26:41.425316"
+    },
+    {
+      "first_attack_row": 1252901,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:26:41.671262"
+    },
+    {
+      "first_attack_row": 1252937,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:26:45.616436"
+    },
+    {
+      "first_attack_row": 1253000,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:26:47.672682"
+    },
+    {
+      "first_attack_row": 1253040,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:26:49.112099"
+    },
+    {
+      "first_attack_row": 1253048,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:26:51.918211"
+    },
+    {
+      "first_attack_row": 1253052,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:26:52.247471"
+    },
+    {
+      "first_attack_row": 1253057,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:26:53.756838"
+    },
+    {
+      "first_attack_row": 1253063,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:26:55.381767"
+    },
+    {
+      "first_attack_row": 1253069,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:27:03.506937"
+    },
+    {
+      "first_attack_row": 1253100,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:27:32.565681"
+    },
+    {
+      "first_attack_row": 1253103,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:27:37.501401"
+    },
+    {
+      "first_attack_row": 1253104,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:27:37.839135"
+    },
+    {
+      "first_attack_row": 1253107,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:27:40.101293"
+    },
+    {
+      "first_attack_row": 1253140,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:28:16.573321"
+    },
+    {
+      "first_attack_row": 1253141,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:28:19.682183"
+    },
+    {
+      "first_attack_row": 1253143,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:28:21.483657"
+    },
+    {
+      "first_attack_row": 1253188,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:28:24.744576"
+    },
+    {
+      "first_attack_row": 1253210,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:28:32.493810"
+    },
+    {
+      "first_attack_row": 1253213,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:28:33.336585"
+    },
+    {
+      "first_attack_row": 1253215,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:28:35.447233"
+    },
+    {
+      "first_attack_row": 1253217,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:28:36.275119"
+    },
+    {
+      "first_attack_row": 1253219,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:28:39.679891"
+    },
+    {
+      "first_attack_row": 1253221,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:28:40.843409"
+    },
+    {
+      "first_attack_row": 1253222,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:28:40.906046"
+    },
+    {
+      "first_attack_row": 1253224,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:28:41.596689"
+    },
+    {
+      "first_attack_row": 1253228,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:28:46.924244"
+    },
+    {
+      "first_attack_row": 1253230,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:28:47.559226"
+    },
+    {
+      "first_attack_row": 1253234,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:28:52.314844"
+    },
+    {
+      "first_attack_row": 1253238,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:28:56.640477"
+    },
+    {
+      "first_attack_row": 1253274,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:29:02.360459"
+    },
+    {
+      "first_attack_row": 1253415,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:29:24.058045"
+    },
+    {
+      "first_attack_row": 1299055,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:29:48.213274"
+    },
+    {
+      "first_attack_row": 1299056,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:29:48.213536"
+    },
+    {
+      "first_attack_row": 1299136,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:29:48.223829"
+    },
+    {
+      "first_attack_row": 1299137,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:29:48.224139"
+    },
+    {
+      "first_attack_row": 1340474,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:29:53.221798"
+    },
+    {
+      "first_attack_row": 1340476,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:29:53.222693"
+    },
+    {
+      "first_attack_row": 1357241,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:29:55.220508"
+    },
+    {
+      "first_attack_row": 1357242,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:29:55.221284"
+    },
+    {
+      "first_attack_row": 1369369,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:29:56.878971"
+    },
+    {
+      "first_attack_row": 1369370,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:29:56.879097"
+    },
+    {
+      "first_attack_row": 1391111,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:30:00.237782"
+    },
+    {
+      "first_attack_row": 1391112,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:30:00.237856"
+    },
+    {
+      "first_attack_row": 1391177,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:30:00.247433"
+    },
+    {
+      "first_attack_row": 1391178,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:30:00.247687"
+    },
+    {
+      "first_attack_row": 1392596,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:30:00.471646"
+    },
+    {
+      "first_attack_row": 1392598,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:30:00.472177"
+    },
+    {
+      "first_attack_row": 1402577,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:30:02.111061"
+    },
+    {
+      "first_attack_row": 1402579,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:30:02.111368"
+    },
+    {
+      "first_attack_row": 1418799,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:30:04.775949"
+    },
+    {
+      "first_attack_row": 1418801,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:30:04.776298"
+    },
+    {
+      "first_attack_row": 1421720,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:30:05.244272"
+    },
+    {
+      "first_attack_row": 1421721,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:30:05.244805"
+    },
+    {
+      "first_attack_row": 1433747,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:30:07.174988"
+    },
+    {
+      "first_attack_row": 1433748,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:30:07.175043"
+    },
+    {
+      "first_attack_row": 1433752,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:30:07.175195"
+    },
+    {
+      "first_attack_row": 1433753,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:30:07.175197"
+    },
+    {
+      "first_attack_row": 1452699,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:30:10.347494"
+    },
+    {
+      "first_attack_row": 1452700,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:30:10.347494"
+    },
+    {
+      "first_attack_row": 1452703,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:30:10.347678"
+    },
+    {
+      "first_attack_row": 1452704,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:30:10.347896"
+    },
+    {
+      "first_attack_row": 1457482,
+      "label": "WebDDoS",
+      "timestamp_raw": "2018-12-01 13:30:11.174383"
+    },
+    {
+      "first_attack_row": 1457484,
+      "label": "UDP-lag",
+      "timestamp_raw": "2018-12-01 13:30:11.174689"
+    },
+    {
+      "first_attack_row": 1500001,
+      "label": "DrDoS_UDP",
+      "timestamp_raw": "2018-12-01 12:36:57.628026"
+    },
+    {
+      "first_attack_row": 1800001,
+      "label": "Syn",
+      "timestamp_raw": "2018-12-01 13:30:30.741451"
+    },
+    {
+      "first_attack_row": 2100001,
+      "label": "DrDoS_MSSQL",
+      "timestamp_raw": "2018-12-01 11:32:32.915441"
+    },
+    {
+      "first_attack_row": 2400001,
+      "label": "DrDoS_SNMP",
+      "timestamp_raw": "2018-12-01 12:00:13.902782"
+    },
+    {
+      "first_attack_row": 2700001,
+      "label": "DrDoS_DNS",
+      "timestamp_raw": "2018-12-01 10:51:39.813448"
+    },
+    {
+      "first_attack_row": 3000001,
+      "label": "DrDoS_LDAP",
+      "timestamp_raw": "2018-12-01 11:22:40.254769"
+    },
+    {
+      "first_attack_row": 3300001,
+      "label": "NetBIOS",
+      "timestamp_raw": "2018-11-03 10:01:48.920574"
+    },
+    {
+      "first_attack_row": 3600001,
+      "label": "UDP",
+      "timestamp_raw": "2018-11-03 11:01:43.652742"
+    },
+    {
+      "first_attack_row": 3713980,
+      "label": "UDPLag",
+      "timestamp_raw": "2018-11-03 11:13:03.684601"
+    },
+    {
+      "first_attack_row": 3718145,
+      "label": "Syn",
+      "timestamp_raw": "2018-11-03 11:28:00.424130"
+    },
+    {
+      "first_attack_row": 4200001,
+      "label": "LDAP",
+      "timestamp_raw": "2018-11-03 10:29:52.072724"
+    },
+    {
+      "first_attack_row": 4210275,
+      "label": "MSSQL",
+      "timestamp_raw": "2018-11-03 10:32:02.303912"
+    },
+    {
+      "first_attack_row": 4500010,
+      "label": "Portmap",
+      "timestamp_raw": "2018-11-03 09:18:19.155867"
+    },
+    {
+      "first_attack_row": 4691695,
+      "label": "MSSQL",
+      "timestamp_raw": "2018-11-03 10:42:57.176671"
+    },
+    {
+      "first_attack_row": 4717437,
+      "label": "UDP",
+      "timestamp_raw": "2018-11-03 10:52:00.076641"
+    },
+    {
+      "first_attack_row": 4991695,
+      "label": "NetBIOS",
+      "timestamp_raw": "2018-11-03 10:09:00.565557"
+    },
+    {
+      "first_attack_row": 5196700,
+      "label": "LDAP",
+      "timestamp_raw": "2018-11-03 10:19:10.280344"
+    }
+  ],
+  "fixed_300000_row_blocks": [
+    {
+      "first_row": 1,
+      "last_row": 300000,
+      "label_counts": {
+        "DrDoS_NetBIOS": 299401,
+        "BENIGN": 599
+      },
+      "date_counts": {
+        "2018-12-01": 300000
+      }
+    },
+    {
+      "first_row": 300001,
+      "last_row": 600000,
+      "label_counts": {
+        "DrDoS_SSDP": 299878,
+        "BENIGN": 122
+      },
+      "date_counts": {
+        "2018-12-01": 300000
+      }
+    },
+    {
+      "first_row": 600001,
+      "last_row": 900000,
+      "label_counts": {
+        "DrDoS_NTP": 287212,
+        "BENIGN": 12788
+      },
+      "date_counts": {
+        "2018-12-01": 300000
+      }
+    },
+    {
+      "first_row": 900001,
+      "last_row": 1200000,
+      "label_counts": {
+        "TFTP": 299129,
+        "BENIGN": 871
+      },
+      "date_counts": {
+        "2018-12-01": 300000
+      }
+    },
+    {
+      "first_row": 1200001,
+      "last_row": 1500000,
+      "label_counts": {
+        "UDP-lag": 295865,
+        "BENIGN": 3703,
+        "WebDDoS": 432
+      },
+      "date_counts": {
+        "2018-12-01": 300000
+      }
+    },
+    {
+      "first_row": 1500001,
+      "last_row": 1800000,
+      "label_counts": {
+        "DrDoS_UDP": 299022,
+        "BENIGN": 978
+      },
+      "date_counts": {
+        "2018-12-01": 300000
+      }
+    },
+    {
+      "first_row": 1800001,
+      "last_row": 2100000,
+      "label_counts": {
+        "Syn": 299953,
+        "BENIGN": 47
+      },
+      "date_counts": {
+        "2018-12-01": 300000
+      }
+    },
+    {
+      "first_row": 2100001,
+      "last_row": 2400000,
+      "label_counts": {
+        "DrDoS_MSSQL": 299342,
+        "BENIGN": 658
+      },
+      "date_counts": {
+        "2018-12-01": 300000
+      }
+    },
+    {
+      "first_row": 2400001,
+      "last_row": 2700000,
+      "label_counts": {
+        "DrDoS_SNMP": 299506,
+        "BENIGN": 494
+      },
+      "date_counts": {
+        "2018-12-01": 300000
+      }
+    },
+    {
+      "first_row": 2700001,
+      "last_row": 3000000,
+      "label_counts": {
+        "DrDoS_DNS": 298203,
+        "BENIGN": 1797
+      },
+      "date_counts": {
+        "2018-12-01": 300000
+      }
+    },
+    {
+      "first_row": 3000001,
+      "last_row": 3300000,
+      "label_counts": {
+        "DrDoS_LDAP": 299947,
+        "BENIGN": 53
+      },
+      "date_counts": {
+        "2018-12-01": 300000
+      }
+    },
+    {
+      "first_row": 3300001,
+      "last_row": 3600000,
+      "label_counts": {
+        "NetBIOS": 299964,
+        "BENIGN": 36
+      },
+      "date_counts": {
+        "2018-11-03": 300000
+      }
+    },
+    {
+      "first_row": 3600001,
+      "last_row": 3900000,
+      "label_counts": {
+        "UDP": 112475,
+        "BENIGN": 3893,
+        "UDPLag": 1873,
+        "Syn": 181759
+      },
+      "date_counts": {
+        "2018-11-03": 300000
+      }
+    },
+    {
+      "first_row": 3900001,
+      "last_row": 4200000,
+      "label_counts": {
+        "Syn": 299964,
+        "BENIGN": 36
+      },
+      "date_counts": {
+        "2018-11-03": 300000
+      }
+    },
+    {
+      "first_row": 4200001,
+      "last_row": 4500000,
+      "label_counts": {
+        "LDAP": 9931,
+        "BENIGN": 624,
+        "MSSQL": 289445
+      },
+      "date_counts": {
+        "2018-11-03": 300000
+      }
+    },
+    {
+      "first_row": 4500001,
+      "last_row": 4800000,
+      "label_counts": {
+        "BENIGN": 6413,
+        "Portmap": 186960,
+        "MSSQL": 24392,
+        "UDP": 82235
+      },
+      "date_counts": {
+        "2018-11-03": 300000
+      }
+    },
+    {
+      "first_row": 4800001,
+      "last_row": 5100000,
+      "label_counts": {
+        "UDP": 191636,
+        "BENIGN": 150,
+        "NetBIOS": 108214
+      },
+      "date_counts": {
+        "2018-11-03": 300000
+      }
+    },
+    {
+      "first_row": 5100001,
+      "last_row": 5291694,
+      "label_counts": {
+        "NetBIOS": 94705,
+        "BENIGN": 2767,
+        "LDAP": 94222
+      },
+      "date_counts": {
+        "2018-11-03": 191694
+      }
+    }
+  ],
+  "saved_baseline_counts_exact_match": true,
+  "limitations": [
+    "Source index is not unique across original files; it does not identify captures.",
+    "Fixed-size blocks and label/time changes are observations, not recovered original file boundaries.",
+    "No full-row deduplication audit or original-to-mirror coverage comparison was performed."
+  ]
+}

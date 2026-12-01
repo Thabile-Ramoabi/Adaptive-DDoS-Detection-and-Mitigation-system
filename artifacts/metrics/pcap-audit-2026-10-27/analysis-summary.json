@@ -1,0 +1,177 @@
+{
+  "members_complete": 250,
+  "packet_records_complete": 87534461,
+  "captured_record_bytes_complete": 48599528755,
+  "original_record_bytes_complete": 48599528755,
+  "start_epoch_utc": "2018-12-01T13:17:10.711517000Z",
+  "end_epoch_utc": "2018-12-01T15:08:58.669878000Z",
+  "captured_length_min": 60,
+  "captured_length_max": 38014,
+  "truncated_records_complete": 0,
+  "timestamp_regressions_complete_within_members": 0,
+  "linktypes": [
+    1
+  ],
+  "snaplens": [
+    262144
+  ],
+  "largest_observed_intra_member_gap_seconds": 2.006156,
+  "largest_boundary_gap": {
+    "previous": "SAT-01-12-2018_0245",
+    "next": "SAT-01-12-2018_0246",
+    "observed_gap_seconds": 0.000361
+  },
+  "overlapping_or_reverse_boundaries": [],
+  "sample_status_and_protocol_counts": {
+    "ethertype_0x0032": 7,
+    "ip": 87650,
+    "protocol_6": 268,
+    "protocol_17": 87371,
+    "protocol_1": 9,
+    "ethertype_0x0022": 1,
+    "protocol_89": 2
+  },
+  "sampled_records": 87658,
+  "proposed_intervals": [
+    {
+      "purpose": "early_context_not_verified_benign",
+      "start_utc": "2018-12-01T13:20:00Z",
+      "end_utc_exclusive": "2018-12-01T13:22:00Z",
+      "members": [
+        "SAT-01-12-2018_0"
+      ],
+      "whole_member_extraction_bytes": 200000255,
+      "record_count_complete_in_interval": 8120,
+      "record_bearing_seconds": 112,
+      "minimum_records_in_record_bearing_second": 1,
+      "maximum_records_in_second": 1460,
+      "labels": "unresolved; context/activity review only, not packet or benign ground truth"
+    },
+    {
+      "purpose": "first_burst_lead_in_and_onset",
+      "start_utc": "2018-12-01T14:35:30Z",
+      "end_utc_exclusive": "2018-12-01T14:36:30Z",
+      "members": [
+        "SAT-01-12-2018_0",
+        "SAT-01-12-2018_01",
+        "SAT-01-12-2018_02",
+        "SAT-01-12-2018_03",
+        "SAT-01-12-2018_04",
+        "SAT-01-12-2018_05",
+        "SAT-01-12-2018_06",
+        "SAT-01-12-2018_07",
+        "SAT-01-12-2018_08",
+        "SAT-01-12-2018_09",
+        "SAT-01-12-2018_010",
+        "SAT-01-12-2018_011",
+        "SAT-01-12-2018_012",
+        "SAT-01-12-2018_013"
+      ],
+      "whole_member_extraction_bytes": 2800003242,
+      "record_count_complete_in_interval": 5056039,
+      "record_bearing_seconds": 59,
+      "minimum_records_in_record_bearing_second": 2,
+      "maximum_records_in_second": 241841,
+      "labels": "unresolved; context/activity review only, not packet or benign ground truth"
+    },
+    {
+      "purpose": "first_burst_activity_tail_and_candidate_recovery",
+      "start_utc": "2018-12-01T14:43:30Z",
+      "end_utc_exclusive": "2018-12-01T14:47:00Z",
+      "members": [
+        "SAT-01-12-2018_0169",
+        "SAT-01-12-2018_0170",
+        "SAT-01-12-2018_0171",
+        "SAT-01-12-2018_0172",
+        "SAT-01-12-2018_0173",
+        "SAT-01-12-2018_0174",
+        "SAT-01-12-2018_0175",
+        "SAT-01-12-2018_0176",
+        "SAT-01-12-2018_0177",
+        "SAT-01-12-2018_0178",
+        "SAT-01-12-2018_0179",
+        "SAT-01-12-2018_0180",
+        "SAT-01-12-2018_0181",
+        "SAT-01-12-2018_0182",
+        "SAT-01-12-2018_0183",
+        "SAT-01-12-2018_0184",
+        "SAT-01-12-2018_0185",
+        "SAT-01-12-2018_0186",
+        "SAT-01-12-2018_0187",
+        "SAT-01-12-2018_0188",
+        "SAT-01-12-2018_0189"
+      ],
+      "whole_member_extraction_bytes": 4200005357,
+      "record_count_complete_in_interval": 7898853,
+      "record_bearing_seconds": 210,
+      "minimum_records_in_record_bearing_second": 5,
+      "maximum_records_in_second": 241970,
+      "labels": "unresolved; context/activity review only, not packet or benign ground truth"
+    },
+    {
+      "purpose": "second_burst_lead_in_and_onset",
+      "start_utc": "2018-12-01T15:05:30Z",
+      "end_utc_exclusive": "2018-12-01T15:06:30Z",
+      "members": [
+        "SAT-01-12-2018_0196",
+        "SAT-01-12-2018_0197",
+        "SAT-01-12-2018_0198",
+        "SAT-01-12-2018_0199",
+        "SAT-01-12-2018_0200",
+        "SAT-01-12-2018_0201",
+        "SAT-01-12-2018_0202",
+        "SAT-01-12-2018_0203",
+        "SAT-01-12-2018_0204"
+      ],
+      "whole_member_extraction_bytes": 1800006062,
+      "record_count_complete_in_interval": 1227280,
+      "record_bearing_seconds": 59,
+      "minimum_records_in_record_bearing_second": 1,
+      "maximum_records_in_second": 50003,
+      "labels": "unresolved; context/activity review only, not packet or benign ground truth"
+    }
+  ],
+  "top_record_volume_seconds_complete": [
+    {
+      "epoch_second": 1543675435,
+      "records": 241970
+    },
+    {
+      "epoch_second": 1543674972,
+      "records": 241841
+    },
+    {
+      "epoch_second": 1543674989,
+      "records": 238328
+    },
+    {
+      "epoch_second": 1543674988,
+      "records": 237970
+    },
+    {
+      "epoch_second": 1543675438,
+      "records": 237820
+    },
+    {
+      "epoch_second": 1543674992,
+      "records": 236172
+    },
+    {
+      "epoch_second": 1543674973,
+      "records": 235886
+    },
+    {
+      "epoch_second": 1543675442,
+      "records": 235246
+    },
+    {
+      "epoch_second": 1543675439,
+      "records": 234269
+    },
+    {
+      "epoch_second": 1543675440,
+      "records": 234259
+    }
+  ],
+  "zero_observation_note": "Unrepresented seconds/bins are not proved healthy capture or genuine silence; no zero fill or labels constructed."
+}

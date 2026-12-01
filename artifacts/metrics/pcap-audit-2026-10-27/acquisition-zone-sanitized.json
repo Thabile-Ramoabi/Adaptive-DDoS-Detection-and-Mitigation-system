@@ -1,0 +1,14 @@
+﻿[
+    {
+        "Field":  "ZoneId",
+        "Value":  "3"
+    },
+    {
+        "Field":  "ReferrerUrl",
+        "UrlWithoutQuery":  "https://cicresearch.ca//CICDataset/CICDDoS2019/browse.php"
+    },
+    {
+        "Field":  "HostUrl",
+        "UrlWithoutQuery":  "https://cicresearch.ca//CICDataset/CICDDoS2019/download.php"
+    }
+]

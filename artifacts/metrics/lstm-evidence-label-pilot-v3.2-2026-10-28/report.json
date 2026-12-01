@@ -1,0 +1,133 @@
+{
+  "association_census_unchanged": true,
+  "bins_by_label": {
+    "ATTACK": 0,
+    "BENIGN": 10,
+    "UNKNOWN": 5990
+  },
+  "candidate_attack_associated_records_unverified": 5052644,
+  "candidate_attack_bins_downgraded_to_unknown": 476,
+  "eligible_known_target_sequences": 10,
+  "feature_order_unchanged": true,
+  "groups": [
+    {
+      "directions": [
+        "inbound",
+        "outbound"
+      ],
+      "group_id": "protected-50-1-tcp-any",
+      "protected_destination": "192.168.50.1",
+      "protocol": 6,
+      "service_ports": "ANY"
+    },
+    {
+      "directions": [
+        "inbound",
+        "outbound"
+      ],
+      "group_id": "protected-50-1-udp-any",
+      "protected_destination": "192.168.50.1",
+      "protocol": 17,
+      "service_ports": "ANY"
+    }
+  ],
+  "label_manifest": "label-manifest.json",
+  "overlapping_sequences_are_correlated": true,
+  "scopes": [
+    {
+      "bin_count_per_group": 1800,
+      "bin_width_ms": 50,
+      "end_exclusive_iso": "2018-12-01T13:18:41Z",
+      "interval_id": "early-source-benign-candidate",
+      "start_iso": "2018-12-01T13:17:11Z"
+    },
+    {
+      "bin_count_per_group": 1200,
+      "bin_width_ms": 50,
+      "end_exclusive_iso": "2018-12-01T14:36:30Z",
+      "interval_id": "inspected-prototype-minute",
+      "start_iso": "2018-12-01T14:35:30Z"
+    }
+  ],
+  "sequences_total": 5844,
+  "source_inputs_unchanged": true,
+  "source_v3_1_report": "artifacts\\metrics\\lstm-evidence-label-pilot-v3.1-2026-10-27\\report.json",
+  "split_assignments": null,
+  "strata": [
+    {
+      "bins": {
+        "ATTACK": 0,
+        "BENIGN": 0,
+        "UNKNOWN": 1800
+      },
+      "bins_by_evidence_level": {
+        "UNKNOWN|INSUFFICIENT_OR_CONFLICTING_REFERENCE_EVIDENCE": 1800
+      },
+      "eligible_sequence_count": 0,
+      "eligible_sequences_by_label_and_evidence_level": {},
+      "group_id": "protected-50-1-tcp-any",
+      "interval_id": "early-source-benign-candidate",
+      "protocol": 6,
+      "sequence_count": 1761
+    },
+    {
+      "bins": {
+        "ATTACK": 0,
+        "BENIGN": 5,
+        "UNKNOWN": 1795
+      },
+      "bins_by_evidence_level": {
+        "BENIGN|REFERENCE_BENIGN_GROUP_ACCOUNTED": 5,
+        "UNKNOWN|ATTACK_ANNOTATION_PACKET_SEMANTICS_UNRESOLVED": 1,
+        "UNKNOWN|INSUFFICIENT_OR_CONFLICTING_REFERENCE_EVIDENCE": 1794
+      },
+      "eligible_sequence_count": 5,
+      "eligible_sequences_by_label_and_evidence_level": {
+        "BENIGN|REFERENCE_BENIGN_GROUP_ACCOUNTED": 5
+      },
+      "group_id": "protected-50-1-udp-any",
+      "interval_id": "early-source-benign-candidate",
+      "protocol": 17,
+      "sequence_count": 1761
+    },
+    {
+      "bins": {
+        "ATTACK": 0,
+        "BENIGN": 5,
+        "UNKNOWN": 1195
+      },
+      "bins_by_evidence_level": {
+        "BENIGN|REFERENCE_BENIGN_GROUP_ACCOUNTED": 5,
+        "UNKNOWN|INSUFFICIENT_OR_CONFLICTING_REFERENCE_EVIDENCE": 1195
+      },
+      "eligible_sequence_count": 5,
+      "eligible_sequences_by_label_and_evidence_level": {
+        "BENIGN|REFERENCE_BENIGN_GROUP_ACCOUNTED": 5
+      },
+      "group_id": "protected-50-1-tcp-any",
+      "interval_id": "inspected-prototype-minute",
+      "protocol": 6,
+      "sequence_count": 1161
+    },
+    {
+      "bins": {
+        "ATTACK": 0,
+        "BENIGN": 0,
+        "UNKNOWN": 1200
+      },
+      "bins_by_evidence_level": {
+        "UNKNOWN|ATTACK_ANNOTATION_PACKET_SEMANTICS_UNRESOLVED": 475,
+        "UNKNOWN|INSUFFICIENT_OR_CONFLICTING_REFERENCE_EVIDENCE": 725
+      },
+      "eligible_sequence_count": 0,
+      "eligible_sequences_by_label_and_evidence_level": {},
+      "group_id": "protected-50-1-udp-any",
+      "interval_id": "inspected-prototype-minute",
+      "protocol": 17,
+      "sequence_count": 1161
+    }
+  ],
+  "train_run": false,
+  "type": "label-semantics revision over preserved v3.1 complete census; not independent ground truth or a trained detector",
+  "version": "lstm-reference-label-pilot-v3.2"
+}

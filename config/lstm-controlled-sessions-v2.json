@@ -1,0 +1,494 @@
+{
+  "version": "lstm-controlled-sessions-v2",
+  "status": "bounded collection plan; session completion is established only by captured-packet review",
+  "topology_evidence": {
+    "authoritative_topology": "docs/architecture.md and contracts/v1",
+    "runtime_backend": "mininet",
+    "nodes": [
+      "border-a",
+      "border-b",
+      "internal-c",
+      "internal-d",
+      "internal-e",
+      "isp-upstream",
+      "legitimate-client",
+      "protected-server",
+      "traffic-testing-client"
+    ],
+    "protected_address": "192.168.50.1",
+    "protected_side_capture": "internal-e-eth2",
+    "note": "The process-owned Mininet node PIDs and active route/interface evidence are supplied by the separately verified runtime map for each run."
+  },
+  "observation": {
+    "capture_namespace": "internal-e",
+    "capture_interface": "internal-e-eth2",
+    "capture_interface_required": true,
+    "capture_filter": "host 192.168.50.1 and (tcp or udp)",
+    "protected_ip": "192.168.50.1",
+    "protected_group_file": "config/lstm-prototype-groups.json",
+    "group_ids": [
+      "protected-50-1-tcp-any",
+      "protected-50-1-udp-any"
+    ],
+    "bin_width_ms": 50,
+    "sequence_length_bins": 40,
+    "sequence_target": "attack activity directed at the protected group during the current bin",
+    "timestamp_policy": "Store capture UTC and encoded packet timestamps unchanged; no CIC clock mapping is applied to lab data.",
+    "capture_format": "classic PCAP Ethernet (dumpcap -P); snap length 256 bytes; original record length remains distinct from captured length.",
+    "max_capture_bytes": 536870912,
+    "session_duration_s": 240,
+    "minimum_free_bytes_before_capture": 1342177280,
+    "feature_definition": "Use ml/data/build_lstm_bins.py and its exact 30-feature order; no live parity claim."
+  },
+  "namespace_roles": {
+    "capture": "internal-e",
+    "benign_client": "legitimate-client",
+    "attack_client": "traffic-testing-client",
+    "protected_server": "protected-server"
+  },
+  "server_prerequisites": {
+    "iperf3_tcp_udp_port": 5201,
+    "ntp_udp_port": 123,
+    "requirements": [
+      "Protected server owns 192.168.50.1.",
+      "iperf3 server control listener is listening on TCP/5201 for both TCP and UDP tests.",
+      "A controlled NTP server is listening on UDP/123.",
+      "Legitimate and test clients have routes through their in-lab border routers to 192.168.50.1.",
+      "internal-e-eth2 is the protected-side observation interface for every session."
+    ]
+  },
+  "compatibility_notes": {
+    "iperf3_same_service_gap": "Mininet iperf3 3.16 returned a server-busy error when the UDP test started at the exact scheduled end of the TCP test. The v2 schedules insert a two-second teardown gap before the same TCP/5201 server is reused. The collector also refuses to launch a second iperf3 generator while a prior iperf3 process is active.",
+    "direct_ntp_load": "The bounded high-rate UDP/123 scenario is direct 48-byte NTPv4 client requests; it is not a reflection or amplification test."
+  },
+  "capture_health_and_labels": {
+    "scheduled_actions_are_ground_truth_for_schedule_only": true,
+    "target_observed_packets_required_before_label_transfer": true,
+    "benign": "Reference BENIGN only on nonempty intervals supported by acknowledged benign-only activity and target-observed packet evidence; empty bins remain UNKNOWN.",
+    "attack": "Reference ATTACK only on intervals with an acknowledged attack action and matching attack-generator packets observed inbound at the configured capture point.",
+    "transition": "Keep bins intersecting action start/stop uncertainty UNKNOWN; use actual acknowledgements and observed records during offline reconciliation.",
+    "capture_health": "UNKNOWN unless a separate integrity/coverage review supports a narrower statement.",
+    "cic_labels": "Keep CIC v3.4 reference labels as a separate evidence source and do not combine CIC ATTACK with lab BENIGN as the only class/source pairing."
+  },
+  "session_partition_reservation": {
+    "reserved_before_collection": true,
+    "rule": "A complete session belongs to exactly one partition; no sequence or source session crosses partitions. CIC is development/reference material only.",
+    "train": [
+      "lab-train-01",
+      "lab-train-02"
+    ],
+    "validation": [
+      "lab-validation-01",
+      "lab-validation-02"
+    ],
+    "test": [
+      "lab-test-01",
+      "lab-test-02"
+    ],
+    "smoke_only": [
+      "lab-smoke-benign-01"
+    ],
+    "note": "The smoke-only session is excluded from every modelling split. Each train, validation and test session includes both benign and attack scenarios. These are planned assignments, not claims that any session has been collected. More sessions may be required before training."
+  },
+  "smoke_action_schedule": [
+    {
+      "id": "smoke-lead-in",
+      "offset_s": 0,
+      "duration_s": 20,
+      "kind": "quiet",
+      "context": "UNKNOWN"
+    },
+    {
+      "id": "smoke-benign-tcp",
+      "offset_s": 20,
+      "duration_s": 30,
+      "kind": "iperf_tcp",
+      "role": "benign_client",
+      "service_port": 5201,
+      "rate_parameter": "benign_tcp_mbps",
+      "context": "BENIGN_SCENARIO"
+    },
+    {
+      "id": "smoke-benign-ntp-udp",
+      "offset_s": 50,
+      "duration_s": 30,
+      "kind": "ntp_request",
+      "role": "benign_client",
+      "service_port": 123,
+      "rate_pps": 1,
+      "context": "BENIGN_SCENARIO"
+    },
+    {
+      "id": "smoke-transition",
+      "offset_s": 80,
+      "duration_s": 10,
+      "kind": "quiet",
+      "context": "UNKNOWN"
+    },
+    {
+      "id": "smoke-burst-1",
+      "offset_s": 90,
+      "duration_s": 6,
+      "kind": "iperf_tcp",
+      "role": "benign_client",
+      "service_port": 5201,
+      "rate_parameter": "burst_mbps",
+      "context": "BENIGN_SCENARIO"
+    },
+    {
+      "id": "smoke-burst-2",
+      "offset_s": 98,
+      "duration_s": 6,
+      "kind": "iperf_tcp",
+      "role": "benign_client",
+      "service_port": 5201,
+      "rate_parameter": "burst_mbps",
+      "context": "BENIGN_SCENARIO"
+    },
+    {
+      "id": "smoke-burst-3",
+      "offset_s": 106,
+      "duration_s": 6,
+      "kind": "iperf_tcp",
+      "role": "benign_client",
+      "service_port": 5201,
+      "rate_parameter": "burst_mbps",
+      "context": "BENIGN_SCENARIO"
+    },
+    {
+      "id": "smoke-burst-4",
+      "offset_s": 114,
+      "duration_s": 6,
+      "kind": "iperf_tcp",
+      "role": "benign_client",
+      "service_port": 5201,
+      "rate_parameter": "burst_mbps",
+      "context": "BENIGN_SCENARIO"
+    },
+    {
+      "id": "smoke-sustained-tcp",
+      "offset_s": 130,
+      "duration_s": 25,
+      "kind": "iperf_tcp",
+      "role": "benign_client",
+      "service_port": 5201,
+      "rate_parameter": "sustained_tcp_mbps",
+      "context": "BENIGN_SCENARIO"
+    },
+    {
+      "id": "smoke-sustained-udp",
+      "offset_s": 157,
+      "duration_s": 25,
+      "kind": "iperf_udp",
+      "role": "benign_client",
+      "service_port": 5201,
+      "rate_parameter": "sustained_udp_mbps",
+      "context": "BENIGN_SCENARIO"
+    },
+    {
+      "id": "smoke-recovery",
+      "offset_s": 182,
+      "duration_s": 13,
+      "kind": "quiet",
+      "context": "UNKNOWN"
+    },
+    {
+      "id": "smoke-post-recovery-tcp",
+      "offset_s": 195,
+      "duration_s": 15,
+      "kind": "iperf_tcp",
+      "role": "benign_client",
+      "service_port": 5201,
+      "rate_parameter": "mixed_tcp_mbps",
+      "context": "BENIGN_SCENARIO"
+    },
+    {
+      "id": "smoke-post-recovery-ntp",
+      "offset_s": 195,
+      "duration_s": 15,
+      "kind": "ntp_request",
+      "role": "benign_client",
+      "service_port": 123,
+      "rate_pps": 1,
+      "context": "BENIGN_SCENARIO"
+    },
+    {
+      "id": "smoke-final-context",
+      "offset_s": 210,
+      "duration_s": 30,
+      "kind": "quiet",
+      "context": "UNKNOWN"
+    }
+  ],
+  "action_schedule": [
+    {
+      "id": "lead-in",
+      "offset_s": 0,
+      "duration_s": 20,
+      "kind": "quiet",
+      "context": "UNKNOWN"
+    },
+    {
+      "id": "benign-tcp-ingress",
+      "offset_s": 20,
+      "duration_s": 30,
+      "kind": "iperf_tcp",
+      "role": "benign_client",
+      "service_port": 5201,
+      "rate_parameter": "benign_tcp_mbps",
+      "context": "BENIGN_SCENARIO"
+    },
+    {
+      "id": "benign-ntp-udp-ingress",
+      "offset_s": 50,
+      "duration_s": 30,
+      "kind": "ntp_request",
+      "role": "benign_client",
+      "service_port": 123,
+      "rate_pps": 1,
+      "context": "BENIGN_SCENARIO"
+    },
+    {
+      "id": "transition-quiet-1",
+      "offset_s": 80,
+      "duration_s": 10,
+      "kind": "quiet",
+      "context": "UNKNOWN"
+    },
+    {
+      "id": "legitimate-burst-1",
+      "offset_s": 90,
+      "duration_s": 6,
+      "kind": "iperf_tcp",
+      "role": "benign_client",
+      "service_port": 5201,
+      "rate_parameter": "burst_mbps",
+      "context": "BENIGN_SCENARIO"
+    },
+    {
+      "id": "legitimate-burst-2",
+      "offset_s": 98,
+      "duration_s": 6,
+      "kind": "iperf_tcp",
+      "role": "benign_client",
+      "service_port": 5201,
+      "rate_parameter": "burst_mbps",
+      "context": "BENIGN_SCENARIO"
+    },
+    {
+      "id": "legitimate-burst-3",
+      "offset_s": 106,
+      "duration_s": 6,
+      "kind": "iperf_tcp",
+      "role": "benign_client",
+      "service_port": 5201,
+      "rate_parameter": "burst_mbps",
+      "context": "BENIGN_SCENARIO"
+    },
+    {
+      "id": "legitimate-burst-4",
+      "offset_s": 114,
+      "duration_s": 6,
+      "kind": "iperf_tcp",
+      "role": "benign_client",
+      "service_port": 5201,
+      "rate_parameter": "burst_mbps",
+      "context": "BENIGN_SCENARIO"
+    },
+    {
+      "id": "benign-sustained-tcp",
+      "offset_s": 130,
+      "duration_s": 25,
+      "kind": "iperf_tcp",
+      "role": "benign_client",
+      "service_port": 5201,
+      "rate_parameter": "sustained_tcp_mbps",
+      "context": "BENIGN_SCENARIO"
+    },
+    {
+      "id": "benign-sustained-udp",
+      "offset_s": 157,
+      "duration_s": 25,
+      "kind": "iperf_udp",
+      "role": "benign_client",
+      "service_port": 5201,
+      "rate_parameter": "sustained_udp_mbps",
+      "context": "BENIGN_SCENARIO"
+    },
+    {
+      "id": "mixed-legitimate-tcp-during-syn",
+      "offset_s": 185,
+      "duration_s": 20,
+      "kind": "iperf_tcp",
+      "role": "benign_client",
+      "service_port": 5201,
+      "rate_parameter": "mixed_tcp_mbps",
+      "context": "BENIGN_BACKGROUND_DURING_ATTACK"
+    },
+    {
+      "id": "bounded-syn-attack",
+      "offset_s": 190,
+      "duration_s": 10,
+      "kind": "syn",
+      "role": "attack_client",
+      "service_port": 5201,
+      "rate_parameter": "syn_pps",
+      "packet_cap": 3000,
+      "context": "ATTACK_SCENARIO",
+      "scenario_description": "Direct bounded TCP SYN load to the private protected host; no spoofing."
+    },
+    {
+      "id": "mixed-benign-ntp-during-udp",
+      "offset_s": 205,
+      "duration_s": 10,
+      "kind": "ntp_request",
+      "role": "benign_client",
+      "service_port": 123,
+      "rate_pps": 1,
+      "context": "BENIGN_BACKGROUND_DURING_ATTACK"
+    },
+    {
+      "id": "bounded-udp-ntp-attack",
+      "offset_s": 205,
+      "duration_s": 10,
+      "kind": "ntp_request",
+      "role": "attack_client",
+      "service_port": 123,
+      "rate_parameter": "udp_ntp_pps",
+      "packet_cap": 6000,
+      "context": "ATTACK_SCENARIO",
+      "scenario_description": "Direct bounded high-rate NTPv4 client request load using the same 48-byte payload as benign NTP traffic; not a reflection/amplification test."
+    },
+    {
+      "id": "recovery-quiet",
+      "offset_s": 215,
+      "duration_s": 10,
+      "kind": "quiet",
+      "context": "UNKNOWN"
+    },
+    {
+      "id": "post-recovery-tcp",
+      "offset_s": 225,
+      "duration_s": 10,
+      "kind": "iperf_tcp",
+      "role": "benign_client",
+      "service_port": 5201,
+      "rate_parameter": "mixed_tcp_mbps",
+      "context": "BENIGN_SCENARIO"
+    },
+    {
+      "id": "post-recovery-ntp",
+      "offset_s": 225,
+      "duration_s": 10,
+      "kind": "ntp_request",
+      "role": "benign_client",
+      "service_port": 123,
+      "rate_pps": 1,
+      "context": "BENIGN_SCENARIO"
+    },
+    {
+      "id": "final-context",
+      "offset_s": 235,
+      "duration_s": 5,
+      "kind": "quiet",
+      "context": "UNKNOWN"
+    }
+  ],
+  "sessions": [
+    {
+      "session_id": "lab-smoke-benign-01",
+      "split": "smoke_only",
+      "profile": "benign_smoke",
+      "seed": 1009,
+      "benign_tcp_mbps": 4,
+      "burst_mbps": 20,
+      "sustained_tcp_mbps": 8,
+      "sustained_udp_mbps": 3,
+      "mixed_tcp_mbps": 2,
+      "syn_pps": 0,
+      "udp_ntp_pps": 0
+    },
+    {
+      "session_id": "lab-train-01",
+      "split": "train",
+      "seed": 1103,
+      "benign_tcp_mbps": 4,
+      "burst_mbps": 20,
+      "sustained_tcp_mbps": 8,
+      "sustained_udp_mbps": 3,
+      "mixed_tcp_mbps": 2,
+      "syn_pps": 100,
+      "udp_ntp_pps": 200
+    },
+    {
+      "session_id": "lab-train-02",
+      "split": "train",
+      "seed": 1171,
+      "benign_tcp_mbps": 6,
+      "burst_mbps": 35,
+      "sustained_tcp_mbps": 12,
+      "sustained_udp_mbps": 5,
+      "mixed_tcp_mbps": 3,
+      "syn_pps": 200,
+      "udp_ntp_pps": 400
+    },
+    {
+      "session_id": "lab-validation-01",
+      "split": "validation",
+      "seed": 2203,
+      "benign_tcp_mbps": 5,
+      "burst_mbps": 25,
+      "sustained_tcp_mbps": 10,
+      "sustained_udp_mbps": 4,
+      "mixed_tcp_mbps": 2,
+      "syn_pps": 125,
+      "udp_ntp_pps": 250
+    },
+    {
+      "session_id": "lab-validation-02",
+      "split": "validation",
+      "seed": 2297,
+      "benign_tcp_mbps": 8,
+      "burst_mbps": 45,
+      "sustained_tcp_mbps": 16,
+      "sustained_udp_mbps": 7,
+      "mixed_tcp_mbps": 4,
+      "syn_pps": 250,
+      "udp_ntp_pps": 500
+    },
+    {
+      "session_id": "lab-test-01",
+      "split": "test",
+      "seed": 3301,
+      "benign_tcp_mbps": 5,
+      "burst_mbps": 30,
+      "sustained_tcp_mbps": 11,
+      "sustained_udp_mbps": 4,
+      "mixed_tcp_mbps": 3,
+      "syn_pps": 150,
+      "udp_ntp_pps": 300
+    },
+    {
+      "session_id": "lab-test-02",
+      "split": "test",
+      "seed": 3373,
+      "benign_tcp_mbps": 9,
+      "burst_mbps": 55,
+      "sustained_tcp_mbps": 20,
+      "sustained_udp_mbps": 9,
+      "mixed_tcp_mbps": 5,
+      "syn_pps": 300,
+      "udp_ntp_pps": 600
+    }
+  ],
+  "bounds": {
+    "max_duration_s": 240,
+    "max_syn_pps": 300,
+    "max_udp_ntp_pps": 600,
+    "max_attack_seconds_per_action": 10,
+    "max_packet_count_per_attack_action": 6000,
+    "max_capture_bytes": 536870912,
+    "max_output_directory_bytes": 1342177280,
+    "require_explicit_isolated_lab_acknowledgement": true
+  }
+}

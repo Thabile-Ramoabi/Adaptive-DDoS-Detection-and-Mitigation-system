@@ -1,0 +1,10 @@
+{
+  "url": "https://www.unb.ca/cic/datasets/ddos-2019.html",
+  "accessed": "2026-10-27",
+  "kind": "Review notes about primary page; hash identifies these notes, not original HTML",
+  "facts": [
+    "Describes labelled flow exports based on timestamp, endpoints, ports and protocol.",
+    "Describes background user traffic and event logs per machine; those logs are not in local packet archive.",
+    "Lists attack schedule and .1/.4 server roles, but does not provide exact local PCAP clock mapping or packet-level labels."
+  ]
+}

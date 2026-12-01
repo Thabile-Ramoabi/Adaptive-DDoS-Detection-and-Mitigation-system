@@ -1,0 +1,183 @@
+{
+  "format": "classic-pcap",
+  "version": [
+    2,
+    4
+  ],
+  "byte_order": "<",
+  "timestamp_ticks_per_second": 1000000,
+  "header_timezone_correction": 0,
+  "sigfigs": 0,
+  "snaplen": 262144,
+  "linktype": 1,
+  "packet_count_complete": 404010,
+  "captured_bytes": 193535970,
+  "original_bytes": 193535970,
+  "captured_length_min": 60,
+  "captured_length_max": 510,
+  "original_length_min": 60,
+  "original_length_max": 510,
+  "truncated_packets": 0,
+  "timestamp_regressions": 0,
+  "maximum_observed_forward_gap_seconds": 0.001888,
+  "first_timestamp_utc": "2018-12-01T14:38:15.312214000Z",
+  "last_timestamp_utc": "2018-12-01T14:38:18.430613000Z",
+  "minimum_timestamp_utc": "2018-12-01T14:38:15.312214000Z",
+  "maximum_timestamp_utc": "2018-12-01T14:38:18.430613000Z",
+  "sha256": "06bb9a63a9dc37df8d28d6af4edc20c5a3fff35c701bdc6c023884e157c3f81e",
+  "zip_crc_verified": true,
+  "sample_stride": 1000,
+  "sample_counts": {
+    "ip": 405,
+    "protocol_17": 405
+  },
+  "top_sources_sample": [
+    [
+      "172.16.0.5",
+      405
+    ]
+  ],
+  "top_destinations_sample": [
+    [
+      "192.168.50.1",
+      405
+    ]
+  ],
+  "top_pairs_sample": [
+    [
+      "172.16.0.5",
+      "192.168.50.1",
+      405
+    ]
+  ],
+  "top_services_sample": [
+    [
+      "192.168.50.1",
+      26128,
+      17,
+      2
+    ],
+    [
+      "192.168.50.1",
+      56836,
+      17,
+      2
+    ],
+    [
+      "192.168.50.1",
+      53472,
+      17,
+      2
+    ],
+    [
+      "192.168.50.1",
+      28188,
+      17,
+      2
+    ],
+    [
+      "192.168.50.1",
+      20079,
+      17,
+      2
+    ],
+    [
+      "192.168.50.1",
+      37420,
+      17,
+      2
+    ],
+    [
+      "192.168.50.1",
+      53347,
+      17,
+      2
+    ],
+    [
+      "192.168.50.1",
+      15181,
+      17,
+      1
+    ],
+    [
+      "192.168.50.1",
+      5858,
+      17,
+      1
+    ],
+    [
+      "192.168.50.1",
+      30905,
+      17,
+      1
+    ]
+  ],
+  "tcp_flags_sample": {},
+  "packet_examples_sample": [
+    {
+      "timestamp_utc": "2018-12-01T14:38:15.312214000Z",
+      "status": "ip",
+      "source": "172.16.0.5",
+      "destination": "192.168.50.1",
+      "protocol": 17,
+      "source_port": 954,
+      "destination_port": 15181
+    },
+    {
+      "timestamp_utc": "2018-12-01T14:38:15.316266000Z",
+      "status": "ip",
+      "source": "172.16.0.5",
+      "destination": "192.168.50.1",
+      "protocol": 17,
+      "source_port": 964,
+      "destination_port": 5858
+    },
+    {
+      "timestamp_utc": "2018-12-01T14:38:15.320316000Z",
+      "status": "ip",
+      "source": "172.16.0.5",
+      "destination": "192.168.50.1",
+      "protocol": 17,
+      "source_port": 972,
+      "destination_port": 30905
+    },
+    {
+      "timestamp_utc": "2018-12-01T14:38:15.324369000Z",
+      "status": "ip",
+      "source": "172.16.0.5",
+      "destination": "192.168.50.1",
+      "protocol": 17,
+      "source_port": 980,
+      "destination_port": 30567
+    },
+    {
+      "timestamp_utc": "2018-12-01T14:38:15.328374000Z",
+      "status": "ip",
+      "source": "172.16.0.5",
+      "destination": "192.168.50.1",
+      "protocol": 17,
+      "source_port": 991,
+      "destination_port": 29146
+    }
+  ],
+  "per_second_complete": {
+    "1543675095": [
+      94467,
+      45329490
+    ],
+    "1543675096": [
+      143836,
+      68963298
+    ],
+    "1543675097": [
+      111588,
+      53379660
+    ],
+    "1543675098": [
+      54119,
+      25863522
+    ]
+  },
+  "member": "SAT-01-12-2018_053",
+  "seconds_to_scan": 1.4671704000793397
+}

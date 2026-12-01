@@ -1,0 +1,29 @@
+{
+  "exact_match": true,
+  "compared_fields": [
+    "validation.accuracy",
+    "validation.attack_recall",
+    "validation.false_positive_rate",
+    "validation.benign_recall",
+    "validation.macro_f1",
+    "validation.confusion_matrix",
+    "validation.support",
+    "validation.roc_auc",
+    "validation.precision",
+    "validation.balanced_accuracy",
+    "validation.false_positive_count",
+    "validation.acceptance",
+    "test.accuracy",
+    "test.attack_recall",
+    "test.false_positive_rate",
+    "test.benign_recall",
+    "test.macro_f1",
+    "test.confusion_matrix",
+    "test.support",
+    "test.roc_auc",
+    "test.precision",
+    "test.balanced_accuracy",
+    "test.false_positive_count",
+    "test.acceptance"
+  ]
+}

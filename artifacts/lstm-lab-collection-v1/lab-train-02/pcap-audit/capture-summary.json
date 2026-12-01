@@ -1,0 +1,203 @@
+{
+  "members": [
+    {
+      "format": "classic-pcap",
+      "version": [
+        2,
+        4
+      ],
+      "byte_order": "<",
+      "timestamp_ticks_per_second": 1000000,
+      "header_timezone_correction": 0,
+      "sigfigs": 0,
+      "snaplen": 256,
+      "linktype": 1,
+      "packet_count_complete": 31162,
+      "captured_bytes": 5023658,
+      "original_bytes": 194508751,
+      "captured_length_min": 46,
+      "captured_length_max": 256,
+      "original_length_min": 46,
+      "original_length_max": 65226,
+      "truncated_packets": 14917,
+      "timestamp_regressions": 0,
+      "maximum_observed_forward_gap_seconds": 10.869667,
+      "first_timestamp_utc": "2026-11-30T21:52:48.436136000Z",
+      "last_timestamp_utc": "2026-11-30T21:56:13.116948000Z",
+      "minimum_timestamp_utc": "2026-11-30T21:52:48.436136000Z",
+      "maximum_timestamp_utc": "2026-11-30T21:56:13.116948000Z",
+      "sha256": "e8dce530d1ce4a4d23674b8979ac42a73e764966b728a5bc8eafcfa8bec2f6ea",
+      "zip_crc_verified": true,
+      "sample_stride": 1000,
+      "sample_counts": {
+        "ip": 32,
+        "protocol_6": 13,
+        "protocol_17": 19
+      },
+      "top_sources_sample": [
+        [
+          "10.10.1.2",
+          15
+        ],
+        [
+          "192.168.50.1",
+          13
+        ],
+        [
+          "10.10.2.2",
+          4
+        ]
+      ],
+      "top_destinations_sample": [
+        [
+          "192.168.50.1",
+          19
+        ],
+        [
+          "10.10.2.2",
+          10
+        ],
+        [
+          "10.10.1.2",
+          3
+        ]
+      ],
+      "top_pairs_sample": [
+        [
+          "10.10.1.2",
+          "192.168.50.1",
+          15
+        ],
+        [
+          "192.168.50.1",
+          "10.10.2.2",
+          10
+        ],
+        [
+          "10.10.2.2",
+          "192.168.50.1",
+          4
+        ],
+        [
+          "192.168.50.1",
+          "10.10.1.2",
+          3
+        ]
+      ],
+      "top_services_sample": [
+        [
+          "192.168.50.1",
+          5201,
+          17,
+          11
+        ],
+        [
+          "192.168.50.1",
+          5201,
+          6,
+          8
+        ],
+        [
+          "10.10.2.2",
+          37943,
+          17,
+          8
+        ],
+        [
+          "10.10.2.2",
+          58797,
+          6,
+          2
+        ],
+        [
+          "10.10.1.2",
+          51168,
+          6,
+          1
+        ],
+        [
+          "10.10.1.2",
+          56060,
+          6,
+          1
+        ],
+        [
+          "10.10.1.2",
+          45048,
+          6,
+          1
+        ]
+      ],
+      "tcp_flags_sample": {
+        "2": 3,
+        "24": 3,
+        "16": 3,
+        "18": 2,
+        "4": 2
+      },
+      "packet_examples_sample": [
+        {
+          "timestamp_utc": "2026-11-30T21:52:48.436136000Z",
+          "status": "ip",
+          "source": "10.10.1.2",
+          "destination": "192.168.50.1",
+          "protocol": 6,
+          "source_port": 60482,
+          "destination_port": 5201,
+          "tcp_flags": 2
+        },
+        {
+          "timestamp_utc": "2026-11-30T21:53:56.082826000Z",
+          "status": "ip",
+          "source": "10.10.1.2",
+          "destination": "192.168.50.1",
+          "protocol": 6,
+          "source_port": 37750,
+          "destination_port": 5201,
+          "tcp_flags": 24
+        },
+        {
+          "timestamp_utc": "2026-11-30T21:54:04.870318000Z",
+          "status": "ip",
+          "source": "192.168.50.1",
+          "destination": "10.10.1.2",
+          "protocol": 6,
+          "source_port": 5201,
+          "destination_port": 51168,
+          "tcp_flags": 16
+        },
+        {
+          "timestamp_utc": "2026-11-30T21:54:12.159102000Z",
+          "status": "ip",
+          "source": "10.10.1.2",
+          "destination": "192.168.50.1",
+          "protocol": 6,
+          "source_port": 33420,
+          "destination_port": 5201,
+          "tcp_flags": 24
+        },
+        {
+          "timestamp_utc": "2026-11-30T21:54:20.796675000Z",
+          "status": "ip",
+          "source": "10.10.1.2",
+          "destination": "192.168.50.1",
+          "protocol": 6,
+          "source_port": 33430,
+          "destination_port": 5201,
+          "tcp_flags": 24
+        }
+      ],
+      "member": "session-capture.pcap",
+      "seconds_to_scan": 0.12904252800217364,
+      "sort_applied": true,
+      "sort_note": "Sorted by sort_pcap_archive.py to correct WSL2 kernel clock step artifacts"
+    }
+  ],
+  "disk_after": {
+    "total": 510848397312,
+    "used": 430554775552,
+    "free": 80293621760
+  },
+  "sample_method": "Every 1000th packet starting at first packet per member; protocol/endpoint/flag results are sampled counts, not full totals. No packet labels assigned.",
+  "all_member_crc_verified": true
+}

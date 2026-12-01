@@ -1,0 +1,47 @@
+{
+  "schema_version": "lstm-lab-runtime-map-v1",
+  "status": "BLOCKED_UNVERIFIED",
+  "inspected_on": "2026-10-28",
+  "source_environment": "Ubuntu WSL2 (DESKTOP-VMC8VJ0), accessible from this workspace",
+  "namespace_roles": {
+    "observation_router": null,
+    "legitimate_client": null,
+    "traffic_testing_client": null,
+    "protected_server": null
+  },
+  "observation_interface": null,
+  "protected_address": null,
+  "reserved_plan_protected_address": "192.168.50.1",
+  "capture_link_type": null,
+  "bidirectional_capture_verified": false,
+  "capture_path_evidence": [],
+  "isolated_lab_verified": false,
+  "isolation_evidence": [],
+  "mapping_evidence": [],
+  "observed_environment": {
+    "network_namespaces": [],
+    "interfaces": [
+      {"name": "lo", "addresses": ["127.0.0.1/8", "10.255.255.254/32"]},
+      {"name": "eth0", "addresses": ["172.22.88.31/20"], "kind": "WSL vmbus interface"},
+      {"name": "docker0", "addresses": ["172.17.0.1/16"], "state": "DOWN", "ports": []}
+    ],
+    "routes": [
+      "default via 172.22.80.1 dev eth0",
+      "172.22.80.0/20 dev eth0",
+      "172.17.0.0/16 dev docker0 (linkdown)"
+    ],
+    "net_ipv4_forwarding": 1,
+    "listeners": "WSL DNS and localhost helpers only; no iperf3 TCP/UDP 5201 or NTP UDP/123 listener",
+    "available_tools": ["/usr/sbin/ip", "/usr/bin/ss", "/usr/bin/python3", "/usr/bin/docker"],
+    "missing_tools": ["dumpcap", "tcpdump", "iperf3", "nping"],
+    "docker_containers": [],
+    "docker_networks": ["bridge", "host", "none"],
+    "minikube_profile": "none"
+  },
+  "limitations": [
+    "This WSL distribution is not the configured nine-namespace lab.",
+    "Windows Hyper-V VM inventory was inaccessible (E_ACCESSDENIED).",
+    "No actual role, protected address, Ethernet interface, bidirectional capture path, or lab isolation claim is verified.",
+    "The map intentionally cannot authorize collection. Supply a separate evidence-backed map from the existing Linux lab."
+  ]
+}

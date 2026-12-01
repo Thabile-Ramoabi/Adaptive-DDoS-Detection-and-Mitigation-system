@@ -1,0 +1,694 @@
+{
+  "threshold": 0.06613759832355048,
+  "decision": "score >= threshold",
+  "model_sha256": "f0fce4c4b7a93190210cf71dfe9225a62d468b76a268df42f0447b12390802ae",
+  "features": [
+    "f0",
+    "f1",
+    "f2",
+    "f3",
+    "f4",
+    "f5",
+    "f6",
+    "f7",
+    "f8",
+    "f9",
+    "f10",
+    "f11",
+    "f12",
+    "f13",
+    "f14",
+    "f15",
+    "f16",
+    "f17",
+    "f18",
+    "f19",
+    "f20",
+    "f21",
+    "f22",
+    "f23",
+    "f24",
+    "f25",
+    "f26",
+    "f27",
+    "f28",
+    "f29",
+    "f30",
+    "f31",
+    "f32",
+    "f33",
+    "f34",
+    "f35",
+    "f36",
+    "f37",
+    "f38",
+    "f39",
+    "f40",
+    "f41",
+    "f42",
+    "f43",
+    "f44",
+    "f45",
+    "f46",
+    "f47",
+    "f48",
+    "f49",
+    "f50",
+    "f51",
+    "f52",
+    "f53",
+    "f54",
+    "f55",
+    "f56",
+    "f57",
+    "f58",
+    "f59",
+    "f60",
+    "f61",
+    "f62",
+    "f63",
+    "f64",
+    "f65",
+    "f66",
+    "f67",
+    "f68",
+    "f69",
+    "f70",
+    "f71",
+    "f72",
+    "f73",
+    "f74",
+    "f75",
+    "f76",
+    "f77",
+    "f78",
+    "f79"
+  ],
+  "manifest": {
+    "csv_sha256": "2055c8a063e42e3862ea2c4054eeb2ca72d0932eeb6758a536d656351f9ac794",
+    "source_uri": "fixture",
+    "source_capture_sha256": "fixture",
+    "exporter_version": "fixture",
+    "exporter_config": "fixture",
+    "feature_definitions": {
+      "f0": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f1": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f2": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f3": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f4": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f5": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f6": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f7": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f8": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f9": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f10": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f11": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f12": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f13": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f14": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f15": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f16": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f17": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f18": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f19": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f20": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f21": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f22": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f23": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f24": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f25": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f26": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f27": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f28": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f29": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f30": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f31": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f32": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f33": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f34": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f35": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f36": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f37": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f38": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f39": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f40": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f41": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f42": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f43": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f44": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f45": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f46": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f47": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f48": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f49": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f50": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f51": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f52": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f53": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f54": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f55": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f56": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f57": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f58": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f59": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f60": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f61": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f62": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f63": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f64": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f65": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f66": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f67": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f68": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f69": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f70": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f71": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f72": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f73": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f74": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f75": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f76": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f77": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f78": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      },
+      "f79": {
+        "definition": "fixture",
+        "units": "fixture",
+        "evidence": "fixture"
+      }
+    },
+    "timezone_and_date_conversion": "UTC",
+    "label_ground_truth": "fixture",
+    "label_mapping": {
+      "BENIGN": 0,
+      "Syn": 1
+    },
+    "captures": {
+      "capture1": {
+        "source_sha256": "fixture",
+        "windows": {
+          "window1": {
+            "start": "2020-01-01T00:00:00Z",
+            "end": "2020-01-02T00:00:00Z"
+          }
+        }
+      }
+    },
+    "independence_review": {
+      "reviewer": true,
+      "evidence": true,
+      "unused_in_fitting_preprocessing_validation_test": true,
+      "definition_parity_review": true,
+      "capture_day_window_overlap": true,
+      "near_duplicate_review": true,
+      "complete_windows_review": true
+    }
+  },
+  "manifest_sha256": "8fec01bc8e53d88ce566ecb122396879251681d47f9b2289c9f755abf9d3fac1",
+  "exact_fingerprint_overlap_prior_rows": 0,
+  "independence_status": "Manifest-reviewed; exact model-input/flow fingerprints screened. Near-duplicate and campaign independence depend on source evidence.",
+  "interval_limitations": "95% Wilson intervals assume independent Bernoulli rows. Correlated flows/captures limit generalization; they are not deployment guarantees.",
+  "overall": {
+    "accuracy": 1.0,
+    "attack_recall": 1.0,
+    "false_positive_rate": 0.0,
+    "benign_recall": 1.0,
+    "macro_f1": 1.0,
+    "confusion_matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "support": {
+      "benign": 1,
+      "attack": 1
+    },
+    "roc_auc": 1.0,
+    "class_order": [
+      "BENIGN",
+      "ATTACK"
+    ],
+    "false_positive_count": 0,
+    "benign_sample_count": 1,
+    "fpr_wilson_95": [
+      0.0,
+      0.7934506856227626
+    ],
+    "attack_precision": 1.0,
+    "balanced_accuracy": 1.0,
+    "average_precision": 1.0,
+    "acceptance": {
+      "accuracy": true,
+      "attack_recall": true,
+      "benign_recall": true
+    },
+    "fpr_le_1_percent": true,
+    "original_label_counts": {
+      "BENIGN": 1,
+      "Syn": 1
+    },
+    "per_original_attack": {
+      "Syn": {
+        "support": 1,
+        "recall": 1.0
+      }
+    },
+    "rows": 2,
+    "timestamp_start": "2020-01-01T00:00:00+00:00",
+    "timestamp_end": "2020-01-01T00:00:01+00:00"
+  },
+  "per_capture": {
+    "capture1": {
+      "accuracy": 1.0,
+      "attack_recall": 1.0,
+      "false_positive_rate": 0.0,
+      "benign_recall": 1.0,
+      "macro_f1": 1.0,
+      "confusion_matrix": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "support": {
+        "benign": 1,
+        "attack": 1
+      },
+      "roc_auc": 1.0,
+      "class_order": [
+        "BENIGN",
+        "ATTACK"
+      ],
+      "false_positive_count": 0,
+      "benign_sample_count": 1,
+      "fpr_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "attack_precision": 1.0,
+      "balanced_accuracy": 1.0,
+      "average_precision": 1.0,
+      "acceptance": {
+        "accuracy": true,
+        "attack_recall": true,
+        "benign_recall": true
+      },
+      "fpr_le_1_percent": true,
+      "original_label_counts": {
+        "BENIGN": 1,
+        "Syn": 1
+      },
+      "per_original_attack": {
+        "Syn": {
+          "support": 1,
+          "recall": 1.0
+        }
+      },
+      "rows": 2,
+      "timestamp_start": "2020-01-01T00:00:00+00:00",
+      "timestamp_end": "2020-01-01T00:00:01+00:00"
+    }
+  },
+  "per_window": [
+    {
+      "capture": "capture1",
+      "window": "window1",
+      "accuracy": 1.0,
+      "attack_recall": 1.0,
+      "false_positive_rate": 0.0,
+      "benign_recall": 1.0,
+      "macro_f1": 1.0,
+      "confusion_matrix": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "support": {
+        "benign": 1,
+        "attack": 1
+      },
+      "roc_auc": 1.0,
+      "class_order": [
+        "BENIGN",
+        "ATTACK"
+      ],
+      "false_positive_count": 0,
+      "benign_sample_count": 1,
+      "fpr_wilson_95": [
+        0.0,
+        0.7934506856227626
+      ],
+      "attack_precision": 1.0,
+      "balanced_accuracy": 1.0,
+      "average_precision": 1.0,
+      "acceptance": {
+        "accuracy": true,
+        "attack_recall": true,
+        "benign_recall": true
+      },
+      "fpr_le_1_percent": true,
+      "original_label_counts": {
+        "BENIGN": 1,
+        "Syn": 1
+      },
+      "per_original_attack": {
+        "Syn": {
+          "support": 1,
+          "recall": 1.0
+        }
+      },
+      "rows": 2,
+      "timestamp_start": "2020-01-01T00:00:00+00:00",
+      "timestamp_end": "2020-01-01T00:00:01+00:00"
+    }
+  ]
+}

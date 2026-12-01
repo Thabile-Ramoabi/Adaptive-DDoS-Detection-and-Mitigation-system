@@ -1,0 +1,173 @@
+{
+  "bins_by_label": {
+    "ATTACK": 3,
+    "BENIGN": 10,
+    "UNKNOWN": 5987
+  },
+  "candidate_publisher_attack_bins": 476,
+  "capture_health": "UNKNOWN",
+  "eligible_known_target_sequences": 13,
+  "feature_order_unchanged": true,
+  "independent_ground_truth": "NOT_ESTABLISHED",
+  "member_scans": [
+    {
+      "member": "SAT-01-12-2018_0",
+      "records_complete": 267138,
+      "selected_ordinals": [
+        6134,
+        6135,
+        9476,
+        9477,
+        9478,
+        9481,
+        9584,
+        9745,
+        9746,
+        237197,
+        237198,
+        237241,
+        237242
+      ],
+      "sha256": "f80ca56329edf45129cd924ad0bd09edcac027cb4568177f0b1c113ce31adaf0",
+      "sha256_matches_prior_inventory": true,
+      "zip_crc_verified": true
+    },
+    {
+      "member": "SAT-01-12-2018_013",
+      "records_complete": 403224,
+      "selected_ordinals": [
+        176193,
+        176195,
+        176197,
+        176201
+      ],
+      "sha256": "c555ddab88a9d1b8ddc3630132cc73049f83354fd632457335a993234ad72a3c",
+      "sha256_matches_prior_inventory": true,
+      "zip_crc_verified": true
+    },
+    {
+      "member": "SAT-01-12-2018_07",
+      "records_complete": 403352,
+      "selected_ordinals": [
+        1376,
+        1380,
+        1385,
+        1388
+      ],
+      "sha256": "48cd39f7d10c6ec4e8c7653bf33352c6b89d5a6d59ca05773acbf3a359ac1d79",
+      "sha256_matches_prior_inventory": true,
+      "zip_crc_verified": true
+    }
+  ],
+  "promoted_reference_attack_bins": 3,
+  "protocol_contradicted_candidate_bins": 1,
+  "runtime_seconds": 6.832837700145319,
+  "sample_summary": {
+    "all_saved_attack_representative_records": 14,
+    "attack_witness_bins": [
+      [
+        "inspected-prototype-minute",
+        "protected-50-1-udp-any",
+        716
+      ],
+      [
+        "inspected-prototype-minute",
+        "protected-50-1-udp-any",
+        953
+      ],
+      [
+        "inspected-prototype-minute",
+        "protected-50-1-udp-any",
+        1199
+      ]
+    ],
+    "invalid_mode7_shape_counterexamples": 2,
+    "mode7_response_shape_and_flow_witness_records": 12,
+    "source_benign_udp_counterexamples": 7
+  },
+  "sequences_total": 5844,
+  "source_v3_2_inputs_unchanged": true,
+  "split_assignments": null,
+  "strata": [
+    {
+      "bins_by_evidence_level": {
+        "INSUFFICIENT_OR_CONFLICTING_REFERENCE_EVIDENCE": 1800
+      },
+      "bins_by_label": {
+        "ATTACK": 0,
+        "BENIGN": 0,
+        "UNKNOWN": 1800
+      },
+      "eligible_sequence_targets": 0,
+      "group_id": "protected-50-1-tcp-any",
+      "interval_id": "early-source-benign-candidate",
+      "protocol": 6,
+      "sequence_targets": {
+        "UNKNOWN|eligible=False": 1761
+      }
+    },
+    {
+      "bins_by_evidence_level": {
+        "ATTACK_ANNOTATION_PROTOCOL_SHAPE_CONTRADICTED": 1,
+        "INSUFFICIENT_OR_CONFLICTING_REFERENCE_EVIDENCE": 1794,
+        "REFERENCE_BENIGN_GROUP_ACCOUNTED": 5
+      },
+      "bins_by_label": {
+        "ATTACK": 0,
+        "BENIGN": 5,
+        "UNKNOWN": 1795
+      },
+      "eligible_sequence_targets": 5,
+      "group_id": "protected-50-1-udp-any",
+      "interval_id": "early-source-benign-candidate",
+      "protocol": 17,
+      "sequence_targets": {
+        "BENIGN|eligible=True": 5,
+        "UNKNOWN|eligible=False": 1756
+      }
+    },
+    {
+      "bins_by_evidence_level": {
+        "INSUFFICIENT_OR_CONFLICTING_REFERENCE_EVIDENCE": 1195,
+        "REFERENCE_BENIGN_GROUP_ACCOUNTED": 5
+      },
+      "bins_by_label": {
+        "ATTACK": 0,
+        "BENIGN": 5,
+        "UNKNOWN": 1195
+      },
+      "eligible_sequence_targets": 5,
+      "group_id": "protected-50-1-tcp-any",
+      "interval_id": "inspected-prototype-minute",
+      "protocol": 6,
+      "sequence_targets": {
+        "BENIGN|eligible=True": 5,
+        "UNKNOWN|eligible=False": 1156
+      }
+    },
+    {
+      "bins_by_evidence_level": {
+        "ATTACK_ANNOTATION_PACKET_SEMANTICS_UNRESOLVED": 472,
+        "INSUFFICIENT_OR_CONFLICTING_REFERENCE_EVIDENCE": 725,
+        "PUBLISHER_ATTACK_MODE7_RESPONSE_SHAPE_AND_FLOWSET_CONCORDANT": 3
+      },
+      "bins_by_label": {
+        "ATTACK": 3,
+        "BENIGN": 0,
+        "UNKNOWN": 1197
+      },
+      "eligible_sequence_targets": 3,
+      "group_id": "protected-50-1-udp-any",
+      "interval_id": "inspected-prototype-minute",
+      "protocol": 17,
+      "sequence_targets": {
+        "ATTACK|eligible=True": 3,
+        "UNKNOWN|eligible=False": 1158
+      }
+    }
+  ],
+  "train_run": false,
+  "type": "selective publisher-reference relabeling after bounded NTP mode-7 format review; not independent ground truth or a trained detector",
+  "unreviewed_candidate_attack_bins_left_unknown": 472,
+  "version": "lstm-reference-label-pilot-v3.3"
+}

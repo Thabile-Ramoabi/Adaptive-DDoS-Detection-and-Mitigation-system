@@ -1,0 +1,15 @@
+{
+  "state": "interrupted",
+  "bytes": 78623440,
+  "start": "2026-10-08T17:08:59.538Z",
+  "url": "https://cicresearch.ca//CICDataset/CICDDoS2019/download.php?file=CSVs%2FCSV-01-12.zip",
+  "status": 200,
+  "finalUrl": "https://cicresearch.ca//CICDataset/CICDDoS2019/download.php?file=CSVs%2FCSV-01-12.zip",
+  "headers": {
+    "content-type": "application/octet-stream",
+    "content-disposition": "attachment; filename=\"CSV-01-12.zip\""
+  },
+  "freeBytes": "62183305216",
+  "reason": "App/runtime session ended; in-memory worker absent and partial file no longer growing",
+  "checkedAt": "2026-10-08T17:47:37.351Z"
+}

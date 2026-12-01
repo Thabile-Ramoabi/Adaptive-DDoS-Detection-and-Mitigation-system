@@ -1,0 +1,12 @@
+[
+  {
+    "url": "https://cicresearch.ca//CICDataset/CICDDoS2019/download.php?file=CSVs%2FCSV-01-12.zip",
+    "status": 403,
+    "error_page_excerpt": "Registration required."
+  },
+  {
+    "url": "https://cicresearch.ca//CICDataset/CICDDoS2019/download.php?file=CSVs%2FCSV-03-11.zip",
+    "status": 403,
+    "error_page_excerpt": "Registration required."
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://adaptive-ddos.local/contracts/v1/feature-record.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "record_id", "router_id", "window", "flow", "feature_manifest_version", "features"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "record_id": {"type": "string", "minLength": 1},
+    "router_id": {"type": "string", "minLength": 1},
+    "window": {"type": "object", "required": ["start_time", "end_time"], "properties": {"start_time": {"type": "string", "format": "date-time"}, "end_time": {"type": "string", "format": "date-time"}}},
+    "flow": {"type": "object", "required": ["source_ip", "destination_ip", "source_port", "destination_port", "protocol"], "properties": {"source_ip": {"type": "string"}, "destination_ip": {"type": "string"}, "source_port": {"type": "integer", "minimum": 0, "maximum": 65535}, "destination_port": {"type": "integer", "minimum": 0, "maximum": 65535}, "protocol": {"type": "integer", "minimum": 0, "maximum": 255}}},
+    "feature_manifest_version": {"type": "string"},
+    "features": {"type": "object", "additionalProperties": {"type": "number"}}
+  }
+}

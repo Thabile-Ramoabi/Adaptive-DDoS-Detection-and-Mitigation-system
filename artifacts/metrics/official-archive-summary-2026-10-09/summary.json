@@ -1,0 +1,469 @@
+{
+  "archive": "data/raw/cic-ddos-2019-official/CSV-01-12.zip",
+  "archive_sha256": "d5224f73b59f2be783b620bc7046f4bf467c1fe226cfdbc036359ab40f32930d",
+  "archive_bytes": 2330434641,
+  "members": [
+    {
+      "member": "01-12/DrDoS_NetBIOS.csv",
+      "rows": 4094986,
+      "original_label_counts": {
+        "DrDoS_NetBIOS": 4093279,
+        "BENIGN": 1707
+      },
+      "benign": 1707,
+      "attack": 4093279,
+      "raw_dates": {
+        "2018-12-01": 4094986
+      },
+      "per_label_raw_timestamp_ranges": {
+        "DrDoS_NetBIOS": {
+          "rows": 4093279,
+          "min_raw": "2018-12-01 11:47:08.463789",
+          "max_raw": "2018-12-01 12:00:13.902732"
+        },
+        "BENIGN": {
+          "rows": 1707,
+          "min_raw": "2018-12-01 11:47:08.491667",
+          "max_raw": "2018-12-01 12:00:02.611548"
+        }
+      },
+      "sha256": "b0dbf6d712a021380cade45f753531a5860d0bfd4d338b4013ea5566d968329e",
+      "combined_block_first_row": 1,
+      "combined_block_last_row": 300000,
+      "prefix_label_counts": {
+        "DrDoS_NetBIOS": 299401,
+        "BENIGN": 599
+      },
+      "prefix_metadata_equal_rows": 300000,
+      "literal_combined_matches": 9506,
+      "prefix_decimal_equal_rows": 284970,
+      "suffix_benign": 1108,
+      "global_duplicate_screen": "No duplicate full-row/index-excluded fingerprints found"
+    },
+    {
+      "member": "01-12/DrDoS_SSDP.csv",
+      "rows": 2611374,
+      "original_label_counts": {
+        "DrDoS_SSDP": 2610611,
+        "BENIGN": 763
+      },
+      "benign": 763,
+      "attack": 2610611,
+      "raw_dates": {
+        "2018-12-01": 2611374
+      },
+      "per_label_raw_timestamp_ranges": {
+        "DrDoS_SSDP": {
+          "rows": 2610611,
+          "min_raw": "2018-12-01 12:23:13.663425",
+          "max_raw": "2018-12-01 12:36:57.627789"
+        },
+        "BENIGN": {
+          "rows": 763,
+          "min_raw": "2018-12-01 12:23:13.728803",
+          "max_raw": "2018-12-01 12:36:53.173501"
+        }
+      },
+      "sha256": "0bc1a2bb6dbef3851b7a2177ef74bd801dcf592b69ef5bbe5044821e695423c1",
+      "combined_block_first_row": 300001,
+      "combined_block_last_row": 600000,
+      "prefix_label_counts": {
+        "DrDoS_SSDP": 299878,
+        "BENIGN": 122
+      },
+      "prefix_metadata_equal_rows": 300000,
+      "literal_combined_matches": 46702,
+      "prefix_decimal_equal_rows": 208363,
+      "suffix_benign": 641,
+      "global_duplicate_screen": "No duplicate full-row/index-excluded fingerprints found"
+    },
+    {
+      "member": "01-12/DrDoS_NTP.csv",
+      "rows": 1217007,
+      "original_label_counts": {
+        "DrDoS_NTP": 1202642,
+        "BENIGN": 14365
+      },
+      "benign": 14365,
+      "attack": 1202642,
+      "raw_dates": {
+        "2018-12-01": 1217007
+      },
+      "per_label_raw_timestamp_ranges": {
+        "DrDoS_NTP": {
+          "rows": 1202642,
+          "min_raw": "2018-12-01 09:17:11.183810",
+          "max_raw": "2018-12-01 10:51:39.778786"
+        },
+        "BENIGN": {
+          "rows": 14365,
+          "min_raw": "2018-12-01 09:17:12.634569",
+          "max_raw": "2018-12-01 10:51:33.630519"
+        }
+      },
+      "sha256": "b4ae33b2a22975f2c4c8b0e2bfc501fee38dae274dca37d4b01010de059c9c2c",
+      "combined_block_first_row": 600001,
+      "combined_block_last_row": 900000,
+      "prefix_label_counts": {
+        "DrDoS_NTP": 287212,
+        "BENIGN": 12788
+      },
+      "prefix_metadata_equal_rows": 300000,
+      "literal_combined_matches": 54271,
+      "prefix_decimal_equal_rows": 127122,
+      "suffix_benign": 1577,
+      "global_duplicate_screen": "No duplicate full-row/index-excluded fingerprints found"
+    },
+    {
+      "member": "01-12/TFTP.csv",
+      "rows": 20107827,
+      "original_label_counts": {
+        "TFTP": 20082580,
+        "BENIGN": 25247
+      },
+      "benign": 25247,
+      "attack": 20082580,
+      "raw_dates": {
+        "2018-12-01": 20107827
+      },
+      "per_label_raw_timestamp_ranges": {
+        "TFTP": {
+          "rows": 20082580,
+          "min_raw": "2018-12-01 13:34:27.403713",
+          "max_raw": "2018-12-01 17:16:38.374659"
+        },
+        "BENIGN": {
+          "rows": 25247,
+          "min_raw": "2018-12-01 13:34:28.579374",
+          "max_raw": "2018-12-01 17:16:19.388501"
+        }
+      },
+      "sha256": "b56314cca3f68c9027e9fa684c7c565df6fc5c510c87f12b1c00390364e44d7c",
+      "combined_block_first_row": 900001,
+      "combined_block_last_row": 1200000,
+      "prefix_label_counts": {
+        "TFTP": 299129,
+        "BENIGN": 871
+      },
+      "prefix_metadata_equal_rows": 300000,
+      "literal_combined_matches": 197197,
+      "prefix_decimal_equal_rows": 229699,
+      "suffix_benign": 24376,
+      "global_duplicate_screen": "Not performed; candidate overlap counts preserve matched-row multiplicities only"
+    },
+    {
+      "member": "01-12/UDPLag.csv",
+      "rows": 370605,
+      "original_label_counts": {
+        "UDP-lag": 366461,
+        "BENIGN": 3705,
+        "WebDDoS": 439
+      },
+      "benign": 3705,
+      "attack": 366900,
+      "raw_dates": {
+        "2018-12-01": 370605
+      },
+      "per_label_raw_timestamp_ranges": {
+        "UDP-lag": {
+          "rows": 366461,
+          "min_raw": "2018-12-01 13:04:45.928673",
+          "max_raw": "2018-12-01 13:30:30.740425"
+        },
+        "BENIGN": {
+          "rows": 3705,
+          "min_raw": "2018-12-01 13:04:47.230702",
+          "max_raw": "2018-12-01 13:30:28.385946"
+        },
+        "WebDDoS": {
+          "rows": 439,
+          "min_raw": "2018-12-01 13:04:49.318554",
+          "max_raw": "2018-12-01 13:30:30.664221"
+        }
+      },
+      "sha256": "f67708a8462509932759ffed7eb92dca0f423267609d1be38a461708d4ea5b7e",
+      "combined_block_first_row": 1200001,
+      "combined_block_last_row": 1500000,
+      "prefix_label_counts": {
+        "UDP-lag": 295865,
+        "BENIGN": 3703,
+        "WebDDoS": 432
+      },
+      "prefix_metadata_equal_rows": 300000,
+      "literal_combined_matches": 168645,
+      "prefix_decimal_equal_rows": 221562,
+      "suffix_benign": 2,
+      "global_duplicate_screen": "No duplicate full-row/index-excluded fingerprints found"
+    },
+    {
+      "member": "01-12/DrDoS_UDP.csv",
+      "rows": 3136802,
+      "original_label_counts": {
+        "DrDoS_UDP": 3134645,
+        "BENIGN": 2157
+      },
+      "benign": 2157,
+      "attack": 3134645,
+      "raw_dates": {
+        "2018-12-01": 3136802
+      },
+      "per_label_raw_timestamp_ranges": {
+        "DrDoS_UDP": {
+          "rows": 3134645,
+          "min_raw": "2018-12-01 12:36:57.628026",
+          "max_raw": "2018-12-01 13:04:45.928382"
+        },
+        "BENIGN": {
+          "rows": 2157,
+          "min_raw": "2018-12-01 12:37:02.186488",
+          "max_raw": "2018-12-01 13:04:43.436232"
+        }
+      },
+      "sha256": "85c54bf54f987586e1d8da14b76d1167baa4636755cae24e648067e5242d679a",
+      "combined_block_first_row": 1500001,
+      "combined_block_last_row": 1800000,
+      "prefix_label_counts": {
+        "DrDoS_UDP": 299022,
+        "BENIGN": 978
+      },
+      "prefix_metadata_equal_rows": 300000,
+      "literal_combined_matches": 54992,
+      "prefix_decimal_equal_rows": 197615,
+      "suffix_benign": 1179,
+      "global_duplicate_screen": "No duplicate full-row/index-excluded fingerprints found"
+    },
+    {
+      "member": "01-12/Syn.csv",
+      "rows": 1582681,
+      "original_label_counts": {
+        "Syn": 1582289,
+        "BENIGN": 392
+      },
+      "benign": 392,
+      "attack": 1582289,
+      "raw_dates": {
+        "2018-12-01": 1582681
+      },
+      "per_label_raw_timestamp_ranges": {
+        "Syn": {
+          "rows": 1582289,
+          "min_raw": "2018-12-01 13:30:30.741451",
+          "max_raw": "2018-12-01 13:34:27.403143"
+        },
+        "BENIGN": {
+          "rows": 392,
+          "min_raw": "2018-12-01 13:30:30.741913",
+          "max_raw": "2018-12-01 13:34:15.032966"
+        }
+      },
+      "sha256": "05a272a7005be14262d3929ad16877db42fc74a03032a3a5b58d0230ab08896a",
+      "combined_block_first_row": 1800001,
+      "combined_block_last_row": 2100000,
+      "prefix_label_counts": {
+        "Syn": 299953,
+        "BENIGN": 47
+      },
+      "prefix_metadata_equal_rows": 300000,
+      "literal_combined_matches": 192621,
+      "prefix_decimal_equal_rows": 224060,
+      "suffix_benign": 345,
+      "global_duplicate_screen": "No duplicate full-row/index-excluded fingerprints found"
+    },
+    {
+      "member": "01-12/DrDoS_MSSQL.csv",
+      "rows": 4524498,
+      "original_label_counts": {
+        "DrDoS_MSSQL": 4522492,
+        "BENIGN": 2006
+      },
+      "benign": 2006,
+      "attack": 4522492,
+      "raw_dates": {
+        "2018-12-01": 4524498
+      },
+      "per_label_raw_timestamp_ranges": {
+        "DrDoS_MSSQL": {
+          "rows": 4522492,
+          "min_raw": "2018-12-01 11:32:32.915441",
+          "max_raw": "2018-12-01 11:47:08.463107"
+        },
+        "BENIGN": {
+          "rows": 2006,
+          "min_raw": "2018-12-01 11:32:35.074888",
+          "max_raw": "2018-12-01 11:47:08.374832"
+        }
+      },
+      "sha256": "534ebd8bb98a571b6e0a65a65091cb22b09156fa4db82e5752a92df02ea5402b",
+      "combined_block_first_row": 2100001,
+      "combined_block_last_row": 2400000,
+      "prefix_label_counts": {
+        "DrDoS_MSSQL": 299342,
+        "BENIGN": 658
+      },
+      "prefix_metadata_equal_rows": 300000,
+      "literal_combined_matches": 473,
+      "prefix_decimal_equal_rows": 288653,
+      "suffix_benign": 1348,
+      "global_duplicate_screen": "No duplicate full-row/index-excluded fingerprints found"
+    },
+    {
+      "member": "01-12/DrDoS_SNMP.csv",
+      "rows": 5161377,
+      "original_label_counts": {
+        "DrDoS_SNMP": 5159870,
+        "BENIGN": 1507
+      },
+      "benign": 1507,
+      "attack": 5159870,
+      "raw_dates": {
+        "2018-12-01": 5161377
+      },
+      "per_label_raw_timestamp_ranges": {
+        "DrDoS_SNMP": {
+          "rows": 5159870,
+          "min_raw": "2018-12-01 12:00:13.902782",
+          "max_raw": "2018-12-01 12:23:13.663368"
+        },
+        "BENIGN": {
+          "rows": 1507,
+          "min_raw": "2018-12-01 12:00:14.523748",
+          "max_raw": "2018-12-01 12:23:12.976196"
+        }
+      },
+      "sha256": "a74a411a37fbb1a4d4acd20bb8a7e93714992e34d9fb08b3b2c5e1795c867eb7",
+      "combined_block_first_row": 2400001,
+      "combined_block_last_row": 2700000,
+      "prefix_label_counts": {
+        "DrDoS_SNMP": 299506,
+        "BENIGN": 494
+      },
+      "prefix_metadata_equal_rows": 300000,
+      "literal_combined_matches": 14823,
+      "prefix_decimal_equal_rows": 282372,
+      "suffix_benign": 1013,
+      "global_duplicate_screen": "No duplicate full-row/index-excluded fingerprints found"
+    },
+    {
+      "member": "01-12/DrDoS_DNS.csv",
+      "rows": 5074413,
+      "original_label_counts": {
+        "DrDoS_DNS": 5071011,
+        "BENIGN": 3402
+      },
+      "benign": 3402,
+      "attack": 5071011,
+      "raw_dates": {
+        "2018-12-01": 5074413
+      },
+      "per_label_raw_timestamp_ranges": {
+        "DrDoS_DNS": {
+          "rows": 5071011,
+          "min_raw": "2018-12-01 10:51:39.813448",
+          "max_raw": "2018-12-01 11:22:40.254719"
+        },
+        "BENIGN": {
+          "rows": 3402,
+          "min_raw": "2018-12-01 10:51:40.379825",
+          "max_raw": "2018-12-01 11:22:19.811888"
+        }
+      },
+      "sha256": "eee1a2cf10be29129f00930e250236c237b97d2941e8cea766006db82047df83",
+      "combined_block_first_row": 2700001,
+      "combined_block_last_row": 3000000,
+      "prefix_label_counts": {
+        "DrDoS_DNS": 298203,
+        "BENIGN": 1797
+      },
+      "prefix_metadata_equal_rows": 300000,
+      "literal_combined_matches": 6788,
+      "prefix_decimal_equal_rows": 281142,
+      "suffix_benign": 1605,
+      "global_duplicate_screen": "No duplicate full-row/index-excluded fingerprints found"
+    },
+    {
+      "member": "01-12/DrDoS_LDAP.csv",
+      "rows": 2181542,
+      "original_label_counts": {
+        "DrDoS_LDAP": 2179930,
+        "BENIGN": 1612
+      },
+      "benign": 1612,
+      "attack": 2179930,
+      "raw_dates": {
+        "2018-12-01": 2181542
+      },
+      "per_label_raw_timestamp_ranges": {
+        "DrDoS_LDAP": {
+          "rows": 2179930,
+          "min_raw": "2018-12-01 11:22:40.254769",
+          "max_raw": "2018-12-01 11:32:32.915361"
+        },
+        "BENIGN": {
+          "rows": 1612,
+          "min_raw": "2018-12-01 11:22:40.970628",
+          "max_raw": "2018-12-01 11:32:29.693088"
+        }
+      },
+      "sha256": "fbc836bfb01d9eb5f5a2b4aae3428d7c17f449ede5466273249a9ce6095338b0",
+      "combined_block_first_row": 3000001,
+      "combined_block_last_row": 3300000,
+      "prefix_label_counts": {
+        "DrDoS_LDAP": 299947,
+        "BENIGN": 53
+      },
+      "prefix_metadata_equal_rows": 300000,
+      "literal_combined_matches": 134,
+      "prefix_decimal_equal_rows": 292884,
+      "suffix_benign": 1559,
+      "global_duplicate_screen": "No duplicate full-row/index-excluded fingerprints found"
+    }
+  ],
+  "rows": 50063112,
+  "original_label_counts": {
+    "UDP-lag": 366461,
+    "BENIGN": 56863,
+    "WebDDoS": 439,
+    "DrDoS_NTP": 1202642,
+    "Syn": 1582289,
+    "DrDoS_LDAP": 2179930,
+    "DrDoS_SSDP": 2610611,
+    "DrDoS_UDP": 3134645,
+    "DrDoS_NetBIOS": 4093279,
+    "DrDoS_MSSQL": 4522492,
+    "DrDoS_DNS": 5071011,
+    "DrDoS_SNMP": 5159870,
+    "TFTP": 20082580
+  },
+  "benign": 56863,
+  "attack": 50006249,
+  "represented_prefix_rows": 3300000,
+  "represented_prefix_benign": 22110,
+  "suffix_benign": 34753,
+  "cleaned_sha256": "75e998095ab8d16324ac5763e95dee864895cf5c1093391b8d1ab255f3522c2c",
+  "independence": "All 11 members have represented ordered prefixes; no suitable capture-independent candidate established",
+  "original_calendar_date_timezone_exporter": "Unresolved; literal source timestamps retained",
+  "tftp_global_duplicate_screen": "Not performed; only matching candidate multiplicities checked",
+  "candidate_screen_validation": {
+    "reference": "official-ntp-audit-2026-10-09",
+    "compared_fields": [
+      "rows",
+      "malformed",
+      "original_label_counts",
+      "binary_counts",
+      "raw_date_counts",
+      "per_label_timestamp_ranges",
+      "iso_parse_failures",
+      "timestamp_regressions",
+      "combined_rows",
+      "combined_sha256",
+      "combined_full_row_match_count",
+      "combined_without_index_match_count",
+      "matched_unique_official_full_rows",
+      "matched_unique_official_without_index",
+      "official_full_rows_with_match_including_duplicates",
+      "official_rows_with_match_without_index_including_duplicates",
+      "matched_combined_row_ranges"
+    ],
+    "passed": true
+  }
+}

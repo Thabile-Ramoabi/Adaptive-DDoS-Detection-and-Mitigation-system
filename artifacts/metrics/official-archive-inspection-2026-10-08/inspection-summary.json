@@ -1,0 +1,88 @@
+{
+  "date": "2026-10-08",
+  "access_context": "Unauthenticated public HTTPS, no registration form submitted, no cookies/credentials used",
+  "requests": [
+    {
+      "url": "https://cicresearch.ca//CICDataset/CICDDoS2019/download.php?file=CSVs%2FCSV-01-12.zip",
+      "head": [
+        {
+          "url": "https://cicresearch.ca//CICDataset/CICDDoS2019/download.php?file=CSVs%2FCSV-01-12.zip",
+          "status": 403,
+          "headers": {
+            "content-type": "text/html; charset=UTF-8",
+            "server": "Apache/2.4.41 (Ubuntu)",
+            "cache-control": "no-store, no-cache, must-revalidate"
+          }
+        }
+      ],
+      "range_probe": [
+        {
+          "url": "https://cicresearch.ca//CICDataset/CICDDoS2019/download.php?file=CSVs%2FCSV-01-12.zip",
+          "status": 403,
+          "headers": {
+            "content-type": "text/html; charset=UTF-8",
+            "server": "Apache/2.4.41 (Ubuntu)",
+            "cache-control": "no-store, no-cache, must-revalidate"
+          }
+        }
+      ],
+      "range_probe_first_byte_hex": null,
+      "denial_message": "Registration required.",
+      "redirects_observed": 0,
+      "compressed_archive_bytes": null,
+      "range_support": "Unverified: HEAD and GET Range bytes=0-0 denied with 403; this is not evidence of an intrinsically non-range-capable archive host",
+      "central_directory_status": "Unavailable under current access",
+      "members": null
+    },
+    {
+      "url": "https://cicresearch.ca//CICDataset/CICDDoS2019/download.php?file=CSVs%2FCSV-03-11.zip",
+      "head": [
+        {
+          "url": "https://cicresearch.ca//CICDataset/CICDDoS2019/download.php?file=CSVs%2FCSV-03-11.zip",
+          "status": 403,
+          "headers": {
+            "content-type": "text/html; charset=UTF-8",
+            "server": "Apache/2.4.41 (Ubuntu)",
+            "cache-control": "no-store, no-cache, must-revalidate"
+          }
+        }
+      ],
+      "range_probe": [
+        {
+          "url": "https://cicresearch.ca//CICDataset/CICDDoS2019/download.php?file=CSVs%2FCSV-03-11.zip",
+          "status": 403,
+          "headers": {
+            "content-type": "text/html; charset=UTF-8",
+            "server": "Apache/2.4.41 (Ubuntu)",
+            "cache-control": "no-store, no-cache, must-revalidate"
+          }
+        }
+      ],
+      "range_probe_first_byte_hex": null,
+      "denial_message": "Registration required.",
+      "redirects_observed": 0,
+      "compressed_archive_bytes": null,
+      "range_support": "Unverified: HEAD and GET Range bytes=0-0 denied with 403; this is not evidence of an intrinsically non-range-capable archive host",
+      "central_directory_status": "Unavailable under current access",
+      "members": null
+    }
+  ],
+  "disk_space": {
+    "repository": "C:\\Users\\CypherTeQ\\Documents\\Projets\\adaptive-ddos",
+    "drive": "C:\\",
+    "total_bytes": 510923894784,
+    "used_bytes": 447997079552,
+    "free_bytes": 62926815232,
+    "free_GiB": 58.60516357421875
+  },
+  "zip_payload_downloaded": false,
+  "raw_data_modified": false,
+  "frozen_candidate_modified": false,
+  "recommendation": {
+    "stage1": "Obtain registration-enabled access and member metadata first; repeat HEAD and verified 206 range test, then bounded ZIP/ZIP64 directory read where supported.",
+    "stage2": "For a schema/timestamp/label-example/positive-overlap probe only, use a bounded compressed prefix of one CSV member, starting at its data stream; proposed initial budget 1 MiB compressed, at most 10 MiB decompressed, complete rows only. This cannot establish full labels or absence of overlap.",
+    "stage3": "For complete label totals, timestamp ranges and exhaustive row overlap for one source file, acquire the smallest useful complete labelled CSV member selected by measured compressed size and label/benign coverage; size/member cannot yet be named. Prefer a single-file delivery over an entire ZIP when ranges are unavailable.",
+    "independence": "Official origin, archive names, zero sample matches and omitted rows from same captures do not establish capture independence.",
+    "capacity": "58.61 GiB free is a snapshot, not assurance that both ZIPs plus extraction and scratch data fit; verified sizes required first."
+  }
+}

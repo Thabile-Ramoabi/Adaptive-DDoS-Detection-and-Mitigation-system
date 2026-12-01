@@ -1,0 +1,25 @@
+{
+  "disk_before": {
+    "total": 510848397312,
+    "used": 430555340800,
+    "free": 80293056512
+  },
+  "files": [
+    {
+      "path": "/mnt/c/Users/CypherTeQ/Documents/Projets/adaptive-ddos/artifacts/lstm-lab-collection-v1/lab-test-02/capture-package/capture.zip",
+      "bytes": 9224334,
+      "members": [
+        {
+          "name": "session-capture.pcap",
+          "compressed_bytes": 9224196,
+          "uncompressed_bytes": 9224196,
+          "compression": 0,
+          "crc32": "794e6a52",
+          "encrypted": false
+        }
+      ],
+      "uncompressed_total_bytes": 9224196,
+      "sha256": "80b06e1c849add5e8069e47fbed0e9fc82f6f5627f1fd0092f474170b463a402"
+    }
+  ]
+}

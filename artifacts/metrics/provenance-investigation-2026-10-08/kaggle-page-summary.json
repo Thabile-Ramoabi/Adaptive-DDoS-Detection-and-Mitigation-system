@@ -1,0 +1,20 @@
+{
+  "url": "https://www.kaggle.com/datasets/anikaitjamwal/cic-ddos-2019-dataset-combined",
+  "retrieved_date": "2026-10-08",
+  "version": 1,
+  "identifier": [
+    "7823689"
+  ],
+  "dateModified": "2025-07-08T06:06:14.277Z",
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "requiresSubscription": true,
+      "encodingFormat": "zip",
+      "fileFormat": "zip",
+      "contentUrl": "https://www.kaggle.com/datasets/anikaitjamwal/cic-ddos-2019-dataset-combined/download?datasetVersionNumber=1",
+      "contentSize": "264203618 bytes"
+    }
+  ],
+  "note": "Only HTML JSON-LD read; the contentUrl was not requested"
+}

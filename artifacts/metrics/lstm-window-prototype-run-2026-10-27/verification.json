@@ -1,0 +1,37 @@
+{
+  "grid_masks_group_boundaries_and_sequence_gaps_verified": true,
+  "record_counts_reconciled": true,
+  "archive_hash_unchanged": "e7a59b0e24a366d87982345e9a4197bf45061c89b83a8300dd7ddfbe7e63471e",
+  "rf_hash_preserved": "816e3ef0d2143c88ef8c59cfa7f17970cfae7b2e89a5684fccbba43d463e7c0b",
+  "xgboost_hash_preserved": "9d5e4a04e1089fb0d25aa4babe7190caa9e568445c787271a3a8e615a6cf274f",
+  "output_files": [
+    {
+      "name": "bins.jsonl",
+      "bytes": 1888829,
+      "sha256": "0daac9558f677981d3be68f2d5c84bf2c359d5471b3e4d28acf548fc2fb87cad"
+    },
+    {
+      "name": "export-plan.json",
+      "bytes": 3250,
+      "sha256": "17d641564346f7f9c2de97c2fe77c4e2c34a047f5cbdb5aef1028e4f173a0a97"
+    },
+    {
+      "name": "report.json",
+      "bytes": 8834,
+      "sha256": "fb42e38c91ba7929bbf5ba1e9b999b5dc891c9ac117fe58e645c0ec046ec7e3b"
+    },
+    {
+      "name": "selected-members.json",
+      "bytes": 285,
+      "sha256": "28f7761b78f83b9ce7a52ef415fbfd5633896c79c936df13be7448372c54947c"
+    },
+    {
+      "name": "sequences.jsonl",
+      "bytes": 162521,
+      "sha256": "bae43ddf2bf0b94b6e916d7d76631122477fa2a0d893f2c20b7db293d97a42e7"
+    }
+  ],
+  "total_export_bytes": 2063719,
+  "tests": "34 passed in 14.86s",
+  "lint": "Ruff lint and formatting passed"
+}

@@ -1,0 +1,12 @@
+{
+  "session_group": "cic-pcap-encoded-20181201-part-000-249",
+  "role": "INSPECTED_DEVELOPMENT_ONLY",
+  "reserved_independent_training_sessions": [],
+  "reserved_independent_validation_sessions": [],
+  "reserved_independent_test_sessions": [],
+  "exposure": "NTP/DNS capture family overlaps official CSVs whose prefixes are in RF/XGBoost fitting/selection/evaluation source. One minute inspected repeatedly.",
+  "independent_rule": "Reserve complete distinct source-session groups before building sequences; no mirror, rollover filename or omitted suffix establishes independence.",
+  "weaker_same_session_rule": "Explicitly weaker chronological nonoverlapping blocks; 2-second purge between blocks for 40x50ms history, plus any extra preprocessing state. Sequence features/target entirely inside one block. Never call blocks independent captures.",
+  "actual_split_assignments": null,
+  "label_diversity_gate": "Require both benign and attack examples within TCP and UDP/protected-service contexts; do not train TCP=benign versus UDP=attack shortcut."
+}

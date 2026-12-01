@@ -1,0 +1,320 @@
+{
+  "evaluation_type": "lstm_lab_held_out",
+  "collection": "lstm-lab-collection-v1",
+  "model_dir": "/sessions/rcw-01dmubkfxexhe3pvbi8bvzn9/mnt/adaptive-ddos/artifacts/models/lstm-lab-v1",
+  "weights_sha256": "ff5aa3f35ff280d5b52653828d22b8a203bdf621186d5143ecb063e43ab85066",
+  "threshold": 0.7693862915039062,
+  "threshold_policy": "Maximum attack recall subject to FPR \u2264 1%, selected on validation split",
+  "validation": {
+    "threshold": 0.7693862915039062,
+    "support": {
+      "attack": 591,
+      "benign": 2331,
+      "total": 2922
+    },
+    "confusion_matrix": {
+      "tn": 2331,
+      "fp": 0,
+      "fn": 0,
+      "tp": 591
+    },
+    "attack_recall": 1.0,
+    "attack_recall_ci95": [
+      0.9935418101222242,
+      1.0
+    ],
+    "false_positive_rate": 0.0,
+    "fpr_ci95": [
+      0.0,
+      0.001645336454515801
+    ],
+    "benign_recall": 1.0,
+    "precision": 1.0,
+    "f1": 1.0,
+    "roc_auc": 1.0,
+    "pr_auc": 1.0,
+    "accuracy": 1.0
+  },
+  "test": {
+    "aggregate": {
+      "threshold": 0.7693862915039062,
+      "support": {
+        "attack": 705,
+        "benign": 2624,
+        "total": 3329
+      },
+      "confusion_matrix": {
+        "tn": 2623,
+        "fp": 1,
+        "fn": 13,
+        "tp": 692
+      },
+      "attack_recall": 0.98156,
+      "attack_recall_ci95": [
+        0.96870821001175,
+        0.9891926806808954
+      ],
+      "false_positive_rate": 0.000381,
+      "fpr_ci95": [
+        6.727451469091031e-05,
+        0.002155690522471147
+      ],
+      "benign_recall": 0.999619,
+      "precision": 0.998557,
+      "f1": 0.989986,
+      "roc_auc": 0.999649,
+      "pr_auc": 0.999066,
+      "accuracy": 0.995795
+    },
+    "per_group": {
+      "protected-50-1-tcp-any": {
+        "threshold": 0.7693862915039062,
+        "support": {
+          "attack": 351,
+          "benign": 1729,
+          "total": 2080
+        },
+        "confusion_matrix": {
+          "tn": 1728,
+          "fp": 1,
+          "fn": 7,
+          "tp": 344
+        },
+        "attack_recall": 0.980057,
+        "attack_recall_ci95": [
+          0.9594126633367707,
+          0.9903068734931838
+        ],
+        "false_positive_rate": 0.000578,
+        "fpr_ci95": [
+          0.00010210100054176548,
+          0.003269009203645391
+        ],
+        "benign_recall": 0.999422,
+        "precision": 0.997101,
+        "f1": 0.988506,
+        "roc_auc": 0.999547,
+        "pr_auc": 0.998698,
+        "accuracy": 0.996154
+      },
+      "protected-50-1-udp-any": {
+        "threshold": 0.7693862915039062,
+        "support": {
+          "attack": 354,
+          "benign": 895,
+          "total": 1249
+        },
+        "confusion_matrix": {
+          "tn": 895,
+          "fp": 0,
+          "fn": 6,
+          "tp": 348
+        },
+        "attack_recall": 0.983051,
+        "attack_recall_ci95": [
+          0.9635205370229047,
+          0.9922095960862698
+        ],
+        "false_positive_rate": 0.0,
+        "fpr_ci95": [
+          0.0,
+          0.004273945487169263
+        ],
+        "benign_recall": 1.0,
+        "precision": 1.0,
+        "f1": 0.991453,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "accuracy": 0.995196
+      }
+    },
+    "per_session": {
+      "lab-test-01": {
+        "threshold": 0.7693862915039062,
+        "support": {
+          "attack": 311,
+          "benign": 1085,
+          "total": 1396
+        },
+        "confusion_matrix": {
+          "tn": 1085,
+          "fp": 0,
+          "fn": 0,
+          "tp": 311
+        },
+        "attack_recall": 1.0,
+        "attack_recall_ci95": [
+          0.9877983087368379,
+          1.0
+        ],
+        "false_positive_rate": 0.0,
+        "fpr_ci95": [
+          0.0,
+          0.003528153222654241
+        ],
+        "benign_recall": 1.0,
+        "precision": 1.0,
+        "f1": 1.0,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "accuracy": 1.0
+      },
+      "lab-test-02": {
+        "threshold": 0.7693862915039062,
+        "support": {
+          "attack": 394,
+          "benign": 1539,
+          "total": 1933
+        },
+        "confusion_matrix": {
+          "tn": 1538,
+          "fp": 1,
+          "fn": 13,
+          "tp": 381
+        },
+        "attack_recall": 0.967005,
+        "attack_recall_ci95": [
+          0.9443731182521263,
+          0.9806181345479831
+        ],
+        "false_positive_rate": 0.00065,
+        "fpr_ci95": [
+          0.00011470707451515568,
+          0.00367155329077445
+        ],
+        "benign_recall": 0.99935,
+        "precision": 0.997382,
+        "f1": 0.981959,
+        "roc_auc": 0.998968,
+        "pr_auc": 0.997587,
+        "accuracy": 0.992757
+      }
+    },
+    "per_session_per_group": {
+      "lab-test-01": {
+        "protected-50-1-tcp-any": {
+          "threshold": 0.7693862915039062,
+          "support": {
+            "attack": 151,
+            "benign": 656,
+            "total": 807
+          },
+          "confusion_matrix": {
+            "tn": 656,
+            "fp": 0,
+            "fn": 0,
+            "tp": 151
+          },
+          "attack_recall": 1.0,
+          "attack_recall_ci95": [
+            0.9751901297842439,
+            0.9999999999999999
+          ],
+          "false_positive_rate": 0.0,
+          "fpr_ci95": [
+            0.0,
+            0.005822003341407998
+          ],
+          "benign_recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0,
+          "accuracy": 1.0
+        },
+        "protected-50-1-udp-any": {
+          "threshold": 0.7693862915039062,
+          "support": {
+            "attack": 160,
+            "benign": 429,
+            "total": 589
+          },
+          "confusion_matrix": {
+            "tn": 429,
+            "fp": 0,
+            "fn": 0,
+            "tp": 160
+          },
+          "attack_recall": 1.0,
+          "attack_recall_ci95": [
+            0.9765529633499672,
+            1.0
+          ],
+          "false_positive_rate": 0.0,
+          "fpr_ci95": [
+            0.0,
+            0.008875302189068703
+          ],
+          "benign_recall": 1.0,
+          "precision": 1.0,
+          "f1": 1.0,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0,
+          "accuracy": 1.0
+        }
+      },
+      "lab-test-02": {
+        "protected-50-1-tcp-any": {
+          "threshold": 0.7693862915039062,
+          "support": {
+            "attack": 200,
+            "benign": 1073,
+            "total": 1273
+          },
+          "confusion_matrix": {
+            "tn": 1072,
+            "fp": 1,
+            "fn": 7,
+            "tp": 193
+          },
+          "attack_recall": 0.965,
+          "attack_recall_ci95": [
+            0.9295285391333187,
+            0.9829446753626429
+          ],
+          "false_positive_rate": 0.000932,
+          "fpr_ci95": [
+            0.00016452967807399632,
+            0.005260223600402615
+          ],
+          "benign_recall": 0.999068,
+          "precision": 0.994845,
+          "f1": 0.979695,
+          "roc_auc": 0.998742,
+          "pr_auc": 0.996941,
+          "accuracy": 0.993716
+        },
+        "protected-50-1-udp-any": {
+          "threshold": 0.7693862915039062,
+          "support": {
+            "attack": 194,
+            "benign": 466,
+            "total": 660
+          },
+          "confusion_matrix": {
+            "tn": 466,
+            "fp": 0,
+            "fn": 6,
+            "tp": 188
+          },
+          "attack_recall": 0.969072,
+          "attack_recall_ci95": [
+            0.9341777066474017,
+            0.9857501548337024
+          ],
+          "false_positive_rate": 0.0,
+          "fpr_ci95": [
+            0.0,
+            0.008176372632819229
+          ],
+          "benign_recall": 1.0,
+          "precision": 1.0,
+          "f1": 0.984293,
+          "roc_auc": 1.0,
+          "pr_auc": 1.0,
+          "accuracy": 0.990909
+        }
+      }
+    }
+  }
+}

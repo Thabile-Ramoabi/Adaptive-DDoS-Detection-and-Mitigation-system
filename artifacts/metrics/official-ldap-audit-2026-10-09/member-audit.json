@@ -1,0 +1,702 @@
+{
+  "member": "01-12/DrDoS_LDAP.csv",
+  "archive_sha256": "d5224f73b59f2be783b620bc7046f4bf467c1fe226cfdbc036359ab40f32930d",
+  "member_compressed_bytes": 60227865,
+  "member_uncompressed_bytes": 917302277,
+  "rows": 2181542,
+  "malformed": 0,
+  "original_header": [
+    "Unnamed: 0",
+    "Flow ID",
+    " Source IP",
+    " Source Port",
+    " Destination IP",
+    " Destination Port",
+    " Protocol",
+    " Timestamp",
+    " Flow Duration",
+    " Total Fwd Packets",
+    " Total Backward Packets",
+    "Total Length of Fwd Packets",
+    " Total Length of Bwd Packets",
+    " Fwd Packet Length Max",
+    " Fwd Packet Length Min",
+    " Fwd Packet Length Mean",
+    " Fwd Packet Length Std",
+    "Bwd Packet Length Max",
+    " Bwd Packet Length Min",
+    " Bwd Packet Length Mean",
+    " Bwd Packet Length Std",
+    "Flow Bytes/s",
+    " Flow Packets/s",
+    " Flow IAT Mean",
+    " Flow IAT Std",
+    " Flow IAT Max",
+    " Flow IAT Min",
+    "Fwd IAT Total",
+    " Fwd IAT Mean",
+    " Fwd IAT Std",
+    " Fwd IAT Max",
+    " Fwd IAT Min",
+    "Bwd IAT Total",
+    " Bwd IAT Mean",
+    " Bwd IAT Std",
+    " Bwd IAT Max",
+    " Bwd IAT Min",
+    "Fwd PSH Flags",
+    " Bwd PSH Flags",
+    " Fwd URG Flags",
+    " Bwd URG Flags",
+    " Fwd Header Length",
+    " Bwd Header Length",
+    "Fwd Packets/s",
+    " Bwd Packets/s",
+    " Min Packet Length",
+    " Max Packet Length",
+    " Packet Length Mean",
+    " Packet Length Std",
+    " Packet Length Variance",
+    "FIN Flag Count",
+    " SYN Flag Count",
+    " RST Flag Count",
+    " PSH Flag Count",
+    " ACK Flag Count",
+    " URG Flag Count",
+    " CWE Flag Count",
+    " ECE Flag Count",
+    " Down/Up Ratio",
+    " Average Packet Size",
+    " Avg Fwd Segment Size",
+    " Avg Bwd Segment Size",
+    " Fwd Header Length.1",
+    "Fwd Avg Bytes/Bulk",
+    " Fwd Avg Packets/Bulk",
+    " Fwd Avg Bulk Rate",
+    " Bwd Avg Bytes/Bulk",
+    " Bwd Avg Packets/Bulk",
+    "Bwd Avg Bulk Rate",
+    "Subflow Fwd Packets",
+    " Subflow Fwd Bytes",
+    " Subflow Bwd Packets",
+    " Subflow Bwd Bytes",
+    "Init_Win_bytes_forward",
+    " Init_Win_bytes_backward",
+    " act_data_pkt_fwd",
+    " min_seg_size_forward",
+    "Active Mean",
+    " Active Std",
+    " Active Max",
+    " Active Min",
+    "Idle Mean",
+    " Idle Std",
+    " Idle Max",
+    " Idle Min",
+    "SimillarHTTP",
+    " Inbound",
+    " Label"
+  ],
+  "original_label_counts": {
+    "DrDoS_LDAP": 2179930,
+    "BENIGN": 1612
+  },
+  "binary_counts": {
+    "BENIGN": 1612,
+    "ATTACK": 2179930
+  },
+  "raw_date_counts": {
+    "2018-12-01": 2181542
+  },
+  "per_label_timestamp_ranges": {
+    "DrDoS_LDAP": {
+      "rows": 2179930,
+      "min_raw": "2018-12-01 11:22:40.254769",
+      "max_raw": "2018-12-01 11:32:32.915361"
+    },
+    "BENIGN": {
+      "rows": 1612,
+      "min_raw": "2018-12-01 11:22:40.970628",
+      "max_raw": "2018-12-01 11:32:29.693088"
+    }
+  },
+  "raw_timestamp_examples": [
+    "2018-12-01 11:22:40.254769",
+    "2018-12-01 11:22:40.255361",
+    "2018-12-01 11:22:40.255568",
+    "2018-12-01 11:22:40.256113",
+    "2018-12-01 11:22:40.256285",
+    "2018-12-01 11:22:40.257136",
+    "2018-12-01 11:22:40.257355",
+    "2018-12-01 11:22:40.257486",
+    "2018-12-01 11:22:40.257691",
+    "2018-12-01 11:22:40.258017"
+  ],
+  "iso_parse_failures": 0,
+  "timestamp_regressions": 0,
+  "unique_full_row_fingerprints": 2181542,
+  "unique_without_index_fingerprints": 2181542,
+  "combined_rows": 5291694,
+  "combined_malformed": 0,
+  "combined_sha256": "5e05241bb125adff00f056b765e74564aa235356a42939d2506e471b09684694",
+  "combined_full_row_match_count": 134,
+  "matched_unique_official_full_rows": 134,
+  "official_full_rows_with_match_including_duplicates": 134,
+  "combined_without_index_match_count": 134,
+  "matched_unique_official_without_index": 134,
+  "official_rows_with_match_without_index_including_duplicates": 134,
+  "matched_combined_label_counts": {
+    "BENIGN": 31,
+    "DrDoS_LDAP": 103
+  },
+  "matched_combined_row_ranges": [
+    [
+      3006051,
+      3006051
+    ],
+    [
+      3006329,
+      3006329
+    ],
+    [
+      3006331,
+      3006331
+    ],
+    [
+      3006333,
+      3006333
+    ],
+    [
+      3008159,
+      3008159
+    ],
+    [
+      3012791,
+      3012791
+    ],
+    [
+      3012795,
+      3012795
+    ],
+    [
+      3013523,
+      3013523
+    ],
+    [
+      3014957,
+      3014957
+    ],
+    [
+      3023840,
+      3023840
+    ],
+    [
+      3025342,
+      3025343
+    ],
+    [
+      3025345,
+      3025345
+    ],
+    [
+      3029029,
+      3029029
+    ],
+    [
+      3029339,
+      3029339
+    ],
+    [
+      3030061,
+      3030061
+    ],
+    [
+      3030497,
+      3030497
+    ],
+    [
+      3034032,
+      3034032
+    ],
+    [
+      3038784,
+      3038784
+    ],
+    [
+      3039269,
+      3039269
+    ],
+    [
+      3041806,
+      3041806
+    ],
+    [
+      3044588,
+      3044588
+    ],
+    [
+      3045188,
+      3045190
+    ],
+    [
+      3047487,
+      3047487
+    ],
+    [
+      3047489,
+      3047489
+    ],
+    [
+      3056087,
+      3056088
+    ],
+    [
+      3066093,
+      3066093
+    ],
+    [
+      3066523,
+      3066523
+    ],
+    [
+      3067460,
+      3067460
+    ],
+    [
+      3072984,
+      3072984
+    ],
+    [
+      3074294,
+      3074294
+    ],
+    [
+      3074461,
+      3074461
+    ],
+    [
+      3074463,
+      3074465
+    ],
+    [
+      3074467,
+      3074467
+    ],
+    [
+      3074469,
+      3074469
+    ],
+    [
+      3074474,
+      3074474
+    ],
+    [
+      3078005,
+      3078005
+    ],
+    [
+      3079051,
+      3079051
+    ],
+    [
+      3083071,
+      3083071
+    ],
+    [
+      3085265,
+      3085265
+    ],
+    [
+      3085618,
+      3085618
+    ],
+    [
+      3085767,
+      3085767
+    ],
+    [
+      3086317,
+      3086317
+    ],
+    [
+      3086331,
+      3086331
+    ],
+    [
+      3086353,
+      3086353
+    ],
+    [
+      3086433,
+      3086433
+    ],
+    [
+      3089363,
+      3089363
+    ],
+    [
+      3090870,
+      3090870
+    ],
+    [
+      3093697,
+      3093697
+    ],
+    [
+      3096513,
+      3096513
+    ],
+    [
+      3097573,
+      3097573
+    ],
+    [
+      3099287,
+      3099287
+    ],
+    [
+      3099860,
+      3099861
+    ],
+    [
+      3100082,
+      3100082
+    ],
+    [
+      3101279,
+      3101279
+    ],
+    [
+      3101355,
+      3101355
+    ],
+    [
+      3101411,
+      3101411
+    ],
+    [
+      3104866,
+      3104866
+    ],
+    [
+      3105028,
+      3105028
+    ],
+    [
+      3106046,
+      3106046
+    ],
+    [
+      3107221,
+      3107221
+    ],
+    [
+      3107223,
+      3107224
+    ],
+    [
+      3107478,
+      3107478
+    ],
+    [
+      3107671,
+      3107671
+    ],
+    [
+      3111158,
+      3111158
+    ],
+    [
+      3114241,
+      3114241
+    ],
+    [
+      3120140,
+      3120141
+    ],
+    [
+      3120144,
+      3120144
+    ],
+    [
+      3121357,
+      3121357
+    ],
+    [
+      3125152,
+      3125153
+    ],
+    [
+      3125155,
+      3125155
+    ],
+    [
+      3128489,
+      3128489
+    ],
+    [
+      3129990,
+      3129990
+    ],
+    [
+      3130900,
+      3130900
+    ],
+    [
+      3134879,
+      3134879
+    ],
+    [
+      3142148,
+      3142148
+    ],
+    [
+      3145363,
+      3145363
+    ],
+    [
+      3149137,
+      3149137
+    ],
+    [
+      3149168,
+      3149168
+    ],
+    [
+      3150379,
+      3150379
+    ],
+    [
+      3162453,
+      3162453
+    ],
+    [
+      3168167,
+      3168167
+    ],
+    [
+      3168435,
+      3168435
+    ],
+    [
+      3170419,
+      3170419
+    ],
+    [
+      3171558,
+      3171558
+    ],
+    [
+      3171590,
+      3171590
+    ],
+    [
+      3171609,
+      3171609
+    ],
+    [
+      3173693,
+      3173693
+    ],
+    [
+      3181838,
+      3181838
+    ],
+    [
+      3183711,
+      3183711
+    ],
+    [
+      3184879,
+      3184879
+    ],
+    [
+      3185221,
+      3185221
+    ],
+    [
+      3188503,
+      3188503
+    ],
+    [
+      3194008,
+      3194008
+    ],
+    [
+      3198637,
+      3198637
+    ],
+    [
+      3200621,
+      3200621
+    ],
+    [
+      3204858,
+      3204858
+    ],
+    [
+      3205121,
+      3205121
+    ],
+    [
+      3206258,
+      3206258
+    ],
+    [
+      3212773,
+      3212773
+    ],
+    [
+      3214446,
+      3214446
+    ],
+    [
+      3221595,
+      3221595
+    ],
+    [
+      3226172,
+      3226172
+    ],
+    [
+      3227196,
+      3227196
+    ],
+    [
+      3231521,
+      3231521
+    ],
+    [
+      3239350,
+      3239350
+    ],
+    [
+      3240646,
+      3240646
+    ],
+    [
+      3242776,
+      3242776
+    ],
+    [
+      3248047,
+      3248047
+    ],
+    [
+      3248384,
+      3248384
+    ],
+    [
+      3248391,
+      3248391
+    ],
+    [
+      3251735,
+      3251735
+    ],
+    [
+      3256768,
+      3256768
+    ],
+    [
+      3257418,
+      3257418
+    ],
+    [
+      3258026,
+      3258026
+    ],
+    [
+      3259958,
+      3259958
+    ],
+    [
+      3277620,
+      3277620
+    ],
+    [
+      3277743,
+      3277743
+    ],
+    [
+      3277802,
+      3277802
+    ],
+    [
+      3279249,
+      3279249
+    ],
+    [
+      3284168,
+      3284168
+    ],
+    [
+      3285357,
+      3285357
+    ],
+    [
+      3289205,
+      3289205
+    ],
+    [
+      3290713,
+      3290713
+    ],
+    [
+      3297492,
+      3297492
+    ]
+  ],
+  "match_examples": [
+    {
+      "combined_data_row": 3006051,
+      "label": "BENIGN",
+      "timestamp_raw": "2018-12-01 11:22:41.955234"
+    },
+    {
+      "combined_data_row": 3006329,
+      "label": "DrDoS_LDAP",
+      "timestamp_raw": "2018-12-01 11:22:42.029704"
+    },
+    {
+      "combined_data_row": 3006331,
+      "label": "DrDoS_LDAP",
+      "timestamp_raw": "2018-12-01 11:22:42.029848"
+    },
+    {
+      "combined_data_row": 3006333,
+      "label": "DrDoS_LDAP",
+      "timestamp_raw": "2018-12-01 11:22:42.029981"
+    },
+    {
+      "combined_data_row": 3008159,
+      "label": "DrDoS_LDAP",
+      "timestamp_raw": "2018-12-01 11:22:42.522007"
+    },
+    {
+      "combined_data_row": 3012791,
+      "label": "DrDoS_LDAP",
+      "timestamp_raw": "2018-12-01 11:22:43.747640"
+    },
+    {
+      "combined_data_row": 3012795,
+      "label": "DrDoS_LDAP",
+      "timestamp_raw": "2018-12-01 11:22:43.748439"
+    },
+    {
+      "combined_data_row": 3013523,
+      "label": "BENIGN",
+      "timestamp_raw": "2018-12-01 11:22:43.923507"
+    },
+    {
+      "combined_data_row": 3014957,
+      "label": "DrDoS_LDAP",
+      "timestamp_raw": "2018-12-01 11:22:44.317615"
+    },
+    {
+      "combined_data_row": 3023840,
+      "label": "DrDoS_LDAP",
+      "timestamp_raw": "2018-12-01 11:22:46.698434"
+    }
+  ],
+  "method": "SHA256 of compact JSON arrays of parsed CSV strings in matched column order; header edges trimmed only; values/timestamps/numbers untouched. Second screen excludes only Unnamed: 0. Date-prefix filter for impossible matches. Cryptographic fingerprint equality; no near-duplicate or numeric-normalized comparison.",
+  "independence": "Not established. Positive row matches demonstrate reuse; unmatched rows from the same source capture are not independent captures."
+}

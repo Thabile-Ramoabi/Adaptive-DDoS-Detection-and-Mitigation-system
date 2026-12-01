@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "verdict_id": "example-verdict-001",
+  "originator_id": "border-a",
+  "source_prefix": "192.0.2.10/32",
+  "score": 0.91,
+  "action": "xdp_drop",
+  "issued_at": "2026-10-03T20:00:01Z",
+  "expires_at": "2026-10-03T20:05:01Z",
+  "hop_count": 0,
+  "feature_manifest_version": "1.0-draft",
+  "model_version": "example-only",
+  "auth": {"algorithm": "hmac-sha256", "key_id": "example-only", "tag": "not-a-real-tag"}
+}

@@ -1,0 +1,6 @@
+# Proposal starting points only; validate against experiments.
+score_bands:
+  allow: [0.00, 0.30]
+  rate_limit: [0.30, 0.60]
+  challenge: [0.60, 0.85]
+  xdp_drop: [0.85, 1.00]

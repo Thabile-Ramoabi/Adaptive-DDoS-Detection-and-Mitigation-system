@@ -1,0 +1,117 @@
+{
+  "input_sha256": "75e998095ab8d16324ac5763e95dee864895cf5c1093391b8d1ab255f3522c2c",
+  "rf_sha256": "816e3ef0d2143c88ef8c59cfa7f17970cfae7b2e89a5684fccbba43d463e7c0b",
+  "training_sample_index_sha256": "5dc36cc39e83345e7f8de847eb4bcfb1ab47f6426eba46997faf99f394abdaf5",
+  "partitions": {
+    "train": {
+      "index_sha256": "0643ecaf158ee34c58eb59d6fc907cb827a830f8e96e2bf6b659b1de5dd73058",
+      "rows": 3704185,
+      "reference": {
+        "rows": 3704185,
+        "time_range_utc": {
+          "start": "2018-11-03T09:18:16.964447+00:00",
+          "end": "2018-12-01T12:00:42.466936+00:00"
+        },
+        "target_counts": {
+          "benign": 29872,
+          "attack": 3674313
+        },
+        "original_label_counts": {
+          "NetBIOS": 502883,
+          "Syn": 481723,
+          "UDP": 386346,
+          "MSSQL": 313837,
+          "DrDoS_LDAP": 299947,
+          "DrDoS_NetBIOS": 299401,
+          "DrDoS_MSSQL": 299342,
+          "DrDoS_DNS": 298203,
+          "DrDoS_NTP": 287212,
+          "DrDoS_SNMP": 212433,
+          "Portmap": 186960,
+          "LDAP": 104153,
+          "BENIGN": 29872,
+          "UDPLag": 1873,
+          "DrDoS_UDP": 0,
+          "DrDoS_SSDP": 0,
+          "TFTP": 0,
+          "UDP-lag": 0,
+          "WebDDoS": 0
+        }
+      }
+    },
+    "validation": {
+      "index_sha256": "53c8bfab71e1edb355be46a8343f019d5798923c9f25c07f5bea50302f52a47d",
+      "rows": 793754,
+      "reference": {
+        "rows": 793754,
+        "time_range_utc": {
+          "start": "2018-12-01T12:00:42.467190+00:00",
+          "end": "2018-12-01T13:29:49.067292+00:00"
+        },
+        "target_counts": {
+          "benign": 5210,
+          "attack": 788544
+        },
+        "original_label_counts": {
+          "DrDoS_SSDP": 299878,
+          "DrDoS_UDP": 299022,
+          "UDP-lag": 102158,
+          "DrDoS_SNMP": 87073,
+          "BENIGN": 5210,
+          "WebDDoS": 413,
+          "DrDoS_DNS": 0,
+          "DrDoS_LDAP": 0,
+          "DrDoS_NTP": 0,
+          "DrDoS_NetBIOS": 0,
+          "DrDoS_MSSQL": 0,
+          "MSSQL": 0,
+          "LDAP": 0,
+          "NetBIOS": 0,
+          "Portmap": 0,
+          "TFTP": 0,
+          "Syn": 0,
+          "UDP": 0,
+          "UDPLag": 0
+        }
+      }
+    },
+    "test": {
+      "index_sha256": "cfebab48c3c6b08053522606dc5d9253ae5130c333540dcffc09899e89295bc8",
+      "rows": 793755,
+      "reference": {
+        "rows": 793755,
+        "time_range_utc": {
+          "start": "2018-12-01T13:29:49.067347+00:00",
+          "end": "2018-12-01T13:39:56.463599+00:00"
+        },
+        "target_counts": {
+          "benign": 947,
+          "attack": 792808
+        },
+        "original_label_counts": {
+          "Syn": 299953,
+          "TFTP": 299129,
+          "UDP-lag": 193707,
+          "BENIGN": 947,
+          "WebDDoS": 19,
+          "DrDoS_LDAP": 0,
+          "DrDoS_DNS": 0,
+          "DrDoS_MSSQL": 0,
+          "DrDoS_NTP": 0,
+          "DrDoS_NetBIOS": 0,
+          "DrDoS_SNMP": 0,
+          "MSSQL": 0,
+          "LDAP": 0,
+          "DrDoS_UDP": 0,
+          "DrDoS_SSDP": 0,
+          "NetBIOS": 0,
+          "Portmap": 0,
+          "UDP": 0,
+          "UDPLag": 0
+        }
+      }
+    }
+  },
+  "training_medians_exact_match": true,
+  "evidence": "Pinned input; original chronological algorithm/boundaries/counts/labels and sample index hash all matched. New partition hashes record reconstruction; original report has no partition index hashes."
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://adaptive-ddos.local/contracts/v1/verdict.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "verdict_id", "originator_id", "source_prefix", "score", "action", "issued_at", "expires_at", "hop_count"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "verdict_id": {"type": "string", "minLength": 1},
+    "originator_id": {"type": "string", "minLength": 1},
+    "source_prefix": {"type": "string", "minLength": 1},
+    "score": {"type": "number", "minimum": 0, "maximum": 1},
+    "action": {"enum": ["allow", "rate_limit", "challenge", "xdp_drop", "upstream_blackhole"]},
+    "issued_at": {"type": "string", "format": "date-time"},
+    "expires_at": {"type": "string", "format": "date-time"},
+    "hop_count": {"type": "integer", "minimum": 0},
+    "feature_manifest_version": {"type": "string"},
+    "model_version": {"type": "string"},
+    "auth": {"type": "object", "properties": {"algorithm": {"enum": ["hmac-sha256", "ed25519", "hmac-sha256+ed25519"]}, "key_id": {"type": "string"}, "tag": {"type": "string"}}}
+  }
+}

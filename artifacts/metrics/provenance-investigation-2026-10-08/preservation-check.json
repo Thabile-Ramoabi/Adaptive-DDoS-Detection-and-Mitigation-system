@@ -1,0 +1,4 @@
+{
+  "data/processed/cic-ddos-2019/cleaned.csv.gz": "75e998095ab8d16324ac5763e95dee864895cf5c1093391b8d1ab255f3522c2c",
+  "artifacts/models/cic-ddos-binary/random-forest-all.joblib": "816e3ef0d2143c88ef8c59cfa7f17970cfae7b2e89a5684fccbba43d463e7c0b"
+}

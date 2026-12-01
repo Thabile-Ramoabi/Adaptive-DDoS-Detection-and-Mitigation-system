@@ -1,0 +1,63 @@
+{
+  "preserved_v2_and_model_hashes": true,
+  "raw_archive_hashes_preserved": true,
+  "reference_labels": {
+    "UNKNOWN": 5515,
+    "BENIGN": 10,
+    "ATTACK": 475
+  },
+  "sequence_targets": {
+    "UNKNOWN": 5359,
+    "BENIGN": 10,
+    "ATTACK": 475
+  },
+  "ground_truth_and_health_still_UNKNOWN": true,
+  "positive_bins_with_local_unknowns_retained": 126,
+  "positive_bins_with_reference_benign_records": 2,
+  "fragmented_records_in_selected_censuses": 0,
+  "conflicting_association_records": 0,
+  "membership_ambiguous_records": 4,
+  "output_files": [
+    {
+      "name": "annotation-investigation.json",
+      "bytes": 8193,
+      "sha256": "9c1af835aa9b9a68bc323c4e15677e190fb7fe2f53e3ae8d3a3d58fc769d923c"
+    },
+    {
+      "name": "bin-labels.jsonl",
+      "bytes": 2810240,
+      "sha256": "8cf6b78e4e1683d9cadd2512f3936516a860e9979c6ee54d92949fe661d9c6a3"
+    },
+    {
+      "name": "early-features.jsonl",
+      "bytes": 1702312,
+      "sha256": "9312833d6592381dece059c226252475103f8130bd4e79b8f95990446bcbf342"
+    },
+    {
+      "name": "evidence-samples.json",
+      "bytes": 33146,
+      "sha256": "eac1e389bdfbf4db800af6150b5bcdc137776ce85a2f37cea015d60937084973"
+    },
+    {
+      "name": "policy.json",
+      "bytes": 4518,
+      "sha256": "60a23522c8975649e486afb0834f7f5c34ad5605ce3db808ccc396ac1d6a7384"
+    },
+    {
+      "name": "reference-index.sqlite",
+      "bytes": 10792960,
+      "sha256": "8c1747517ea1659d4d4106ed0979d8f80ed19de8f814f39b412f60a6445f3035"
+    },
+    {
+      "name": "report.json",
+      "bytes": 3891,
+      "sha256": "1512696a4a857fc3a4a0199edbe7948b9271e5f66257a8bb30519f06d6f17885"
+    },
+    {
+      "name": "sequence-index.jsonl",
+      "bytes": 2589860,
+      "sha256": "b3ec19b801d66e81097b2dfac5e2e318ed2430185dd355cdfda72e2e8a1cdaf6"
+    }
+  ],
+  "tests": "48 ML/contract tests; see final check log"
+}

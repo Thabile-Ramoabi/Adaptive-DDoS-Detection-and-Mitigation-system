@@ -1,0 +1,179 @@
+{
+  "association_census_unchanged": true,
+  "capture_health": "UNKNOWN",
+  "counts": {
+    "bins_by_label": {
+      "ATTACK": 3,
+      "BENIGN": 10,
+      "UNKNOWN": 5987
+    },
+    "candidate_publisher_attack_bins": 476,
+    "eligible_known_target_sequences": 13,
+    "promoted_reference_attack_bins": 3,
+    "protocol_contradicted_candidate_bins": 1,
+    "sequences_by_label_and_eligibility": {
+      "ATTACK|eligible=True": 3,
+      "BENIGN|eligible=True": 10,
+      "UNKNOWN|eligible=False": 5831
+    },
+    "sequences_total": 5844,
+    "strata": [
+      {
+        "bins_by_evidence_level": {
+          "INSUFFICIENT_OR_CONFLICTING_REFERENCE_EVIDENCE": 1800
+        },
+        "bins_by_label": {
+          "ATTACK": 0,
+          "BENIGN": 0,
+          "UNKNOWN": 1800
+        },
+        "eligible_sequence_targets": 0,
+        "group_id": "protected-50-1-tcp-any",
+        "interval_id": "early-source-benign-candidate",
+        "protocol": 6,
+        "sequence_targets": {
+          "UNKNOWN|eligible=False": 1761
+        }
+      },
+      {
+        "bins_by_evidence_level": {
+          "ATTACK_ANNOTATION_PROTOCOL_SHAPE_CONTRADICTED": 1,
+          "INSUFFICIENT_OR_CONFLICTING_REFERENCE_EVIDENCE": 1794,
+          "REFERENCE_BENIGN_GROUP_ACCOUNTED": 5
+        },
+        "bins_by_label": {
+          "ATTACK": 0,
+          "BENIGN": 5,
+          "UNKNOWN": 1795
+        },
+        "eligible_sequence_targets": 5,
+        "group_id": "protected-50-1-udp-any",
+        "interval_id": "early-source-benign-candidate",
+        "protocol": 17,
+        "sequence_targets": {
+          "BENIGN|eligible=True": 5,
+          "UNKNOWN|eligible=False": 1756
+        }
+      },
+      {
+        "bins_by_evidence_level": {
+          "INSUFFICIENT_OR_CONFLICTING_REFERENCE_EVIDENCE": 1195,
+          "REFERENCE_BENIGN_GROUP_ACCOUNTED": 5
+        },
+        "bins_by_label": {
+          "ATTACK": 0,
+          "BENIGN": 5,
+          "UNKNOWN": 1195
+        },
+        "eligible_sequence_targets": 5,
+        "group_id": "protected-50-1-tcp-any",
+        "interval_id": "inspected-prototype-minute",
+        "protocol": 6,
+        "sequence_targets": {
+          "BENIGN|eligible=True": 5,
+          "UNKNOWN|eligible=False": 1156
+        }
+      },
+      {
+        "bins_by_evidence_level": {
+          "ATTACK_ANNOTATION_PACKET_SEMANTICS_UNRESOLVED": 472,
+          "INSUFFICIENT_OR_CONFLICTING_REFERENCE_EVIDENCE": 725,
+          "PUBLISHER_ATTACK_MODE7_RESPONSE_SHAPE_AND_FLOWSET_CONCORDANT": 3
+        },
+        "bins_by_label": {
+          "ATTACK": 3,
+          "BENIGN": 0,
+          "UNKNOWN": 1197
+        },
+        "eligible_sequence_targets": 3,
+        "group_id": "protected-50-1-udp-any",
+        "interval_id": "inspected-prototype-minute",
+        "protocol": 17,
+        "sequence_targets": {
+          "ATTACK|eligible=True": 3,
+          "UNKNOWN|eligible=False": 1158
+        }
+      }
+    ]
+  },
+  "feature_order_unchanged": true,
+  "feature_rows_changed": false,
+  "groups": [
+    {
+      "directions": [
+        "inbound",
+        "outbound"
+      ],
+      "group_id": "protected-50-1-tcp-any",
+      "protected_destination": "192.168.50.1",
+      "protocol": 6,
+      "service_ports": "ANY"
+    },
+    {
+      "directions": [
+        "inbound",
+        "outbound"
+      ],
+      "group_id": "protected-50-1-udp-any",
+      "protected_destination": "192.168.50.1",
+      "protocol": 17,
+      "service_ports": "ANY"
+    }
+  ],
+  "independent_ground_truth": "NOT_ESTABLISHED",
+  "label_policy": {
+    "ATTACK": "Publisher DrDoS_NTP binary annotation plus exact tuple, inbound protected-group direction, saved CONCORDANT flow-set association, and either plausible NTPv4 mode-4 shape or successful RFC 9327 Appendix A mode-7 response shape. The label is a publisher-derived reference, not independent ground truth; subtype/mechanism are separate and may remain unresolved.",
+    "BENIGN": "Existing v3.2 complete-group-accounted source-BENIGN rule, unchanged.",
+    "UNKNOWN": "Empty, conflicting, unsupported, not-inspected, or protocol-shape-contradicted bins. A contradicted DrDoS_NTP annotation does not become BENIGN.",
+    "mode7_ports": "Record nonstandard ports; do not infer an amplification factor from victim-side packets alone.",
+    "mode7_request_code": "Do not map implementation/request code to monlist or another attack operation without the matching pinned daemon implementation.",
+    "tcp80_DrDoS_NTP": "Remain excluded/UNKNOWN; source-family annotation conflicts with observed TCP/80 and HTTP examples."
+  },
+  "observation_coverage": "UNKNOWN",
+  "output_bytes": 11313569,
+  "output_hashes_sha256": {
+    "association-census.json": "ef7328d0b4144e00135760079ad0616c27436233fb431478c9e4c4dcbcf59aa0",
+    "features.jsonl": "f2f07148c2e2befa858a6ac64319edb4fc1d61b2abc8c268a123e728619926f7",
+    "labels.jsonl": "3c0e2f046a097d174cbb12b23e11bed6c2cfc17235a8abfad1b7360c05022e3f",
+    "sequence-index.jsonl": "aa2ab36a0944d0576894280374d7e6ff1ae071e5a7044592719930ee7db6cf41"
+  },
+  "output_limit_bytes": 33554432,
+  "raw_timestamps_changed": false,
+  "review_artifact": "ntp-mode7-review.json",
+  "scope": [
+    {
+      "bin_count_per_group": 1800,
+      "bin_width_ms": 50,
+      "end_exclusive_iso": "2018-12-01T13:18:41Z",
+      "interval_id": "early-source-benign-candidate",
+      "start_iso": "2018-12-01T13:17:11Z"
+    },
+    {
+      "bin_count_per_group": 1200,
+      "bin_width_ms": 50,
+      "end_exclusive_iso": "2018-12-01T14:36:30Z",
+      "interval_id": "inspected-prototype-minute",
+      "start_iso": "2018-12-01T14:35:30Z"
+    }
+  ],
+  "source": {
+    "flow_member": "01-12/DrDoS_NTP.csv",
+    "flow_member_sha256": "b4ae33b2a22975f2c4c8b0e2bfc501fee38dae274dca37d4b01010de059c9c2c",
+    "packet_archive_sha256_from_prior_inventory": "e7a59b0e24a366d87982345e9a4197bf45061c89b83a8300dd7ddfbe7e63471e",
+    "v3_2_artifact_directory": "artifacts\\metrics\\lstm-evidence-label-pilot-v3.2-2026-10-28",
+    "v3_2_artifact_sha256": {
+      "association-census.json": "ef7328d0b4144e00135760079ad0616c27436233fb431478c9e4c4dcbcf59aa0",
+      "features.jsonl": "f2f07148c2e2befa858a6ac64319edb4fc1d61b2abc8c268a123e728619926f7",
+      "label-manifest.json": "4f0e6778b9aaff56e4d79d214b9f59e31e7340dd4a8196c9170dd2cb06da7e71",
+      "labels.jsonl": "f8c420c02f7b742911c8050b4e3ad27b5cc530d6f661465620540c43b5bc0236",
+      "report.json": "b94749a5b553f6ae03d70492a5defef70103d5480b5fd1199a0845b436988a5d",
+      "sequence-index.jsonl": "c45adff5141f2607b127dcdc7c6b98089f80bef2dc375eefeff58dc9ff648833"
+    }
+  },
+  "source_version": "lstm-reference-label-pilot-v3.2",
+  "split_assignments": null,
+  "target": "publisher-derived attack activity directed to 192.168.50.1 in the current 50 ms bin",
+  "train_run": false,
+  "train_validation_test_assignments": null,
+  "version": "lstm-reference-label-pilot-v3.3"
+}

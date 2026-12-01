@@ -1,0 +1,22 @@
+{
+  "state": "completed",
+  "bytes": 2330434641,
+  "url": "https://cicresearch.ca//CICDataset/CICDDoS2019/download.php?file=CSVs%2FCSV-01-12.zip",
+  "pid": 20788,
+  "started": "2026-10-08T20:08:08.809350+00:00",
+  "limits": {
+    "max_bytes": 10737418240,
+    "min_free_bytes": 21474836480
+  },
+  "updated": "2026-10-08T23:20:01.303171+00:00",
+  "initial_free_bytes": 60031631360,
+  "http_status": 200,
+  "final_url": "https://cicresearch.ca//CICDataset/CICDDoS2019/download.php?file=CSVs%2FCSV-01-12.zip",
+  "headers": {
+    "Content-Type": "application/octet-stream",
+    "Content-Disposition": "attachment; filename=\"CSV-01-12.zip\""
+  },
+  "free_bytes": 55143014400,
+  "sha256": "d5224f73b59f2be783b620bc7046f4bf467c1fe226cfdbc036359ab40f32930d",
+  "completed_file": "data\\raw\\cic-ddos-2019-official\\CSV-01-12.zip"
+}

@@ -1,0 +1,54 @@
+{
+  "original_prototype_preserved_against_previous_hashes": true,
+  "all_features_and_computability_masks_identical": true,
+  "current_bin_targets_verified": true,
+  "sequence_count": 2322,
+  "label_counts": {
+    "BENIGN": 0,
+    "ATTACK": 0,
+    "UNKNOWN": 2400
+  },
+  "model_hashes": {
+    "artifacts/models/cic-ddos-binary/random-forest-all.joblib": "816e3ef0d2143c88ef8c59cfa7f17970cfae7b2e89a5684fccbba43d463e7c0b",
+    "artifacts/models/xgboost-comparison-replay-2026-10-09/xgboost-all.joblib": "9d5e4a04e1089fb0d25aa4babe7190caa9e568445c787271a3a8e615a6cf274f"
+  },
+  "packet_prefix_diagnostics": {
+    "SAT-01-12-2018_0": {
+      "status_ethertype_0x0032": 47,
+      "status_ip": 9943,
+      "status_ethertype_0x0022": 6,
+      "status_ethertype_0x01c0": 4
+    },
+    "SAT-01-12-2018_01": {
+      "status_ip": 2000
+    },
+    "SAT-01-12-2018_0187": {
+      "status_ip": 2000
+    },
+    "SAT-01-12-2018_0189": {
+      "status_ip": 2000
+    },
+    "SAT-01-12-2018_0191": {
+      "status_ip": 2000
+    },
+    "SAT-01-12-2018_0197": {
+      "status_ip": 2000,
+      "fragmented_ipv4_including_first": 1758,
+      "noninitial_fragment_no_ports": 1165,
+      "TCP_UDP_missing_transport": 1165
+    },
+    "SAT-01-12-2018_0249": {
+      "status_ip": 2000,
+      "fragmented_ipv4_including_first": 1908,
+      "noninitial_fragment_no_ports": 1259,
+      "TCP_UDP_missing_transport": 1259
+    }
+  },
+  "disk_now": {
+    "total": 510923894784,
+    "used": 437768409088,
+    "free": 73155485696
+  },
+  "revision_output_bytes": 3238918,
+  "pilot_output_bytes": 147044
+}

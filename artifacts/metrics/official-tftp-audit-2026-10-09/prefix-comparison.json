@@ -1,0 +1,104 @@
+{
+  "comparison": "Official first 300000 rows vs combined data rows 900001-1200000, positional comparison, no sorting or timestamp conversion",
+  "counts": {
+    "rows": 300000,
+    "literal_equal_rows": 197197,
+    "metadata_equal_rows": 300000,
+    "all_values_equal_after_decimal_format_normalization_rows": 229699,
+    "different_value_cells": 121218,
+    "different_text_equal_decimal_cells": 33966
+  },
+  "prefix_original_labels": {
+    "TFTP": 299129,
+    "BENIGN": 871
+  },
+  "differing_columns": {
+    "Flow Packets/s": 39016,
+    "Fwd Packets/s": 5638,
+    "Bwd Packets/s": 2372,
+    "Flow IAT Mean": 21875,
+    "Fwd IAT Mean": 21903,
+    "Flow IAT Std": 13674,
+    "Fwd IAT Std": 12671,
+    "Flow Bytes/s": 37564,
+    "Idle Std": 11,
+    "Bwd IAT Mean": 39,
+    "Bwd IAT Std": 48,
+    "Fwd Packet Length Std": 81,
+    "Packet Length Std": 129,
+    "Packet Length Variance": 50,
+    "Active Std": 6,
+    "Packet Length Mean": 39,
+    "Bwd Packet Length Std": 13,
+    "Average Packet Size": 16,
+    "Avg Fwd Segment Size": 13,
+    "Idle Mean": 1,
+    "Fwd Packet Length Mean": 8,
+    "Bwd Packet Length Mean": 8,
+    "Avg Bwd Segment Size": 8,
+    "Active Mean": 1
+  },
+  "non_equal_decimal_examples": [
+    {
+      "official_data_row": 3,
+      "column": "Flow Packets/s",
+      "official": "0.33777404875227957",
+      "combined": "0.3377740487522795"
+    },
+    {
+      "official_data_row": 6,
+      "column": "Flow Packets/s",
+      "official": "41666.666666666664",
+      "combined": "41666.66666666666"
+    },
+    {
+      "official_data_row": 7,
+      "column": "Flow Packets/s",
+      "official": "0.33778414613487956",
+      "combined": "0.3377841461348795"
+    },
+    {
+      "official_data_row": 35,
+      "column": "Fwd Packets/s",
+      "official": "0.26707268837237624",
+      "combined": "0.2670726883723762"
+    },
+    {
+      "official_data_row": 35,
+      "column": "Bwd Packets/s",
+      "official": "0.13353634418618812",
+      "combined": "0.1335363441861881"
+    },
+    {
+      "official_data_row": 40,
+      "column": "Flow Packets/s",
+      "official": "41666.666666666664",
+      "combined": "41666.66666666666"
+    },
+    {
+      "official_data_row": 43,
+      "column": "Flow Packets/s",
+      "official": "0.30657376153205945",
+      "combined": "0.3065737615320594"
+    },
+    {
+      "official_data_row": 43,
+      "column": "Fwd Packets/s",
+      "official": "0.30657376153205945",
+      "combined": "0.3065737615320594"
+    },
+    {
+      "official_data_row": 44,
+      "column": "Flow IAT Mean",
+      "official": "1027919.3333333331",
+      "combined": "1027919.3333333333"
+    },
+    {
+      "official_data_row": 44,
+      "column": "Fwd IAT Mean",
+      "official": "1027919.3333333331",
+      "combined": "1027919.3333333333"
+    }
+  ],
+  "limitation": "Decimal-normalization equality is a separate diagnostic; differences may include rounding. Identity/metadata equality does not prove all numeric values identical or establish preprocessing history."
+}

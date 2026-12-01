@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://adaptive-ddos.local/contracts/v1/enforcement-command.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "command_id", "verdict_id", "target", "action", "expires_at"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "command_id": {"type": "string", "minLength": 1},
+    "verdict_id": {"type": "string", "minLength": 1},
+    "target": {"type": "string", "minLength": 1},
+    "action": {"enum": ["allow", "rate_limit", "challenge", "xdp_drop", "upstream_blackhole"]},
+    "expires_at": {"type": "string", "format": "date-time"},
+    "parameters": {"type": "object"}
+  }
+}

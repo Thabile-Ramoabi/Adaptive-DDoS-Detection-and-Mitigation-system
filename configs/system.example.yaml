@@ -1,0 +1,6 @@
+app_environment: development
+observation_window_ms: null
+topology:
+  tier2_border: [border-a, border-b]
+  tier3_internal: [internal-c, internal-d, internal-e]
+  tier1_upstream: isp-upstream

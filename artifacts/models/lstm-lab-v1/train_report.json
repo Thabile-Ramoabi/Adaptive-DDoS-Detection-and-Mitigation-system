@@ -1,0 +1,63 @@
+{
+  "best_val_auc": 1.0,
+  "train_sequences": 2770,
+  "val_sequences": 2922,
+  "train_attack": 690,
+  "train_benign": 2080,
+  "val_attack": 591,
+  "val_benign": 2331,
+  "hidden_size": 64,
+  "epochs_run": 8,
+  "sequence_length": 40,
+  "n_features": 30,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.256349,
+      "val_auc": 1.0,
+      "elapsed_s": 1.06
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.044454,
+      "val_auc": 1.0,
+      "elapsed_s": 0.98
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.016661,
+      "val_auc": 1.0,
+      "elapsed_s": 1.03
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.009247,
+      "val_auc": 1.0,
+      "elapsed_s": 1.0
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.006134,
+      "val_auc": 1.0,
+      "elapsed_s": 1.0
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.00438,
+      "val_auc": 1.0,
+      "elapsed_s": 1.02
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.003343,
+      "val_auc": 1.0,
+      "elapsed_s": 1.09
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.002658,
+      "val_auc": 1.0,
+      "elapsed_s": 1.03
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "input_sha256": "5208b103bae6229b97bf0cc7d5538060b063aecb048c3f6564f5037d9c8d7506",
+  "training_sample_index_sha256": "11fa4ac3ff489100b7285a91886c460dbd6eca6e71f6b4033660d68163134ac5",
+  "seed": 42,
+  "environment": {
+    "python": "3.14.2",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.2"
+  },
+  "model_parameters": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "class_weight": "balanced_subsample",
+    "criterion": "gini",
+    "max_depth": 20,
+    "max_features": "sqrt",
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 2,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 100,
+    "n_jobs": 2,
+    "oob_score": false,
+    "random_state": 42,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "project_target_accuracy": 0.98,
+  "target_met_on_test": false,
+  "test_contains_benign_and_attack": true,
+  "model": "RandomForestClassifier",
+  "feature_set": "without_context",
+  "feature_count": 1,
+  "features": [
+    "Flow Duration"
+  ],
+  "excluded_all_missing_features": [
+    "only_test"
+  ],
+  "input_file": "C:\\Users\\CypherTeQ\\Documents\\Projets\\adaptive-ddos\\artifacts\\metrics\\xgboost-preflight-pytest-2026-10-09\\test_training_cli_freezes_spli1\\cleaned.csv.gz",
+  "rows_total": 100,
+  "labels_original": {
+    "ATTACK": 50,
+    "BENIGN": 50
+  },
+  "target_mapping": "BENIGN -> 0; every other supplied label -> 1",
+  "time_split": {
+    "train_fraction": 0.7,
+    "validation_fraction": 0.15,
+    "test_fraction": 0.15,
+    "boundary_timestamps_utc": [
+      "2020-01-01T00:01:10+00:00",
+      "2020-01-01T00:01:25+00:00"
+    ],
+    "partitions": {
+      "train": {
+        "rows": 70,
+        "time_range_utc": {
+          "start": "2020-01-01T00:00:00+00:00",
+          "end": "2020-01-01T00:01:09+00:00"
+        },
+        "target_counts": {
+          "benign": 35,
+          "attack": 35
+        },
+        "original_label_counts": {
+          "ATTACK": 35,
+          "BENIGN": 35
+        }
+      },
+      "validation": {
+        "rows": 15,
+        "time_range_utc": {
+          "start": "2020-01-01T00:01:10+00:00",
+          "end": "2020-01-01T00:01:24+00:00"
+        },
+        "target_counts": {
+          "benign": 8,
+          "attack": 7
+        },
+        "original_label_counts": {
+          "BENIGN": 8,
+          "ATTACK": 7
+        }
+      },
+      "test": {
+        "rows": 15,
+        "time_range_utc": {
+          "start": "2020-01-01T00:01:25+00:00",
+          "end": "2020-01-01T00:01:39+00:00"
+        },
+        "target_counts": {
+          "benign": 7,
+          "attack": 8
+        },
+        "original_label_counts": {
+          "ATTACK": 8,
+          "BENIGN": 7
+        }
+      }
+    }
+  },
+  "training_sample": {
+    "max_rows_per_original_label": 25000,
+    "rows_used": 70,
+    "rows_by_original_label": {
+      "ATTACK": 35,
+      "BENIGN": 35
+    }
+  },
+  "validation_metrics_at_threshold_0_5": {
+    "accuracy": 0.5333333333333333,
+    "attack_recall": 0.0,
+    "false_positive_rate": 0.0,
+    "benign_recall": 1.0,
+    "macro_f1": 0.34782608695652173,
+    "confusion_matrix": [
+      [
+        8,
+        0
+      ],
+      [
+        7,
+        0
+      ]
+    ],
+    "support": {
+      "benign": 8,
+      "attack": 7
+    },
+    "roc_auc": 0.5
+  },
+  "test_metrics_at_threshold_0_5": {
+    "accuracy": 0.4666666666666667,
+    "attack_recall": 0.0,
+    "false_positive_rate": 0.0,
+    "benign_recall": 1.0,
+    "macro_f1": 0.3181818181818182,
+    "confusion_matrix": [
+      [
+        7,
+        0
+      ],
+      [
+        8,
+        0
+      ]
+    ],
+    "support": {
+      "benign": 7,
+      "attack": 8
+    },
+    "roc_auc": 0.5
+  },
+  "attack_recall_by_original_label_test": {
+    "ATTACK": 0.0
+  },
+  "threshold": 0.5,
+  "notes": [
+    "The 98% accuracy is a project target, not a guarantee.",
+    "Test rows retain their natural distribution and were not resampled.",
+    "Timestamp, flow IDs, and raw IP addresses were not model inputs.",
+    "Validation is reported separately; the initial threshold is fixed at 0.5.",
+    "The 98% target is not counted as met unless the test partition contains both classes.",
+    "This model uses offline CSV features; live feature parity is not asserted.",
+    "Naive source timestamps are assigned UTC for ordering only; source timezone is unverified.",
+    "All-missing features are identified on the training sample only."
+  ]
+}

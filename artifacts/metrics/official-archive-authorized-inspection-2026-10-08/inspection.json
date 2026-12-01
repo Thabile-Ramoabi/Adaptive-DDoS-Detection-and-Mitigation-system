@@ -1,0 +1,63 @@
+{
+  "checkedAt": "2026-10-08T14:02:50.471Z",
+  "registration": {
+    "status": 200,
+    "ok": true,
+    "message": "Thanks! Registration complete. Please choose the files you want to download."
+  },
+  "requests": [
+    {
+      "url": "https://cicresearch.ca//CICDataset/CICDDoS2019/download.php?file=CSVs%2FCSV-01-12.zip",
+      "method": "HEAD",
+      "status": 200,
+      "headers": {
+        "content-type": "application/octet-stream",
+        "content-disposition": "attachment; filename=\"CSV-01-12.zip\"",
+        "server": "Apache/2.4.41 (Ubuntu)",
+        "cache-control": "no-store, no-cache, must-revalidate, max-age=0"
+      }
+    },
+    {
+      "url": "https://cicresearch.ca//CICDataset/CICDDoS2019/download.php?file=CSVs%2FCSV-01-12.zip",
+      "method": "GET",
+      "status": 200,
+      "headers": {
+        "content-type": "application/octet-stream",
+        "content-disposition": "attachment; filename=\"CSV-01-12.zip\"",
+        "server": "Apache/2.4.41 (Ubuntu)",
+        "cache-control": "no-store, no-cache, must-revalidate, max-age=0"
+      }
+    },
+    {
+      "url": "https://cicresearch.ca//CICDataset/CICDDoS2019/download.php?file=CSVs%2FCSV-03-11.zip",
+      "method": "HEAD",
+      "status": 200,
+      "headers": {
+        "content-type": "application/octet-stream",
+        "content-disposition": "attachment; filename=\"CSV-03-11.zip\"",
+        "server": "Apache/2.4.41 (Ubuntu)",
+        "cache-control": "no-store, no-cache, must-revalidate, max-age=0"
+      }
+    },
+    {
+      "url": "https://cicresearch.ca//CICDataset/CICDDoS2019/download.php?file=CSVs%2FCSV-03-11.zip",
+      "method": "GET",
+      "status": 200,
+      "headers": {
+        "content-type": "application/octet-stream",
+        "content-disposition": "attachment; filename=\"CSV-03-11.zip\"",
+        "server": "Apache/2.4.41 (Ubuntu)",
+        "cache-control": "no-store, no-cache, must-revalidate, max-age=0"
+      }
+    }
+  ],
+  "redirectsObserved": 0,
+  "rangeResult": "Range bytes=0-0 ignored: HTTP 200; bodies cancelled without consuming archive payload",
+  "archiveSizes": null,
+  "remoteListing": "unavailable through tested endpoints",
+  "disk": {
+    "total": 510923894784,
+    "used": 447996608512,
+    "free": 62927286272
+  }
+}

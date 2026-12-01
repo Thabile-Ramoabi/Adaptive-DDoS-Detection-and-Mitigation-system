@@ -1,0 +1,591 @@
+{
+  "packet_limit": 10000,
+  "NTP_row_limit": 10000,
+  "counts": {
+    "UNIQUE_EXACT_START": 603,
+    "UNIQUE_INTERVAL_CANDIDATE": 9186,
+    "UNMATCHED_BOUNDED_SEARCH": 64,
+    "AMBIGUOUS_REPEATED_OR_OVERLAPPING_TUPLE": 6
+  },
+  "protected_UDP_BENIGN_source_annotations": [
+    {
+      "packet": {
+        "ordinal": 9476,
+        "timestamp_ns": 1543670315004764000,
+        "status": "ip",
+        "source": "192.168.50.1",
+        "destination": "192.168.50.255",
+        "protocol": 17,
+        "source_port": 8612,
+        "destination_port": 8612,
+        "ip_declared_length_bytes": 44,
+        "fragmented": false
+      },
+      "flow": {
+        "row_1based": 556,
+        "raw_start": "2018-12-01 09:18:35.004764",
+        "start_coordinate_ns": 1543655915004764000,
+        "duration_us_hypothesis": 6825898,
+        "source_label": "BENIGN",
+        "source": "192.168.50.1",
+        "source_port": 8612,
+        "destination": "192.168.50.255",
+        "destination_port": 8612,
+        "protocol": 17
+      },
+      "status": "UNIQUE_EXACT_START"
+    },
+    {
+      "packet": {
+        "ordinal": 9477,
+        "timestamp_ns": 1543670315004773000,
+        "status": "ip",
+        "source": "192.168.50.1",
+        "destination": "192.168.50.255",
+        "protocol": 17,
+        "source_port": 8612,
+        "destination_port": 8610,
+        "ip_declared_length_bytes": 44,
+        "fragmented": false
+      },
+      "flow": {
+        "row_1based": 557,
+        "raw_start": "2018-12-01 09:18:35.004773",
+        "start_coordinate_ns": 1543655915004773000,
+        "duration_us_hypothesis": 6825898,
+        "source_label": "BENIGN",
+        "source": "192.168.50.1",
+        "source_port": 8612,
+        "destination": "192.168.50.255",
+        "destination_port": 8610,
+        "protocol": 17
+      },
+      "status": "UNIQUE_EXACT_START"
+    },
+    {
+      "packet": {
+        "ordinal": 9478,
+        "timestamp_ns": 1543670315004776000,
+        "status": "ip",
+        "source": "192.168.50.1",
+        "destination": "192.168.50.255",
+        "protocol": 17,
+        "source_port": 8612,
+        "destination_port": 8612,
+        "ip_declared_length_bytes": 44,
+        "fragmented": false
+      },
+      "flow": {
+        "row_1based": 556,
+        "raw_start": "2018-12-01 09:18:35.004764",
+        "start_coordinate_ns": 1543655915004764000,
+        "duration_us_hypothesis": 6825898,
+        "source_label": "BENIGN",
+        "source": "192.168.50.1",
+        "source_port": 8612,
+        "destination": "192.168.50.255",
+        "destination_port": 8612,
+        "protocol": 17
+      },
+      "status": "UNIQUE_INTERVAL_CANDIDATE"
+    },
+    {
+      "packet": {
+        "ordinal": 9479,
+        "timestamp_ns": 1543670315004779000,
+        "status": "ip",
+        "source": "192.168.50.1",
+        "destination": "192.168.50.255",
+        "protocol": 17,
+        "source_port": 8612,
+        "destination_port": 8612,
+        "ip_declared_length_bytes": 44,
+        "fragmented": false
+      },
+      "flow": {
+        "row_1based": 556,
+        "raw_start": "2018-12-01 09:18:35.004764",
+        "start_coordinate_ns": 1543655915004764000,
+        "duration_us_hypothesis": 6825898,
+        "source_label": "BENIGN",
+        "source": "192.168.50.1",
+        "source_port": 8612,
+        "destination": "192.168.50.255",
+        "destination_port": 8612,
+        "protocol": 17
+      },
+      "status": "UNIQUE_INTERVAL_CANDIDATE"
+    },
+    {
+      "packet": {
+        "ordinal": 9480,
+        "timestamp_ns": 1543670315004781000,
+        "status": "ip",
+        "source": "192.168.50.1",
+        "destination": "192.168.50.255",
+        "protocol": 17,
+        "source_port": 8612,
+        "destination_port": 8612,
+        "ip_declared_length_bytes": 44,
+        "fragmented": false
+      },
+      "flow": {
+        "row_1based": 556,
+        "raw_start": "2018-12-01 09:18:35.004764",
+        "start_coordinate_ns": 1543655915004764000,
+        "duration_us_hypothesis": 6825898,
+        "source_label": "BENIGN",
+        "source": "192.168.50.1",
+        "source_port": 8612,
+        "destination": "192.168.50.255",
+        "destination_port": 8612,
+        "protocol": 17
+      },
+      "status": "UNIQUE_INTERVAL_CANDIDATE"
+    },
+    {
+      "packet": {
+        "ordinal": 9481,
+        "timestamp_ns": 1543670315004783000,
+        "status": "ip",
+        "source": "192.168.50.1",
+        "destination": "192.168.50.255",
+        "protocol": 17,
+        "source_port": 8612,
+        "destination_port": 8610,
+        "ip_declared_length_bytes": 44,
+        "fragmented": false
+      },
+      "flow": {
+        "row_1based": 557,
+        "raw_start": "2018-12-01 09:18:35.004773",
+        "start_coordinate_ns": 1543655915004773000,
+        "duration_us_hypothesis": 6825898,
+        "source_label": "BENIGN",
+        "source": "192.168.50.1",
+        "source_port": 8612,
+        "destination": "192.168.50.255",
+        "destination_port": 8610,
+        "protocol": 17
+      },
+      "status": "UNIQUE_INTERVAL_CANDIDATE"
+    },
+    {
+      "packet": {
+        "ordinal": 9482,
+        "timestamp_ns": 1543670315004785000,
+        "status": "ip",
+        "source": "192.168.50.1",
+        "destination": "192.168.50.255",
+        "protocol": 17,
+        "source_port": 8612,
+        "destination_port": 8610,
+        "ip_declared_length_bytes": 44,
+        "fragmented": false
+      },
+      "flow": {
+        "row_1based": 557,
+        "raw_start": "2018-12-01 09:18:35.004773",
+        "start_coordinate_ns": 1543655915004773000,
+        "duration_us_hypothesis": 6825898,
+        "source_label": "BENIGN",
+        "source": "192.168.50.1",
+        "source_port": 8612,
+        "destination": "192.168.50.255",
+        "destination_port": 8610,
+        "protocol": 17
+      },
+      "status": "UNIQUE_INTERVAL_CANDIDATE"
+    },
+    {
+      "packet": {
+        "ordinal": 9483,
+        "timestamp_ns": 1543670315004787000,
+        "status": "ip",
+        "source": "192.168.50.1",
+        "destination": "192.168.50.255",
+        "protocol": 17,
+        "source_port": 8612,
+        "destination_port": 8610,
+        "ip_declared_length_bytes": 44,
+        "fragmented": false
+      },
+      "flow": {
+        "row_1based": 557,
+        "raw_start": "2018-12-01 09:18:35.004773",
+        "start_coordinate_ns": 1543655915004773000,
+        "duration_us_hypothesis": 6825898,
+        "source_label": "BENIGN",
+        "source": "192.168.50.1",
+        "source_port": 8612,
+        "destination": "192.168.50.255",
+        "destination_port": 8610,
+        "protocol": 17
+      },
+      "status": "UNIQUE_INTERVAL_CANDIDATE"
+    },
+    {
+      "packet": {
+        "ordinal": 9492,
+        "timestamp_ns": 1543670315014896000,
+        "status": "ip",
+        "source": "192.168.50.1",
+        "destination": "192.168.50.255",
+        "protocol": 17,
+        "source_port": 8612,
+        "destination_port": 8612,
+        "ip_declared_length_bytes": 44,
+        "fragmented": false
+      },
+      "flow": {
+        "row_1based": 556,
+        "raw_start": "2018-12-01 09:18:35.004764",
+        "start_coordinate_ns": 1543655915004764000,
+        "duration_us_hypothesis": 6825898,
+        "source_label": "BENIGN",
+        "source": "192.168.50.1",
+        "source_port": 8612,
+        "destination": "192.168.50.255",
+        "destination_port": 8612,
+        "protocol": 17
+      },
+      "status": "UNIQUE_INTERVAL_CANDIDATE"
+    },
+    {
+      "packet": {
+        "ordinal": 9493,
+        "timestamp_ns": 1543670315014903000,
+        "status": "ip",
+        "source": "192.168.50.1",
+        "destination": "192.168.50.255",
+        "protocol": 17,
+        "source_port": 8612,
+        "destination_port": 8610,
+        "ip_declared_length_bytes": 44,
+        "fragmented": false
+      },
+      "flow": {
+        "row_1based": 557,
+        "raw_start": "2018-12-01 09:18:35.004773",
+        "start_coordinate_ns": 1543655915004773000,
+        "duration_us_hypothesis": 6825898,
+        "source_label": "BENIGN",
+        "source": "192.168.50.1",
+        "source_port": 8612,
+        "destination": "192.168.50.255",
+        "destination_port": 8610,
+        "protocol": 17
+      },
+      "status": "UNIQUE_INTERVAL_CANDIDATE"
+    },
+    {
+      "packet": {
+        "ordinal": 9494,
+        "timestamp_ns": 1543670315014905000,
+        "status": "ip",
+        "source": "192.168.50.1",
+        "destination": "192.168.50.255",
+        "protocol": 17,
+        "source_port": 8612,
+        "destination_port": 8612,
+        "ip_declared_length_bytes": 44,
+        "fragmented": false
+      },
+      "flow": {
+        "row_1based": 556,
+        "raw_start": "2018-12-01 09:18:35.004764",
+        "start_coordinate_ns": 1543655915004764000,
+        "duration_us_hypothesis": 6825898,
+        "source_label": "BENIGN",
+        "source": "192.168.50.1",
+        "source_port": 8612,
+        "destination": "192.168.50.255",
+        "destination_port": 8612,
+        "protocol": 17
+      },
+      "status": "UNIQUE_INTERVAL_CANDIDATE"
+    },
+    {
+      "packet": {
+        "ordinal": 9495,
+        "timestamp_ns": 1543670315014909000,
+        "status": "ip",
+        "source": "192.168.50.1",
+        "destination": "192.168.50.255",
+        "protocol": 17,
+        "source_port": 8612,
+        "destination_port": 8612,
+        "ip_declared_length_bytes": 44,
+        "fragmented": false
+      },
+      "flow": {
+        "row_1based": 556,
+        "raw_start": "2018-12-01 09:18:35.004764",
+        "start_coordinate_ns": 1543655915004764000,
+        "duration_us_hypothesis": 6825898,
+        "source_label": "BENIGN",
+        "source": "192.168.50.1",
+        "source_port": 8612,
+        "destination": "192.168.50.255",
+        "destination_port": 8612,
+        "protocol": 17
+      },
+      "status": "UNIQUE_INTERVAL_CANDIDATE"
+    }
+  ],
+  "ambiguous_cases": [
+    {
+      "packet": {
+        "ordinal": 2701,
+        "timestamp_ns": 1543670254873012000,
+        "status": "ip",
+        "source": "192.168.50.1",
+        "destination": "172.16.0.5",
+        "protocol": 6,
+        "source_port": 80,
+        "destination_port": 49691,
+        "tcp_flags": 17,
+        "ip_declared_length_bytes": 52,
+        "fragmented": false
+      },
+      "flow_candidates": [
+        {
+          "row_1based": 30,
+          "raw_start": "2018-12-01 09:17:29.195244",
+          "start_coordinate_ns": 1543655849195244000,
+          "duration_us_hypothesis": 5677768,
+          "source_label": "DrDoS_NTP",
+          "source": "172.16.0.5",
+          "source_port": 49691,
+          "destination": "192.168.50.1",
+          "destination_port": 80,
+          "protocol": 6
+        },
+        {
+          "row_1based": 153,
+          "raw_start": "2018-12-01 09:17:34.873012",
+          "start_coordinate_ns": 1543655854873012000,
+          "duration_us_hypothesis": 102,
+          "source_label": "DrDoS_NTP",
+          "source": "192.168.50.1",
+          "source_port": 80,
+          "destination": "172.16.0.5",
+          "destination_port": 49691,
+          "protocol": 6
+        }
+      ],
+      "status": "AMBIGUOUS_REPEATED_OR_OVERLAPPING_TUPLE"
+    },
+    {
+      "packet": {
+        "ordinal": 2702,
+        "timestamp_ns": 1543670254873012000,
+        "status": "ip",
+        "source": "192.168.50.1",
+        "destination": "172.16.0.5",
+        "protocol": 6,
+        "source_port": 80,
+        "destination_port": 49691,
+        "tcp_flags": 17,
+        "ip_declared_length_bytes": 52,
+        "fragmented": false
+      },
+      "flow_candidates": [
+        {
+          "row_1based": 30,
+          "raw_start": "2018-12-01 09:17:29.195244",
+          "start_coordinate_ns": 1543655849195244000,
+          "duration_us_hypothesis": 5677768,
+          "source_label": "DrDoS_NTP",
+          "source": "172.16.0.5",
+          "source_port": 49691,
+          "destination": "192.168.50.1",
+          "destination_port": 80,
+          "protocol": 6
+        },
+        {
+          "row_1based": 153,
+          "raw_start": "2018-12-01 09:17:34.873012",
+          "start_coordinate_ns": 1543655854873012000,
+          "duration_us_hypothesis": 102,
+          "source_label": "DrDoS_NTP",
+          "source": "192.168.50.1",
+          "source_port": 80,
+          "destination": "172.16.0.5",
+          "destination_port": 49691,
+          "protocol": 6
+        }
+      ],
+      "status": "AMBIGUOUS_REPEATED_OR_OVERLAPPING_TUPLE"
+    },
+    {
+      "packet": {
+        "ordinal": 6671,
+        "timestamp_ns": 1543670282612912000,
+        "status": "ip",
+        "source": "23.194.142.4",
+        "destination": "192.168.50.7",
+        "protocol": 6,
+        "source_port": 443,
+        "destination_port": 50464,
+        "tcp_flags": 17,
+        "ip_declared_length_bytes": 40,
+        "fragmented": false
+      },
+      "flow_candidates": [
+        {
+          "row_1based": 309,
+          "raw_start": "2018-12-01 09:18:02.612908",
+          "start_coordinate_ns": 1543655882612908000,
+          "duration_us_hypothesis": 4,
+          "source_label": "BENIGN",
+          "source": "23.194.142.4",
+          "source_port": 443,
+          "destination": "192.168.50.7",
+          "destination_port": 50464,
+          "protocol": 6
+        },
+        {
+          "row_1based": 310,
+          "raw_start": "2018-12-01 09:18:02.612912",
+          "start_coordinate_ns": 1543655882612912000,
+          "duration_us_hypothesis": 100,
+          "source_label": "BENIGN",
+          "source": "23.194.142.4",
+          "source_port": 443,
+          "destination": "192.168.50.7",
+          "destination_port": 50464,
+          "protocol": 6
+        }
+      ],
+      "status": "AMBIGUOUS_REPEATED_OR_OVERLAPPING_TUPLE"
+    },
+    {
+      "packet": {
+        "ordinal": 6672,
+        "timestamp_ns": 1543670282612912000,
+        "status": "ip",
+        "source": "23.194.142.4",
+        "destination": "192.168.50.7",
+        "protocol": 6,
+        "source_port": 443,
+        "destination_port": 50464,
+        "tcp_flags": 17,
+        "ip_declared_length_bytes": 40,
+        "fragmented": false
+      },
+      "flow_candidates": [
+        {
+          "row_1based": 309,
+          "raw_start": "2018-12-01 09:18:02.612908",
+          "start_coordinate_ns": 1543655882612908000,
+          "duration_us_hypothesis": 4,
+          "source_label": "BENIGN",
+          "source": "23.194.142.4",
+          "source_port": 443,
+          "destination": "192.168.50.7",
+          "destination_port": 50464,
+          "protocol": 6
+        },
+        {
+          "row_1based": 310,
+          "raw_start": "2018-12-01 09:18:02.612912",
+          "start_coordinate_ns": 1543655882612912000,
+          "duration_us_hypothesis": 100,
+          "source_label": "BENIGN",
+          "source": "23.194.142.4",
+          "source_port": 443,
+          "destination": "192.168.50.7",
+          "destination_port": 50464,
+          "protocol": 6
+        }
+      ],
+      "status": "AMBIGUOUS_REPEATED_OR_OVERLAPPING_TUPLE"
+    },
+    {
+      "packet": {
+        "ordinal": 6677,
+        "timestamp_ns": 1543670282616255000,
+        "status": "ip",
+        "source": "104.88.102.115",
+        "destination": "192.168.50.7",
+        "protocol": 6,
+        "source_port": 443,
+        "destination_port": 50468,
+        "tcp_flags": 17,
+        "ip_declared_length_bytes": 40,
+        "fragmented": false
+      },
+      "flow_candidates": [
+        {
+          "row_1based": 311,
+          "raw_start": "2018-12-01 09:18:02.616251",
+          "start_coordinate_ns": 1543655882616251000,
+          "duration_us_hypothesis": 4,
+          "source_label": "BENIGN",
+          "source": "104.88.102.115",
+          "source_port": 443,
+          "destination": "192.168.50.7",
+          "destination_port": 50468,
+          "protocol": 6
+        },
+        {
+          "row_1based": 312,
+          "raw_start": "2018-12-01 09:18:02.616255",
+          "start_coordinate_ns": 1543655882616255000,
+          "duration_us_hypothesis": 62,
+          "source_label": "BENIGN",
+          "source": "104.88.102.115",
+          "source_port": 443,
+          "destination": "192.168.50.7",
+          "destination_port": 50468,
+          "protocol": 6
+        }
+      ],
+      "status": "AMBIGUOUS_REPEATED_OR_OVERLAPPING_TUPLE"
+    },
+    {
+      "packet": {
+        "ordinal": 6678,
+        "timestamp_ns": 1543670282616255000,
+        "status": "ip",
+        "source": "104.88.102.115",
+        "destination": "192.168.50.7",
+        "protocol": 6,
+        "source_port": 443,
+        "destination_port": 50468,
+        "tcp_flags": 17,
+        "ip_declared_length_bytes": 40,
+        "fragmented": false
+      },
+      "flow_candidates": [
+        {
+          "row_1based": 311,
+          "raw_start": "2018-12-01 09:18:02.616251",
+          "start_coordinate_ns": 1543655882616251000,
+          "duration_us_hypothesis": 4,
+          "source_label": "BENIGN",
+          "source": "104.88.102.115",
+          "source_port": 443,
+          "destination": "192.168.50.7",
+          "destination_port": 50468,
+          "protocol": 6
+        },
+        {
+          "row_1based": 312,
+          "raw_start": "2018-12-01 09:18:02.616255",
+          "start_coordinate_ns": 1543655882616255000,
+          "duration_us_hypothesis": 62,
+          "source_label": "BENIGN",
+          "source": "104.88.102.115",
+          "source_port": 443,
+          "destination": "192.168.50.7",
+          "destination_port": 50468,
+          "protocol": 6
+        }
+      ],
+      "status": "AMBIGUOUS_REPEATED_OR_OVERLAPPING_TUPLE"
+    }
+  ],
+  "bin_labels": "UNKNOWN; source annotations only; bounded search not a label transfer"
+}
