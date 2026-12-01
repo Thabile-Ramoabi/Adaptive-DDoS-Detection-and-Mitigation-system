@@ -41,3 +41,6 @@ artifacts/**/*.log
 *.key
 *.pem
 *.wg
+
+# Windows path artefacts that leaked into the working tree
+%SystemDrive%/
