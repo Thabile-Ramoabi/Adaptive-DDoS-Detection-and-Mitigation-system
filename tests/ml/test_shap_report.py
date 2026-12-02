@@ -196,8 +196,9 @@ class TestSha256File:
 # ===========================================================================
 
 class TestSave:
-    def test_round_trip_dict(self):
+    def test_round_trip_dict(self, monkeypatch):
         with tempfile.TemporaryDirectory() as td:
+            monkeypatch.setattr(shap_report, "ROOT", Path(td))
             obj = {"key": [1, 2, 3], "nested": {"a": 0.5}}
             p = Path(td) / "out.json"
             save(p, obj)
@@ -205,14 +206,16 @@ class TestSave:
             loaded = json.loads(p.read_text())
             assert loaded == obj
 
-    def test_creates_parent_dirs(self):
+    def test_creates_parent_dirs(self, monkeypatch):
         with tempfile.TemporaryDirectory() as td:
+            monkeypatch.setattr(shap_report, "ROOT", Path(td))
             p = Path(td) / "deep" / "nested" / "out.json"
             save(p, {"x": 1})
             assert p.exists()
 
-    def test_overwrites_existing(self):
+    def test_overwrites_existing(self, monkeypatch):
         with tempfile.TemporaryDirectory() as td:
+            monkeypatch.setattr(shap_report, "ROOT", Path(td))
             p = Path(td) / "out.json"
             save(p, {"v": 1})
             save(p, {"v": 2})

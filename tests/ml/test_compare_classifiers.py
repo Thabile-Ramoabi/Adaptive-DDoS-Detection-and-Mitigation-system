@@ -301,12 +301,15 @@ class TestBuildComparisonTable:
     def _make_result(self, name, recall=0.9, fpr=0.005, f1=0.85):
         return {
             "model": name,
-            "attack_recall": recall,
-            "false_positive_rate": fpr,
-            "f1": f1,
-            "roc_auc": 0.98,
-            "pr_auc": 0.95,
-            "accuracy": 0.99,
+            "metrics": {
+                "attack_recall": recall,
+                "false_positive_rate": fpr,
+                "f1": f1,
+                "roc_auc": 0.98,
+                "pr_auc": 0.95,
+                "accuracy": 0.99,
+                "precision": 0.9,
+            },
             "latency": {"median_ms": 5.0, "ms_per_sequence": 0.005},
         }
 
@@ -343,12 +346,15 @@ class TestComparisonSvg:
         def _make_result(name, recall, fpr):
             return {
                 "model": name,
-                "attack_recall": recall,
-                "false_positive_rate": fpr,
-                "f1": 0.9,
-                "roc_auc": 0.98,
-                "pr_auc": 0.95,
-                "accuracy": 0.99,
+                "metrics": {
+                    "attack_recall": recall,
+                    "false_positive_rate": fpr,
+                    "f1": 0.9,
+                    "roc_auc": 0.98,
+                    "pr_auc": 0.95,
+                    "accuracy": 0.99,
+                    "precision": 0.9,
+                },
                 "latency": {"median_ms": 5.0, "ms_per_sequence": 0.005},
             }
         results = [
