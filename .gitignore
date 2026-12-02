@@ -44,3 +44,4 @@ artifacts/**/*.log
 
 # Windows path artefacts that leaked into the working tree
 %SystemDrive%/
+.pytest_tmp/

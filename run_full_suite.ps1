@@ -31,7 +31,8 @@ if ($missing.Count -gt 0) {
 
 Write-Host "Running full test suite (all tests/ml/ files)..." -ForegroundColor Cyan
 
-& $python -m pytest tests/ml/ -v --tb=short --continue-on-collection-errors 2>&1 | Tee-Object -FilePath $results
+# Use a local basetemp to avoid Windows Temp folder permission issues (WinError 5)
+& $python -m pytest tests/ml/ -v --tb=short --continue-on-collection-errors --basetemp=.pytest_tmp 2>&1 | Tee-Object -FilePath $results
 
 $exitCode = $LASTEXITCODE
 Write-Host ""
