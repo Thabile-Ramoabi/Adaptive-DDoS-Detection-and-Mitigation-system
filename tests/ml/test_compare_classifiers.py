@@ -255,8 +255,16 @@ class TestBenchmarkLatency:
         X = self._make_X()
         result = benchmark_latency(lambda x: np.zeros(len(x)), X, n_repeats=3, batch_size=50)
         for k in ("batch_size", "median_ms", "min_ms", "max_ms",
-                  "n_repeats", "ms_per_sequence"):
+                  "n_repeats", "ms_per_sequence",
+                  "cpu_model", "python_version", "numpy_version"):
             assert k in result
+
+    def test_environment_fields_are_strings(self):
+        X = self._make_X()
+        result = benchmark_latency(lambda x: np.zeros(len(x)), X, n_repeats=2, batch_size=20)
+        assert isinstance(result["cpu_model"], str) and result["cpu_model"]
+        assert isinstance(result["python_version"], str) and result["python_version"]
+        assert isinstance(result["numpy_version"], str) and result["numpy_version"]
 
     def test_batch_size_passthrough(self):
         X = self._make_X(n=200)

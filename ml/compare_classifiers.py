@@ -33,6 +33,7 @@ import argparse
 import hashlib
 import importlib.util
 import json
+import platform
 import sys
 import time
 from pathlib import Path
@@ -407,6 +408,9 @@ def benchmark_latency(
         "max_ms": round(float(np.max(times_ms)), 3),
         "n_repeats": n_repeats,
         "ms_per_sequence": round(float(np.median(times_ms)) / batch_size, 4),
+        "cpu_model": platform.processor() or platform.machine(),
+        "python_version": sys.version.split()[0],
+        "numpy_version": np.__version__,
     }
 
 
