@@ -159,32 +159,36 @@ class TestPermutationImportance:
 # ===========================================================================
 
 class TestSha256File:
-    def test_known_digest(self, tmp_path):
-        p = tmp_path / "test.bin"
-        content = b"hello world\n"
-        p.write_bytes(content)
-        expected = hashlib.sha256(content).hexdigest()
-        assert sha256_file(p) == expected
+    def test_known_digest(self):
+        with tempfile.TemporaryDirectory() as td:
+            p = Path(td) / "test.bin"
+            content = b"hello world\n"
+            p.write_bytes(content)
+            expected = hashlib.sha256(content).hexdigest()
+            assert sha256_file(p) == expected
 
-    def test_empty_file(self, tmp_path):
-        p = tmp_path / "empty.bin"
-        p.write_bytes(b"")
-        expected = hashlib.sha256(b"").hexdigest()
-        assert sha256_file(p) == expected
+    def test_empty_file(self):
+        with tempfile.TemporaryDirectory() as td:
+            p = Path(td) / "empty.bin"
+            p.write_bytes(b"")
+            expected = hashlib.sha256(b"").hexdigest()
+            assert sha256_file(p) == expected
 
-    def test_returns_string_of_64_chars(self, tmp_path):
-        p = tmp_path / "data.bin"
-        p.write_bytes(b"abc")
-        digest = sha256_file(p)
-        assert isinstance(digest, str)
-        assert len(digest) == 64
+    def test_returns_string_of_64_chars(self):
+        with tempfile.TemporaryDirectory() as td:
+            p = Path(td) / "data.bin"
+            p.write_bytes(b"abc")
+            digest = sha256_file(p)
+            assert isinstance(digest, str)
+            assert len(digest) == 64
 
-    def test_different_files_different_digests(self, tmp_path):
-        p1 = tmp_path / "a.bin"
-        p2 = tmp_path / "b.bin"
-        p1.write_bytes(b"aaa")
-        p2.write_bytes(b"bbb")
-        assert sha256_file(p1) != sha256_file(p2)
+    def test_different_files_different_digests(self):
+        with tempfile.TemporaryDirectory() as td:
+            p1 = Path(td) / "a.bin"
+            p2 = Path(td) / "b.bin"
+            p1.write_bytes(b"aaa")
+            p2.write_bytes(b"bbb")
+            assert sha256_file(p1) != sha256_file(p2)
 
 
 # ===========================================================================
@@ -192,25 +196,28 @@ class TestSha256File:
 # ===========================================================================
 
 class TestSave:
-    def test_round_trip_dict(self, tmp_path):
-        obj = {"key": [1, 2, 3], "nested": {"a": 0.5}}
-        p = tmp_path / "out.json"
-        save(p, obj)
-        assert p.exists()
-        loaded = json.loads(p.read_text())
-        assert loaded == obj
+    def test_round_trip_dict(self):
+        with tempfile.TemporaryDirectory() as td:
+            obj = {"key": [1, 2, 3], "nested": {"a": 0.5}}
+            p = Path(td) / "out.json"
+            save(p, obj)
+            assert p.exists()
+            loaded = json.loads(p.read_text())
+            assert loaded == obj
 
-    def test_creates_parent_dirs(self, tmp_path):
-        p = tmp_path / "deep" / "nested" / "out.json"
-        save(p, {"x": 1})
-        assert p.exists()
+    def test_creates_parent_dirs(self):
+        with tempfile.TemporaryDirectory() as td:
+            p = Path(td) / "deep" / "nested" / "out.json"
+            save(p, {"x": 1})
+            assert p.exists()
 
-    def test_overwrites_existing(self, tmp_path):
-        p = tmp_path / "out.json"
-        save(p, {"v": 1})
-        save(p, {"v": 2})
-        loaded = json.loads(p.read_text())
-        assert loaded["v"] == 2
+    def test_overwrites_existing(self):
+        with tempfile.TemporaryDirectory() as td:
+            p = Path(td) / "out.json"
+            save(p, {"v": 1})
+            save(p, {"v": 2})
+            loaded = json.loads(p.read_text())
+            assert loaded["v"] == 2
 
 
 # ===========================================================================

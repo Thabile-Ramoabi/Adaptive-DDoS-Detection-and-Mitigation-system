@@ -300,7 +300,7 @@ class TestBenchmarkLatency:
 class TestBuildComparisonTable:
     def _make_result(self, name, recall=0.9, fpr=0.005, f1=0.85):
         return {
-            "classifier": name,
+            "model": name,
             "attack_recall": recall,
             "false_positive_rate": fpr,
             "f1": f1,
@@ -342,7 +342,7 @@ class TestComparisonSvg:
     def _make_comparison(self):
         def _make_result(name, recall, fpr):
             return {
-                "classifier": name,
+                "model": name,
                 "attack_recall": recall,
                 "false_positive_rate": fpr,
                 "f1": 0.9,
