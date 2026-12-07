@@ -112,6 +112,27 @@ def monitor_upstream_defaults(nodes, started):
             f'on ddos-{name}\n'
         )
 
+
+def setup_rtbh(nodes):
+    """Initialize the ISP discard interface for lab-only RTBH."""
+    isp = nodes['isp']
+
+    subprocess.run(['modprobe', 'dummy'], check=True)
+
+    checked(isp, 'ip link add rtbh0 type dummy')
+    checked(isp, 'ip link set rtbh0 up')
+    checked(isp, 'ip addr add 192.0.2.2/30 dev rtbh0')
+
+    checked(
+        isp,
+        'ip neigh replace 192.0.2.1 '
+        'lladdr 02:00:00:00:00:01 '
+        'nud permanent dev rtbh0'
+    )
+
+    info('*** ISP RTBH discard interface initialized\n')
+
+
 def main():
     net = Mininet(controller=None,build=False,link=Link,autoSetMacs=False)
     started = []
@@ -135,7 +156,7 @@ def main():
             for intf in node.intfList():
                 if intf.name != 'lo':
                     checked(node,f'sysctl -qw net.ipv4.conf.{intf.name}.rp_filter=0')
-        
+
         # ISP learns server networks dynamically through BGP.
         # Internal routers C, D and E learn default routes through OSPF.
         # The multi-homed server uses D for its default return path.
@@ -150,6 +171,7 @@ def main():
             for route in entries:
                 checked(nodes[name], 'ip route replace ' + route)
 
+        setup_rtbh(nodes)
         start_frr(nodes,started)
         monitor_upstream_defaults(nodes,started)
         info('\n*** Wait ~20 seconds for OSPF and BGP convergence.\n')
@@ -158,7 +180,7 @@ def main():
         info("*** Test: py print(net.get('ddos-client').cmd('ping -c 3 10.20.3.10'))\n")
         CLI(net)
 
-    
+
     finally:
         stop_frr(started)
         net.stop()

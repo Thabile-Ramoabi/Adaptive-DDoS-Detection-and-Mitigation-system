@@ -77,11 +77,44 @@ cat > /etc/frr/ddos-isp/bgpd.conf <<'EOF'
 hostname ISP-BGP
 password zebra
 
+ip prefix-list RTBH-AUTHORIZED seq 10 permit 10.20.1.0/24 ge 32 le 32
+ip prefix-list RTBH-AUTHORIZED seq 20 permit 10.20.2.0/24 ge 32 le 32
+ip prefix-list RTBH-AUTHORIZED seq 30 permit 10.20.3.0/24 ge 32 le 32
+
+ip prefix-list NORMAL-PREFIXES seq 10 permit 10.20.1.0/24
+ip prefix-list NORMAL-PREFIXES seq 20 permit 10.20.2.0/24
+ip prefix-list NORMAL-PREFIXES seq 30 permit 10.20.3.0/24
+
+bgp community-list standard RTBH-COMMUNITY permit 65535:666
+
+route-map ISP-INBOUND permit 10
+ match ip address prefix-list RTBH-AUTHORIZED
+ match community RTBH-COMMUNITY
+ set ip next-hop 192.0.2.1
+ set community no-export additive
+exit
+
+route-map ISP-INBOUND deny 20
+ match community RTBH-COMMUNITY
+exit
+
+route-map ISP-INBOUND permit 30
+ match ip address prefix-list NORMAL-PREFIXES
+exit
+
+route-map ISP-INBOUND deny 40
+exit
+
 router bgp 65000
  bgp router-id 10.0.1.1
  no bgp ebgp-requires-policy
  neighbor 10.0.1.2 remote-as 65001
  neighbor 10.0.2.2 remote-as 65001
+
+ address-family ipv4 unicast
+  neighbor 10.0.1.2 route-map ISP-INBOUND in
+  neighbor 10.0.2.2 route-map ISP-INBOUND in
+ exit-address-family
 EOF
 
 # Border router BGP configuration (AS 65001)
@@ -99,14 +132,21 @@ for r in A B; do
 hostname Router-$r-BGP
 password zebra
 
+route-map RTBH-ORIGIN permit 10
+ set community 65535:666 additive
+exit
+
 router bgp 65001
  bgp router-id $local_ip
  no bgp ebgp-requires-policy
  neighbor $peer remote-as 65000
 
- network 10.20.1.0/24
- network 10.20.2.0/24
- network 10.20.3.0/24
+ address-family ipv4 unicast
+  neighbor $peer send-community
+  network 10.20.1.0/24
+  network 10.20.2.0/24
+  network 10.20.3.0/24
+ exit-address-family
 EOF
 
 done
