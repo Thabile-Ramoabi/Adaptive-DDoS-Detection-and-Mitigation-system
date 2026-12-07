@@ -37,8 +37,9 @@ def main():
         harness = InferenceHarness(load_model(a.weights), load_scaler(a.scaler),
                                    enable_drift=False)
     acc = BinAccumulator(protected_address=target)
-    cmd = _tcpdump_command(iface, target, a.pid)
-    cmd.insert(cmd.index("tcpdump") + 1, "-U")
+    cmd = ["mnexec", "-a", str(a.pid), "tcpdump", "-i", iface,
+           "-s", "96", "-B", "4096", "--immediate-mode", "-U",
+           "-w", "-", "host", target]
     a.log.parent.mkdir(parents=True, exist_ok=True)
     print(f"Observing {target} on {iface}; mode={a.mode}", flush=True)
     with a.log.open("w", buffering=1) as log:
