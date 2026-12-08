@@ -1,6 +1,7 @@
 """Read-only localhost dashboard for isolated routing lab telemetry."""
 import argparse
 import json
+import subprocess
 from pathlib import Path
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import urlsplit
@@ -14,7 +15,7 @@ strong{display:block;font-size:30px;margin-top:12px}small{color:#a5b4cc}canvas{w
 <p>Isolated routing lab · Protected endpoint 10.20.1.10 · Server-side observation</p>
 <div class="grid"><div class="card">Detector<strong id="mode">Waiting</strong></div><div class="card">Latest verdict<strong id="verdict">—</strong></div><div class="card">ML score<strong id="score">—</strong></div>
 <div class="card">Incoming bin rate<strong id="pps">—</strong><small>Packets/s equivalent over 50 ms</small></div><div class="card">Outgoing bin rate<strong id="out">—</strong></div><div class="card">Telemetry freshness<strong id="fresh">—</strong></div></div>
-<div class="card" style="margin-top:16px">Last observed attack verdict<strong id="alert">None recorded</strong><small id="alerttime"></small></div><h2>Recent incoming feature bins</h2><canvas id="chart" width="1000" height="220"></canvas>
+<div class="card" style="margin-top:16px">Last observed attack verdict<strong id="alert">None recorded</strong><small id="alerttime"></small></div><div class="card" style="margin-top:16px">ISP RTBH status<strong id="rtbh">Checking</strong><small id="route"></small></div><h2>Recent incoming feature bins</h2><canvas id="chart" width="1000" height="220"></canvas>
 <h2>Latest extracted features</h2><pre id="features"></pre>
 <script>
 const el=id=>document.getElementById(id);
@@ -36,7 +37,9 @@ g.clearRect(0,0,c.width,c.height);const max=Math.max(20,...vals);
 g.fillStyle='#a5b4cc';g.fillText(max+' pps',8,15);g.strokeStyle='#38bdf8';g.lineWidth=2;g.beginPath();
 vals.forEach((v,i)=>{const x=45+i*940/Math.max(1,vals.length-1),y=205-v/max*180;i?g.lineTo(x,y):g.moveTo(x,y)});g.stroke();
 }catch(e){el('fresh').textContent='Unavailable';}}
-refresh();setInterval(refresh,1000);
+async function routing(){
+try{const r=await (await fetch('/routing',{cache:'no-store'})).json();el('rtbh').textContent=r.status;el('route').textContent=r.detail;}catch(e){el('rtbh').textContent='Unavailable';}}
+refresh();setInterval(refresh,1000);routing();setInterval(routing,2000);
 </script></body></html>"""
 
 def main():
@@ -62,6 +65,22 @@ def main():
                 last_attack=next((x for x in reversed(rows) if x.get('label')=='ATTACK'),None)
                 if last_attack and last_attack not in recent: recent.insert(0,last_attack)
                 data=json.dumps(recent).encode();kind="application/json"
+            elif urlsplit(self.path).path=="/routing":
+                try:
+                    r=subprocess.run(["vtysh","--vty_socket","/run/frr/ddos-isp","-d","bgpd","-c","show bgp ipv4 unicast 10.20.1.10/32"],capture_output=True,text=True,timeout=2)
+                    output=r.stdout.strip()
+                    if r.returncode:
+                        status="Unavailable"
+                    elif "Network not in table" in output:
+                        status="No RTBH host announcement"
+                    elif "192.0.2.1" in output and "blackhole" in output.lower():
+                        status="RTBH route observed"
+                    else:
+                        status="Route state unconfirmed"
+                    detail=(output or r.stderr)[:1500]
+                except (OSError,subprocess.TimeoutExpired) as exc:
+                    status="Unavailable";detail=str(exc)
+                data=json.dumps({"status":status,"detail":detail}).encode();kind="application/json"
             else:
                 self.send_error(404);return
             self.send_response(200);self.send_header("Content-Type",kind)
