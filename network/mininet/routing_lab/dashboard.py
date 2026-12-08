@@ -3,6 +3,7 @@ import argparse
 import json
 from pathlib import Path
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from urllib.parse import urlsplit
 
 HTML = """<!doctype html><html><head><meta charset="utf-8"><title>Adaptive DDoS Lab</title>
 <style>
@@ -23,7 +24,7 @@ const rows=await (await fetch('/events',{cache:'no-store'})).json();
 const bins=rows.filter(x=>x.features), b=bins.at(-1), v=rows.filter(x=>x.label).at(-1);
 if(!b){el('fresh').textContent='No data';return;}
 el('mode').textContent=b.mode==='ml'?'LSTM':'Rules (not ML)';
-el('verdict').textContent=v?.label??'Waiting';
+el('verdict').textContent=Date.now()/1000-b.timestamp>3?'Stale / idle':(v?.label??'Waiting');
 el('score').textContent=v?.score==null?'N/A':v.score.toFixed(4);
 el('pps').textContent=b.incoming_pps;el('out').textContent=b.outgoing_pps;
 const age=Date.now()/1000-b.timestamp;el('fresh').textContent=age>3?'Stale / idle':age.toFixed(1)+' s';
@@ -43,9 +44,9 @@ def main():
     a=p.parse_args()
     class Handler(BaseHTTPRequestHandler):
         def do_GET(self):
-            if self.path=="/":
+            if urlsplit(self.path).path=="/":
                 data=HTML.encode(); kind="text/html; charset=utf-8"
-            elif self.path=="/events":
+            elif urlsplit(self.path).path=="/events":
                 rows=[]
                 try:
                     with a.log.open("rb") as f:
