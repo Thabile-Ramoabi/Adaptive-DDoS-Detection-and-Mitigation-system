@@ -66,7 +66,7 @@ from ml.models.lstm import (  # noqa: E402
 # ---------------------------------------------------------------------------
 LSTM_WEIGHTS_SHA256 = "ff5aa3f35ff280d5b52653828d22b8a203bdf621186d5143ecb063e43ab85066"
 LSTM_MAX_FPR = 0.01          # operational threshold chosen at training time
-LSTM_THRESHOLD = 0.3861      # score threshold frozen at validation — DO NOT CHANGE
+LSTM_THRESHOLD = 0.7693862915039062  # ADR-007 frozen threshold from independent evaluation — DO NOT CHANGE
 
 DEFAULT_WEIGHTS_PATH = (
     _REPO_ROOT / "artifacts" / "models" / "lstm-lab-v1" / "lstm_weights.npz"
@@ -521,9 +521,7 @@ class InferenceHarness:
         """Run one LSTM forward pass on the current window."""
         raw_window = self._window.to_array()         # (40, 30)
         # Scale: flatten → transform → reshape
-        flat = raw_window.reshape(1, -1)             # (1, 40*30)? No: per feature across time
         # StandardScaler was fitted on (N*T, F) — apply same way
-        from sklearn.preprocessing import StandardScaler  # already loaded
         N, T, F = 1, SEQUENCE_LENGTH, N_FEATURES
         raw_3d = raw_window[np.newaxis, ...]         # (1, 40, 30)
         flat_2d = raw_3d.reshape(-1, F)              # (40, 30)
