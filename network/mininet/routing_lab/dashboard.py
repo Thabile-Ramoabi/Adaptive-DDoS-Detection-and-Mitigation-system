@@ -14,7 +14,7 @@ strong{display:block;font-size:30px;margin-top:12px}small{color:#a5b4cc}canvas{w
 <p>Isolated routing lab · Protected endpoint 10.20.1.10 · Server-side observation</p>
 <div class="grid"><div class="card">Detector<strong id="mode">Waiting</strong></div><div class="card">Latest verdict<strong id="verdict">—</strong></div><div class="card">ML score<strong id="score">—</strong></div>
 <div class="card">Incoming bin rate<strong id="pps">—</strong><small>Packets/s equivalent over 50 ms</small></div><div class="card">Outgoing bin rate<strong id="out">—</strong></div><div class="card">Telemetry freshness<strong id="fresh">—</strong></div></div>
-<h2>Recent incoming feature bins</h2><canvas id="chart" width="1000" height="220"></canvas>
+<div class="card" style="margin-top:16px">Last observed attack verdict<strong id="alert">None recorded</strong><small id="alerttime"></small></div><h2>Recent incoming feature bins</h2><canvas id="chart" width="1000" height="220"></canvas>
 <h2>Latest extracted features</h2><pre id="features"></pre>
 <script>
 const el=id=>document.getElementById(id);
@@ -23,6 +23,8 @@ try{
 const rows=await (await fetch('/events',{cache:'no-store'})).json();
 const bins=rows.filter(x=>x.features), b=bins.at(-1), v=rows.filter(x=>x.label).at(-1);
 if(!b){el('fresh').textContent='No data';return;}
+const attack=rows.filter(x=>x.label==='ATTACK').at(-1);
+if(attack){el('alert').textContent='ATTACK — historical alert';el('alerttime').textContent=attack.timestamp_utc??new Date(attack.timestamp*1000).toLocaleString();}
 el('mode').textContent=b.mode==='ml'?'LSTM':'Rules (not ML)';
 el('verdict').textContent=Date.now()/1000-b.timestamp>3?'Stale / idle':(v?.label??'Waiting');
 el('score').textContent=v?.score==null?'N/A':v.score.toFixed(4);
@@ -56,7 +58,10 @@ def main():
                             try: rows.append(json.loads(line))
                             except ValueError: pass
                 except OSError: pass
-                data=json.dumps(rows[-250:]).encode();kind="application/json"
+                recent=rows[-250:]
+                last_attack=next((x for x in reversed(rows) if x.get('label')=='ATTACK'),None)
+                if last_attack and last_attack not in recent: recent.insert(0,last_attack)
+                data=json.dumps(recent).encode();kind="application/json"
             else:
                 self.send_error(404);return
             self.send_response(200);self.send_header("Content-Type",kind)
